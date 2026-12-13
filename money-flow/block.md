@@ -5,6 +5,7 @@ ports: {}
 card:
   usage:
     - workflow
+  title: Money flow
   field: Data processing / Reports / Dashboards
 ---
 

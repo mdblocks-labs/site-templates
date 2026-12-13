@@ -5,6 +5,7 @@ ports: {}
 card:
   usage:
     - workflow
+  title: Training report
   field: Machine learning / Text / Text classification
 ---
 

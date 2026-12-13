@@ -5,6 +5,7 @@ ports: {}
 card:
   usage:
     - workflow
+  title: Store map
   field: Data processing / Reports / Dashboards
 ---
 

@@ -5,6 +5,7 @@ ports: {}
 card:
   usage:
     - workflow
+  title: Data quality
   field: Data processing / Tables / Validation
 ---
 

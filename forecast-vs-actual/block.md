@@ -5,6 +5,7 @@ ports: {}
 card:
   usage:
     - workflow
+  title: Forecast vs actual
   field: Data processing / Reports / Dashboards
 ---
 

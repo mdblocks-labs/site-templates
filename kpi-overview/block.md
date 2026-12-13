@@ -5,6 +5,7 @@ ports: {}
 card:
   usage:
     - workflow
+  title: KPI overview
   field: Data processing / Reports / Dashboards
 ---
 

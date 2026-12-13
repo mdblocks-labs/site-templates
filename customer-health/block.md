@@ -5,6 +5,7 @@ ports: {}
 card:
   usage:
     - workflow
+  title: Customer health
   field: Data processing / Reports / Dashboards
 ---
 

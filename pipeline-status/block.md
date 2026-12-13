@@ -5,6 +5,7 @@ ports: {}
 card:
   usage:
     - workflow
+  title: Pipeline status
   field: Data processing / Reports / Dashboards
 ---
 
