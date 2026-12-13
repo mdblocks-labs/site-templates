@@ -1,0 +1,13 @@
+pipeline,team,start,deadline
+orders_ingest,Data platform,00:30,02:00
+inventory_snapshot,Data platform,00:45,02:30
+supplier_feed,Supply chain,01:00,03:00
+store_sales_daily,Analytics,01:30,04:00
+price_changes,Supply chain,01:30,03:30
+loyalty_events,Data platform,02:00,04:00
+web_analytics,Analytics,02:00,05:00
+customer_360,Analytics,03:00,05:30
+demand_forecast,Supply chain,03:00,04:30
+finance_ledger_export,Finance,04:00,06:00
+promo_performance,Analytics,04:30,07:00
+replenishment_orders,Supply chain,05:00,06:30

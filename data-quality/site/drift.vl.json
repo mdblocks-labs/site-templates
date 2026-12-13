@@ -1,0 +1,107 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "How far each column's distribution moved from the reference (population stability index).",
+  "data": {
+    "name": "profile.columns"
+  },
+  "transform": [
+    {
+      "filter": "isValid(datum.psi)"
+    }
+  ],
+  "height": 220,
+  "layer": [
+    {
+      "mark": {
+        "type": "bar"
+      },
+      "encoding": {
+        "y": {
+          "field": "column",
+          "type": "nominal",
+          "title": null,
+          "sort": {
+            "field": "psi",
+            "order": "descending"
+          }
+        },
+        "x": {
+          "field": "psi",
+          "type": "quantitative",
+          "title": "Stability index",
+          "axis": {
+            "tickCount": 5
+          }
+        },
+        "color": {
+          "field": "drift",
+          "type": "nominal",
+          "title": null,
+          "sort": [
+            "drift",
+            "shift",
+            "stable"
+          ],
+          "scale": {
+            "domain": [
+              "drift",
+              "shift",
+              "stable"
+            ],
+            "range": [
+              "var(--mdb-alert)",
+              "var(--mdb-attention)",
+              "var(--mdb-success)"
+            ]
+          },
+          "legend": {
+            "labelExpr": "datum.label == 'drift' ? 'Drifted (over 0.25)' : datum.label == 'shift' ? 'Shifted (0.1 to 0.25)' : 'Stable'"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "column",
+            "title": "Column"
+          },
+          {
+            "field": "psi",
+            "type": "quantitative",
+            "title": "Stability index",
+            "format": ".3f"
+          },
+          {
+            "field": "drift",
+            "title": "Reading"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "at": 0.1
+          },
+          {
+            "at": 0.25
+          }
+        ]
+      },
+      "mark": {
+        "type": "rule",
+        "strokeDash": [
+          3,
+          3
+        ],
+        "color": "var(--mdb-border-strong)",
+        "tooltip": false
+      },
+      "encoding": {
+        "x": {
+          "field": "at",
+          "type": "quantitative"
+        }
+      }
+    }
+  ]
+}

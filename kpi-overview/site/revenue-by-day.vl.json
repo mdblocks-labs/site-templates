@@ -1,0 +1,27 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Revenue per day of the month, this month against last month.",
+  "data": { "name": "kpis.daily_values" },
+  "transform": [
+    { "filter": "datum.metric == 'revenue'" },
+    { "calculate": "utcFormat(toDate(datum.month + '-01'), '%B %Y')", "as": "Month" }
+  ],
+  "height": 260,
+  "encoding": {
+    "x": { "field": "day", "type": "quantitative", "title": "Day of the month", "scale": { "domain": [1, 31], "nice": false }, "axis": { "tickCount": 10 } },
+    "y": { "field": "value", "type": "quantitative", "title": null, "axis": { "format": "$.2~s", "tickCount": 5 } },
+    "color": {
+      "field": "Month", "type": "ordinal", "title": null,
+      "sort": { "field": "month" },
+      "scale": { "range": ["var(--mdb-border-strong)", "var(--mdb-type-table)"] }
+    },
+    "tooltip": [
+      { "field": "date", "type": "temporal", "timeUnit": "utcyearmonthdate", "title": "Date", "format": "%a %b %-d" },
+      { "field": "value", "type": "quantitative", "title": "Revenue", "format": "$,.0f" }
+    ]
+  },
+  "layer": [
+    { "mark": { "type": "line", "interpolate": "monotone" } },
+    { "mark": { "type": "point", "size": 22 } }
+  ]
+}

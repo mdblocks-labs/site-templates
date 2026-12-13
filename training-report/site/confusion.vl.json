@@ -1,0 +1,96 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "How often each actual class was predicted as each class, as a share of the actual class.",
+  "data": {
+    "name": "evaluate.confusion"
+  },
+  "height": 260,
+  "encoding": {
+    "x": {
+      "field": "predicted",
+      "type": "nominal",
+      "title": "Predicted",
+      "axis": {
+        "labelAngle": 0,
+        "labelOverlap": false,
+        "labelExpr": "split(datum.label, ' ')",
+        "labelLineHeight": 14
+      }
+    },
+    "y": {
+      "field": "actual",
+      "type": "nominal",
+      "title": "Actual",
+      "axis": {
+        "labelOverlap": false
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rect",
+        "stroke": "var(--mdb-surface)",
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "color": {
+          "field": "share",
+          "type": "quantitative",
+          "title": "Share of the actual class",
+          "scale": {
+            "domain": [
+              0,
+              1
+            ]
+          },
+          "legend": {
+            "format": ".0%",
+            "gradientLength": 160
+          }
+        },
+        "tooltip": [
+          {
+            "field": "actual",
+            "title": "Actual"
+          },
+          {
+            "field": "predicted",
+            "title": "Predicted"
+          },
+          {
+            "field": "count",
+            "type": "quantitative",
+            "title": "Examples"
+          },
+          {
+            "field": "share",
+            "type": "quantitative",
+            "title": "Share of actual",
+            "format": ".1%"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "fontSize": 12,
+        "tooltip": false
+      },
+      "encoding": {
+        "text": {
+          "field": "count",
+          "type": "quantitative"
+        },
+        "color": {
+          "condition": {
+            "test": "datum.share > 0.5",
+            "value": "var(--mdb-on-fill)"
+          },
+          "value": "var(--mdb-text)"
+        }
+      }
+    }
+  ]
+}

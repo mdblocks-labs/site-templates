@@ -1,0 +1,97 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Each measured column's distribution, current batch beside the reference.",
+  "data": {
+    "name": "profile.distributions"
+  },
+  "facet": {
+    "field": "column",
+    "type": "nominal",
+    "title": null,
+    "header": {
+      "labelColor": "var(--mdb-text)",
+      "labelFontSize": 13,
+      "labelFontWeight": 600,
+      "labelAnchor": "start",
+      "labelPadding": 6
+    }
+  },
+  "columns": 3,
+  "spec": {
+    "width": 250,
+    "height": 170,
+    "mark": {
+      "type": "bar"
+    },
+    "encoding": {
+      "y": {
+        "field": "bucket",
+        "type": "nominal",
+        "title": null,
+        "sort": {
+          "field": "order"
+        },
+        "axis": {
+          "labelLimit": 110
+        }
+      },
+      "x": {
+        "field": "share",
+        "type": "quantitative",
+        "title": null,
+        "axis": {
+          "format": ".0%",
+          "tickCount": 3
+        }
+      },
+      "yOffset": {
+        "field": "batch",
+        "sort": [
+          "Current",
+          "Reference"
+        ]
+      },
+      "color": {
+        "field": "batch",
+        "type": "nominal",
+        "title": null,
+        "scale": {
+          "domain": [
+            "Current",
+            "Reference"
+          ],
+          "range": [
+            "var(--mdb-type-table)",
+            "var(--mdb-border-strong)"
+          ]
+        }
+      },
+      "tooltip": [
+        {
+          "field": "column",
+          "title": "Column"
+        },
+        {
+          "field": "bucket",
+          "title": "Bucket"
+        },
+        {
+          "field": "batch",
+          "title": "Batch"
+        },
+        {
+          "field": "share",
+          "type": "quantitative",
+          "title": "Share",
+          "format": ".1%"
+        }
+      ]
+    }
+  },
+  "resolve": {
+    "scale": {
+      "y": "independent",
+      "yOffset": "independent"
+    }
+  }
+}

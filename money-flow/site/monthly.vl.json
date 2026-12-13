@@ -1,0 +1,37 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Income and costs per month as bars, profit as a line.",
+  "data": { "name": "flows.monthly" },
+  "height": 240,
+  "encoding": {
+    "x": { "field": "month", "type": "ordinal", "timeUnit": "utcyearmonth", "title": null, "axis": { "format": "%b", "labelAngle": 0 } }
+  },
+  "layer": [
+    {
+      "transform": [{ "fold": ["income", "costs"], "as": ["which", "amount"] }, { "calculate": "datum.which == 'income' ? 'Income' : 'Costs'", "as": "Series" }],
+      "mark": { "type": "bar" },
+      "encoding": {
+        "xOffset": { "field": "Series", "sort": ["Income", "Costs"] },
+        "y": { "field": "amount", "type": "quantitative", "title": null, "axis": { "format": "$.2~s", "tickCount": 5 } },
+        "color": { "field": "Series", "type": "nominal", "title": null, "scale": { "domain": ["Income", "Costs", "Profit"], "range": ["var(--mdb-type-table)", "var(--mdb-type-bytes)", "var(--mdb-type-json)"] } },
+        "tooltip": [
+          { "field": "month", "type": "temporal", "timeUnit": "utcyearmonth", "title": "Month", "format": "%B %Y" },
+          { "field": "Series" },
+          { "field": "amount", "type": "quantitative", "title": "Amount", "format": "$,.0f" }
+        ]
+      }
+    },
+    {
+      "transform": [{ "calculate": "'Profit'", "as": "Series" }],
+      "mark": { "type": "line", "point": true },
+      "encoding": {
+        "y": { "field": "profit", "type": "quantitative" },
+        "color": { "field": "Series", "type": "nominal" },
+        "tooltip": [
+          { "field": "month", "type": "temporal", "timeUnit": "utcyearmonth", "title": "Month", "format": "%B %Y" },
+          { "field": "profit", "type": "quantitative", "title": "Profit", "format": "$,.0f" }
+        ]
+      }
+    }
+  ]
+}

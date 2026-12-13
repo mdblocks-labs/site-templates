@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Model report</title>
+  <link rel="stylesheet" href="mdb.css" />
+  <script src="mdb.js"></script>
+  <style>
+    /* Layout only: every colour is a `--mdb-*` token from `mdb.css`. */
+    .top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 24px; margin: 8px 0 24px; }
+    .eyebrow { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--mdb-text-muted); }
+    .tag { border: 1px solid var(--mdb-border-strong); border-radius: 999px; padding: 0 8px; font-size: 11px; font-weight: 500; line-height: 18px; }
+    .mdb-site h1 { font-size: 28px; line-height: 1.2; letter-spacing: -0.01em; margin: 0; }
+    .lede { margin: 4px 0 0; font-size: 15px; color: var(--mdb-text-muted); }
+    .mdb-prov { font-size: 11.5px; margin: 0; }
+
+    .verdict { display: flex; align-items: center; gap: 16px; padding: 18px 20px; border-left: 4px solid var(--verdict, var(--mdb-border-strong)); }
+    .verdict.pass { --verdict: var(--mdb-success); }
+    .verdict.fail { --verdict: var(--mdb-alert); }
+    .verdict .word { font-size: 22px; font-weight: 600; color: var(--verdict); white-space: nowrap; }
+    .verdict .why { font-size: 15px; }
+    .verdict .why span { display: block; font-size: 13px; color: var(--mdb-text-muted); }
+    .kpis { display: grid; gap: 12px; margin-top: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
+    .kpi { padding: 14px 16px; }
+    .kpi .label { font-size: 13px; color: var(--mdb-text-muted); }
+    .kpi .value { font-size: 26px; font-weight: 600; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; margin: 2px 0; }
+    .kpi .note { font-size: 12px; color: var(--mdb-text-muted); }
+    .kpi-prov { margin: 8px 0 0; }
+
+    .mdb-card { padding: 16px 18px; min-width: 0; }
+    .mdb-card h2 { margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--mdb-text); }
+    .caption { margin: 2px 0; font-size: 13px; color: var(--mdb-text-muted); }
+    .wide { margin-top: 16px; }
+    .row { display: grid; gap: 16px; margin-top: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+    .row > .mdb-card { display: flex; flex-direction: column; }
+    .chart { padding-top: 12px; }
+    .row .chart { margin-top: auto; }
+
+    .mistakes { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13px; }
+    .mistakes th { text-align: left; font-size: 12px; font-weight: 600; color: var(--mdb-text-muted); padding: 6px 8px; border-bottom: 1px solid var(--mdb-border); white-space: nowrap; }
+    .mistakes td { padding: 7px 8px; border-bottom: 1px solid var(--mdb-border); vertical-align: top; }
+    .mistakes .id { font-family: var(--mdb-font-mono); font-size: 12px; color: var(--mdb-text-muted); white-space: nowrap; }
+    .mistakes .was { white-space: nowrap; }
+    .mistakes .was b { font-weight: 600; }
+    .mistakes .num { text-align: right; font-variant-numeric: tabular-nums; }
+    .foot { margin-top: 28px; font-size: 12px; color: var(--mdb-text-muted); }
+  </style>
+</head>
+<body>
+<main class="mdb-site">
+  <header class="top">
+    <div>
+      <p class="eyebrow">Ticket router <span class="tag">Sample data</span></p>
+      <h1>Is the model ready to ship?</h1>
+      <p class="lede" id="lede"></p>
+    </div>
+    <p class="mdb-prov" id="page"></p>
+  </header>
+
+  <section class="mdb-card verdict" id="verdict"></section>
+  <div class="kpis" id="kpis"></div>
+  <p class="mdb-prov kpi-prov" id="metrics-prov"></p>
+
+  <div class="row">
+    <section class="mdb-card">
+      <h2>Loss</h2>
+      <p class="caption">Validation loss is lowest at the best epoch; after it the model starts to memorise.</p>
+      <p class="mdb-prov" id="loss-prov"></p>
+      <div class="chart" id="loss"></div>
+    </section>
+    <section class="mdb-card">
+      <h2>Accuracy</h2>
+      <p class="caption">The gap between the lines is how much better the model does on examples it has seen.</p>
+      <p class="mdb-prov" id="accuracy-prov"></p>
+      <div class="chart" id="accuracy"></div>
+    </section>
+  </div>
+
+  <div class="row">
+    <section class="mdb-card">
+      <h2>Per class</h2>
+      <p class="caption">Precision: how often a call is right. Recall: how many of the class it finds.</p>
+      <p class="mdb-prov" id="class-prov"></p>
+      <div class="chart" id="per-class"></div>
+    </section>
+    <section class="mdb-card">
+      <h2>Confusion matrix</h2>
+      <p class="caption">Rows are the true class; the diagonal is right, everything else is a mistake.</p>
+      <p class="mdb-prov" id="confusion-prov"></p>
+      <div class="chart" id="confusion"></div>
+    </section>
+  </div>
+
+  <section class="mdb-card wide">
+    <h2>Most confident mistakes</h2>
+    <p class="caption">Wrong calls the model was surest of: often a mislabelled example, or a class the model has not learned.</p>
+    <p class="mdb-prov" id="mistakes-prov"></p>
+    <div id="mistakes"></div>
+  </section>
+
+  <p class="foot">The model, its training run and the tickets are invented sample data.</p>
+</main>
+<script type="module">
+  /// <reference path="mdb.d.ts" />
+  // Every output this page reads is listed under `reads:` in `site.md`, and
+  // `mdb.d.ts` types them: keep the three in step.
+  const SHOWN = 10;
+  const at = (id) => document.getElementById(id);
+  const when = (iso) => (iso ? `${iso.slice(0, 16).replace("T", " ")} UTC` : "");
+  const records = ({ columns, rows }) => rows.map((row) => Object.fromEntries(columns.map((c, i) => [c, row[i]])));
+  const pct = (v) => `${(v * 100).toFixed(1)}%`;
+  const el = (tag, props = {}, ...kids) => {
+    const node = Object.assign(document.createElement(tag), props);
+    node.append(...kids);
+    return node;
+  };
+
+  /* The run that answered an endpoint, beside the value it describes. */
+  function prov(id, endpoint) {
+    const entry = mdb.entry(endpoint);
+    const answered = mdb.resolved(endpoint);
+    at(id).textContent = entry.absent
+      ? `${endpoint} · not carried (${entry.absent})`
+      : [endpoint, `run ${answered.run}`, when(answered.recordedAt), entry.how === "result entry" ? "from the cached result" : null]
+          .filter(Boolean).join(" · ");
+  }
+
+  async function drawMetrics() {
+    prov("metrics-prov", "evaluate.metrics");
+    try {
+      const m = await mdb.value("evaluate.metrics");
+      at("lede").textContent = `Scored on ${m.test_rows.toLocaleString("en-US")} held-out examples after ${m.epochs} epochs.`;
+      at("verdict").className = `mdb-card verdict ${m.passes ? "pass" : "fail"}`;
+      at("verdict").replaceChildren(
+        el("span", { className: "word", textContent: m.passes ? "Ready" : "Not yet" }),
+        el("span", { className: "why" },
+          `Macro F1 is ${m.macro_f1.toFixed(3)}, ${m.passes ? "above" : "below"} the bar of ${m.target_f1.toFixed(2)}.`,
+          el("span", { textContent: "Macro F1 weighs every class equally, so a rare class the model misses pulls it down." })),
+      );
+      const kpi = (label, value, note) => el("div", { className: "mdb-card kpi" },
+        el("div", { className: "label", textContent: label }),
+        el("div", { className: "value", textContent: value }),
+        el("div", { className: "note", textContent: note }));
+      at("kpis").replaceChildren(
+        kpi("Accuracy", pct(m.accuracy), `always guessing the commonest class: ${pct(m.baseline)}`),
+        kpi("Macro F1", m.macro_f1.toFixed(3), `weighted by class size: ${m.weighted_f1.toFixed(3)}`),
+        kpi("Weakest class", m.weakest_class, `finds ${pct(m.weakest_recall)} of them`),
+        kpi("Best epoch", `${m.best_epoch} of ${m.epochs}`, `validation loss ${m.best_val_loss.toFixed(3)}`),
+      );
+    } catch (err) {
+      mdb.render(at("verdict"), err);
+    }
+  }
+
+  async function drawMistakes() {
+    prov("mistakes-prov", "evaluate.mistakes");
+    try {
+      const rows = records(await mdb.table("evaluate.mistakes")).slice(0, SHOWN);
+      at("mistakes").replaceChildren(el("table", { className: "mistakes" },
+        el("thead", {}, el("tr", {},
+          el("th", { textContent: "Example" }), el("th", { textContent: "Text" }),
+          el("th", { textContent: "Actual → predicted" }), el("th", { className: "num", textContent: "Confidence" }))),
+        el("tbody", {}, ...rows.map((r) => el("tr", {},
+          el("td", { className: "id", textContent: r.id }),
+          el("td", { textContent: r.text || "—" }),
+          el("td", { className: "was" }, el("b", { textContent: r.actual }), ` → ${r.predicted}`),
+          el("td", { className: "num", textContent: pct(r.confidence) }))))));
+    } catch (err) {
+      mdb.render(at("mistakes"), err);
+    }
+  }
+
+  async function draw() {
+    const { manifest } = await mdb.ready();
+    const runs = manifest.runs.length;
+    at("page").textContent = manifest.asOf
+      ? `${runs} run${runs === 1 ? "" : "s"} · as of ${when(manifest.asOf)}`
+      : "never run";
+    prov("loss-prov", "evaluate.curves");
+    prov("accuracy-prov", "evaluate.curves");
+    prov("class-prov", "evaluate.per_class");
+    prov("confusion-prov", "evaluate.confusion");
+    await Promise.all([
+      drawMetrics(),
+      drawMistakes(),
+      mdb.chart(at("loss"), "loss.vl.json"),
+      mdb.chart(at("accuracy"), "accuracy.vl.json"),
+      mdb.chart(at("per-class"), "per-class.vl.json"),
+      mdb.chart(at("confusion"), "confusion.vl.json"),
+    ]);
+  }
+
+  await draw();
+  mdb.on("change", draw); // under `mdb ui`, redraw when a run finishes
+</script>
+</body>
+</html>

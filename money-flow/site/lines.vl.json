@@ -1,0 +1,35 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "The ten largest cost lines, with their share of all costs.",
+  "data": { "name": "flows.lines" },
+  "transform": [
+    { "window": [{ "op": "row_number", "as": "rank" }], "sort": [{ "field": "amount", "order": "descending" }] },
+    { "filter": "datum.rank <= 10" },
+    { "joinaggregate": [{ "op": "max", "field": "amount", "as": "most" }] },
+    { "calculate": "datum.most * 1.2", "as": "room" }
+  ],
+  "height": 240,
+  "encoding": {
+    "y": { "field": "line", "type": "nominal", "title": null, "sort": { "field": "amount", "order": "descending" } }
+  },
+  "layer": [
+    { "mark": { "type": "point", "opacity": 0, "tooltip": false }, "encoding": { "x": { "field": "room", "type": "quantitative" } } },
+    {
+      "mark": { "type": "bar", "color": "var(--mdb-type-bytes)" },
+      "encoding": {
+        "x": { "field": "amount", "type": "quantitative", "title": null, "axis": { "format": "$.2~s", "tickCount": 4 } },
+        "tooltip": [
+          { "field": "line", "title": "Cost" },
+          { "field": "group", "title": "Group" },
+          { "field": "amount", "type": "quantitative", "title": "Amount", "format": "$,.0f" },
+          { "field": "per_month", "type": "quantitative", "title": "Per month", "format": "$,.0f" },
+          { "field": "share", "type": "quantitative", "title": "Share of costs", "format": ".1%" }
+        ]
+      }
+    },
+    {
+      "mark": { "type": "text", "align": "left", "dx": 6, "color": "var(--mdb-text-muted)" },
+      "encoding": { "x": { "field": "amount", "type": "quantitative" }, "text": { "field": "share", "type": "quantitative", "format": ".0%" } }
+    }
+  ]
+}

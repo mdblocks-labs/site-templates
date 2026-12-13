@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pipeline status</title>
+  <link rel="stylesheet" href="mdb.css" />
+  <script src="mdb.js"></script>
+  <style>
+    /* Layout only: every colour is a `--mdb-*` token from `mdb.css`. */
+    .top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 24px; margin: 8px 0 24px; }
+    .eyebrow { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--mdb-text-muted); }
+    .tag { border: 1px solid var(--mdb-border-strong); border-radius: 999px; padding: 0 8px; font-size: 11px; font-weight: 500; line-height: 18px; }
+    .mdb-site h1 { font-size: 28px; line-height: 1.2; letter-spacing: -0.01em; margin: 0; }
+    .lede { margin: 4px 0 0; font-size: 15px; color: var(--mdb-text-muted); }
+    .mdb-prov { font-size: 11.5px; margin: 0; }
+
+    .kpis { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
+    .kpi { padding: 14px 16px; border-top: 3px solid var(--mdb-border-strong); }
+    .kpi.fail { border-top-color: var(--mdb-alert); } .kpi.warn { border-top-color: var(--mdb-attention); } .kpi.pass { border-top-color: var(--mdb-success); }
+    .kpi .label { font-size: 13px; color: var(--mdb-text-muted); }
+    .kpi .value { font-size: 26px; font-weight: 600; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; margin: 2px 0; }
+    .kpi .note { font-size: 12px; color: var(--mdb-text-muted); }
+    .meter { height: 6px; margin-top: 8px; border-radius: 3px; background: var(--mdb-surface-2); overflow: hidden; }
+    .meter i { display: block; height: 100%; background: var(--mdb-success); }
+    .kpi-prov { margin: 8px 0 0; }
+
+    .mdb-card { padding: 16px 18px; min-width: 0; }
+    .mdb-card h2 { margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--mdb-text); }
+    .caption { margin: 2px 0; font-size: 13px; color: var(--mdb-text-muted); }
+    .wide { margin-top: 16px; }
+    .row { display: grid; gap: 16px; margin-top: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+    .row > .mdb-card { display: flex; flex-direction: column; }
+    .chart { padding-top: 12px; }
+    .row .chart { margin-top: auto; }
+
+    .attention { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); }
+    .attention li { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; padding: 10px 12px; border: 1px solid var(--mdb-border); border-radius: 8px; background: var(--mdb-surface); }
+    .attention .name { font-family: var(--mdb-font-mono); font-size: 13px; font-weight: 600; }
+    .attention .reason { grid-column: 2; font-size: 13px; }
+    .attention .meta { grid-column: 2; font-size: 12px; color: var(--mdb-text-muted); font-variant-numeric: tabular-nums; }
+    .dot { width: 10px; height: 10px; margin-top: 4px; border-radius: 50%; grid-row: span 3; }
+    .dot.fail { background: var(--mdb-alert); } .dot.warn { background: var(--mdb-attention); }
+    .state { font-size: 12px; font-weight: 600; margin-left: 6px; }
+    .state.fail { color: var(--mdb-alert); } .state.warn { color: var(--mdb-attention); }
+    .none { margin-top: 12px; color: var(--mdb-text-muted); }
+
+    .failures { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13px; }
+    .failures th { text-align: left; font-size: 12px; font-weight: 600; color: var(--mdb-text-muted); padding: 6px 8px; border-bottom: 1px solid var(--mdb-border); }
+    .failures td { padding: 7px 8px; border-bottom: 1px solid var(--mdb-border); vertical-align: top; }
+    .failures td:first-child { white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .failures code { font-family: var(--mdb-font-mono); font-size: 12px; }
+    .failures .error { color: var(--mdb-text-muted); }
+    .foot { margin-top: 28px; font-size: 12px; color: var(--mdb-text-muted); }
+  </style>
+</head>
+<body>
+<main class="mdb-site">
+  <header class="top">
+    <div>
+      <p class="eyebrow">Mapleway Grocers <span class="tag">Sample data</span></p>
+      <h1>Which pipelines need attention?</h1>
+      <p class="lede" id="lede"></p>
+    </div>
+    <p class="mdb-prov" id="page"></p>
+  </header>
+
+  <div class="kpis" id="kpis"></div>
+  <p class="mdb-prov kpi-prov" id="summary-prov"></p>
+
+  <section class="mdb-card wide">
+    <h2>Needs attention</h2>
+    <p class="caption">Failing pipelines first, then those to look at before they fail.</p>
+    <p class="mdb-prov" id="pipelines-prov"></p>
+    <div id="attention"></div>
+  </section>
+
+  <section class="mdb-card wide">
+    <h2>Every night</h2>
+    <p class="caption">Each pipeline's outcome, night by night. ↻ marks a run that needed a retry.</p>
+    <p class="mdb-prov" id="nights-prov"></p>
+    <div class="chart" id="nights"></div>
+  </section>
+
+  <div class="row">
+    <section class="mdb-card">
+      <h2>Run time against the deadline</h2>
+      <p class="caption">The three pipelines whose run time grew most, as a share of the time from their start to their deadline.</p>
+      <p class="mdb-prov" id="runtime-prov"></p>
+      <div class="chart" id="runtime"></div>
+    </section>
+    <section class="mdb-card">
+      <h2>Failed runs</h2>
+      <p class="caption">Runs that failed or never started, latest first.</p>
+      <p class="mdb-prov" id="failures-prov"></p>
+      <div id="failures"></div>
+    </section>
+  </div>
+
+  <p class="foot">The pipelines and their runs are invented sample data for a made-up company.</p>
+</main>
+<script type="module">
+  /// <reference path="mdb.d.ts" />
+  // Every output this page reads is listed under `reads:` in `site.md`, and
+  // `mdb.d.ts` types them: keep the three in step.
+  const at = (id) => document.getElementById(id);
+  const when = (iso) => (iso ? `${iso.slice(0, 16).replace("T", " ")} UTC` : "");
+  const records = ({ columns, rows }) => rows.map((row) => Object.fromEntries(columns.map((c, i) => [c, row[i]])));
+  const day = (iso, opts = { day: "numeric", month: "short", year: "numeric" }) =>
+    new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", { ...opts, timeZone: "UTC" });
+  const TONE = { Failing: "fail", "Needs a look": "warn", Healthy: "pass" };
+  const el = (tag, props = {}, ...kids) => {
+    const node = Object.assign(document.createElement(tag), props);
+    node.append(...kids);
+    return node;
+  };
+
+  /* The run that answered an endpoint, beside the value it describes. */
+  function prov(id, endpoint) {
+    const entry = mdb.entry(endpoint);
+    const answered = mdb.resolved(endpoint);
+    at(id).textContent = entry.absent
+      ? `${endpoint} · not carried (${entry.absent})`
+      : [endpoint, `run ${answered.run}`, when(answered.recordedAt), entry.how === "result entry" ? "from the cached result" : null]
+          .filter(Boolean).join(" · ");
+  }
+
+  async function drawSummary() {
+    prov("summary-prov", "status.summary");
+    try {
+      const s = await mdb.value("status.summary");
+      at("lede").textContent = `${s.pipelines} nightly pipelines over the ${s.nights} nights from ${day(s.first_night, { day: "numeric", month: "short" })} to ${day(s.as_of)}.`;
+      const kpi = (tone, label, value, note, share) => {
+        const card = el("div", { className: `mdb-card kpi ${tone}` },
+          el("div", { className: "label", textContent: label }),
+          el("div", { className: "value", textContent: value }),
+          el("div", { className: "note", textContent: note }));
+        if (share !== undefined) {
+          const bar = el("i");
+          bar.style.width = `${share * 100}%`;
+          card.append(el("div", { className: "meter" }, bar));
+        }
+        return card;
+      };
+      at("kpis").replaceChildren(
+        kpi("fail", "Failing", String(s.failing), "latest night failed or did not run"),
+        kpi("warn", "Needs a look", String(s.needs_a_look), "late, retried or slowing down"),
+        kpi("pass", "Healthy", String(s.healthy), `of ${s.pipelines} pipelines`),
+        kpi("", "Runs on time", `${s.on_time} of ${s.runs_expected}`,
+          `${s.late} late, ${s.failed} failed, ${s.did_not_run} never started`, s.on_time / s.runs_expected),
+      );
+    } catch (err) {
+      mdb.render(at("kpis"), err);
+    }
+  }
+
+  async function drawAttention() {
+    prov("pipelines-prov", "status.pipelines");
+    try {
+      const rows = records(await mdb.table("status.pipelines")).filter((r) => r.state !== "Healthy");
+      if (rows.length === 0) {
+        at("attention").replaceChildren(el("p", { className: "none", textContent: "Every pipeline ran on time." }));
+        return;
+      }
+      at("attention").replaceChildren(el("ul", { className: "attention" }, ...rows.map((r) => el("li", {},
+        el("span", { className: `dot ${TONE[r.state]}` }),
+        el("div", {}, el("span", { className: "name", textContent: r.pipeline }),
+          el("span", { className: `state ${TONE[r.state]}`, textContent: r.state })),
+        el("div", { className: "reason", textContent: r.reason }),
+        el("div", { className: "meta", textContent: [r.team,
+          r.last_finished ? `last finished ${r.last_finished}` : "no run last night",
+          `deadline ${r.deadline}`].join(" · ") })))));
+    } catch (err) {
+      mdb.render(at("attention"), err);
+    }
+  }
+
+  async function drawFailures() {
+    prov("failures-prov", "status.failures");
+    try {
+      const rows = records(await mdb.table("status.failures"));
+      if (rows.length === 0) {
+        at("failures").replaceChildren(el("p", { className: "none", textContent: "No run failed." }));
+        return;
+      }
+      at("failures").replaceChildren(el("table", { className: "failures" },
+        el("thead", {}, el("tr", {}, ...["Night", "Pipeline", "What happened"].map((h) => el("th", { textContent: h })))),
+        el("tbody", {}, ...rows.slice(0, 8).map((r) => el("tr", {},
+          el("td", { textContent: day(r.night, { day: "numeric", month: "short" }) }),
+          el("td", {}, el("code", { textContent: r.pipeline })),
+          el("td", { className: "error", textContent: r.error }))))));
+    } catch (err) {
+      mdb.render(at("failures"), err);
+    }
+  }
+
+  async function draw() {
+    const { manifest } = await mdb.ready();
+    const runs = manifest.runs.length;
+    at("page").textContent = manifest.asOf
+      ? `${runs} run${runs === 1 ? "" : "s"} · as of ${when(manifest.asOf)}`
+      : "never run";
+    prov("nights-prov", "status.nights");
+    prov("runtime-prov", "status.runtime");
+    await Promise.all([
+      drawSummary(),
+      drawAttention(),
+      drawFailures(),
+      mdb.chart(at("nights"), "nights.vl.json"),
+      mdb.chart(at("runtime"), "runtime.vl.json"),
+    ]);
+  }
+
+  await draw();
+  mdb.on("change", draw); // under `mdb ui`, redraw when a run finishes
+</script>
+</body>
+</html>

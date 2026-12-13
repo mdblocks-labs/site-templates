@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Batch quality report</title>
+  <link rel="stylesheet" href="mdb.css" />
+  <script src="mdb.js"></script>
+  <style>
+    /* Layout only: every colour is a `--mdb-*` token from `mdb.css`. */
+    .top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 24px; margin: 8px 0 24px; }
+    .eyebrow { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--mdb-text-muted); }
+    .tag { border: 1px solid var(--mdb-border-strong); border-radius: 999px; padding: 0 8px; font-size: 11px; font-weight: 500; line-height: 18px; }
+    .mdb-site h1 { font-size: 28px; line-height: 1.2; letter-spacing: -0.01em; margin: 0; }
+    .lede { margin: 4px 0 0; font-size: 15px; color: var(--mdb-text-muted); }
+    .mdb-prov { font-size: 11.5px; margin: 0; }
+
+    .verdict { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; padding: 18px 20px; border-left: 4px solid var(--mdb-border-strong); }
+    .verdict .big { font-size: 34px; font-weight: 600; letter-spacing: -0.02em; }
+    .verdict .says { font-size: 15px; color: var(--mdb-text-muted); }
+    .verdict.fail { border-left-color: var(--mdb-alert); } .verdict.fail .big { color: var(--mdb-alert); }
+    .verdict.warn { border-left-color: var(--mdb-attention); } .verdict.warn .big { color: var(--mdb-attention); }
+    .verdict.pass { border-left-color: var(--mdb-success); } .verdict.pass .big { color: var(--mdb-success); }
+    .kpis { display: grid; gap: 12px; margin-top: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
+    .kpi { padding: 14px 16px; }
+    .kpi .label { font-size: 13px; color: var(--mdb-text-muted); }
+    .kpi .value { font-size: 26px; font-weight: 600; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; margin: 2px 0; }
+    .kpi .note { font-size: 12px; color: var(--mdb-text-muted); }
+    .meter { display: flex; height: 6px; margin-top: 8px; border-radius: 3px; background: var(--mdb-surface-2); overflow: hidden; }
+    .meter i { display: block; height: 100%; }
+    .meter .pass { background: var(--mdb-success); } .meter .warn { background: var(--mdb-attention); } .meter .fail { background: var(--mdb-alert); }
+    .kpi-prov { margin: 8px 0 0; }
+
+    .mdb-card { padding: 16px 18px; min-width: 0; }
+    .mdb-card h2 { margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--mdb-text); }
+    .caption { margin: 2px 0; font-size: 13px; color: var(--mdb-text-muted); }
+    .wide { margin-top: 16px; }
+    .row { display: grid; gap: 16px; margin-top: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+    .row > .mdb-card { display: flex; flex-direction: column; }
+    .chart { padding-top: 12px; overflow-x: auto; }
+    .row .chart { margin-top: auto; }
+
+    .checks { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13px; font-variant-numeric: tabular-nums; }
+    .checks th { text-align: left; font-size: 12px; font-weight: 600; color: var(--mdb-text-muted); padding: 6px 8px; border-bottom: 1px solid var(--mdb-border); }
+    .checks td { padding: 7px 8px; border-bottom: 1px solid var(--mdb-border); vertical-align: top; }
+    .checks .num { text-align: right; }
+    .checks code { font-family: var(--mdb-font-mono); font-size: 12px; }
+    .checks .example { font-family: var(--mdb-font-mono); font-size: 12px; color: var(--mdb-text-muted); overflow-wrap: anywhere; }
+    .status { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; white-space: nowrap; }
+    .status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+    .status.fail { color: var(--mdb-alert); } .status.warn { color: var(--mdb-attention); } .status.pass { color: var(--mdb-success); }
+    .passed-row td { color: var(--mdb-text-muted); }
+    .more { margin-top: 10px; font: inherit; font-size: 13px; color: var(--mdb-primary); background: none; border: 0; padding: 4px 0; cursor: pointer; }
+    .more:hover { text-decoration: underline; }
+    .foot { margin-top: 28px; font-size: 12px; color: var(--mdb-text-muted); }
+  </style>
+</head>
+<body>
+<main class="mdb-site">
+  <header class="top">
+    <div>
+      <p class="eyebrow">Quayside Market <span class="tag">Sample data</span></p>
+      <h1>Can we trust this batch?</h1>
+      <p class="lede" id="lede"></p>
+    </div>
+    <p class="mdb-prov" id="page"></p>
+  </header>
+
+  <section class="mdb-card verdict" id="verdict"></section>
+  <div class="kpis" id="kpis"></div>
+  <p class="mdb-prov kpi-prov" id="summary-prov"></p>
+
+  <section class="mdb-card wide">
+    <h2>Checks</h2>
+    <p class="caption">Each rule from the rules file, worst first. A failed check holds the batch; a warning asks for a look.</p>
+    <p class="mdb-prov" id="checks-prov"></p>
+    <div id="checks"></div>
+  </section>
+
+  <div class="row">
+    <section class="mdb-card">
+      <h2>Missing values</h2>
+      <p class="caption">Share of rows with no value, this batch against the reference. Columns that are always set are left out.</p>
+      <p class="mdb-prov" id="missing-prov"></p>
+      <div class="chart" id="missing"></div>
+    </section>
+    <section class="mdb-card">
+      <h2>Drift from the reference</h2>
+      <p class="caption">How far each column's spread of values moved. Above 0.1 is a shift worth knowing; above 0.25 the data has changed.</p>
+      <p class="mdb-prov" id="drift-prov"></p>
+      <div class="chart" id="drift"></div>
+    </section>
+  </div>
+
+  <section class="mdb-card wide">
+    <h2>Distributions</h2>
+    <p class="caption">Each measured column's values, this batch beside the reference. Numbers are bucketed at the reference's tenths.</p>
+    <p class="mdb-prov" id="distributions-prov"></p>
+    <div class="chart" id="distributions"></div>
+  </section>
+
+  <p class="foot">The orders are invented sample data for a made-up company, with problems planted in them.</p>
+</main>
+<script type="module">
+  /// <reference path="mdb.d.ts" />
+  // Every output this page reads is listed under `reads:` in `site.md`, and
+  // `mdb.d.ts` types them: keep the three in step.
+  const SHOWN = 6; // checks shown before "Show all"
+  const at = (id) => document.getElementById(id);
+  const when = (iso) => (iso ? `${iso.slice(0, 16).replace("T", " ")} UTC` : "");
+  const records = ({ columns, rows }) => rows.map((row) => Object.fromEntries(columns.map((c, i) => [c, row[i]])));
+  const count = (v) => Math.round(v).toLocaleString("en-US");
+  const pct = (v) => (v > 0 && v < 0.001 ? "under 0.1%" : `${(v * 100).toFixed(1)}%`);
+  const list = (names) => names.length <= 2 ? names.join(" and ") : `${names.slice(0, -1).join(", ")} and ${names.at(-1)}`;
+  const el = (tag, props = {}, ...kids) => {
+    const node = Object.assign(document.createElement(tag), props);
+    node.append(...kids);
+    return node;
+  };
+
+  /* The run that answered an endpoint, beside the value it describes. */
+  function prov(id, endpoint) {
+    const entry = mdb.entry(endpoint);
+    const answered = mdb.resolved(endpoint);
+    at(id).textContent = entry.absent
+      ? `${endpoint} · not carried (${entry.absent})`
+      : [endpoint, `run ${answered.run}`, when(answered.recordedAt), entry.how === "result entry" ? "from the cached result" : null]
+          .filter(Boolean).join(" · ");
+  }
+
+  const VERDICT = {
+    Hold: { tone: "fail", says: (s) => `${s.failed} of ${s.checks} checks failed. Fix the rows below before anything uses this batch.` },
+    "Use with care": { tone: "warn", says: (s) => `No check failed, but ${[s.warned ? `${s.warned} warned` : null, s.drifted.length ? `${list(s.drifted)} drifted` : null].filter(Boolean).join(" and ")}.` },
+    Ready: { tone: "pass", says: () => "Every check passed and no column drifted." },
+  };
+
+  async function drawSummary() {
+    prov("summary-prov", "profile.summary");
+    try {
+      const s = await mdb.value("profile.summary");
+      at("lede").textContent = `${count(s.rows)} new rows checked against ${count(s.reference_rows)} trusted ones.`;
+      const v = VERDICT[s.verdict];
+      at("verdict").className = `mdb-card verdict ${v.tone}`;
+      at("verdict").replaceChildren(
+        el("span", { className: "big", textContent: s.verdict }),
+        el("span", { className: "says", textContent: v.says(s) }),
+      );
+      const meter = el("div", { className: "meter" });
+      for (const [tone, n] of [["pass", s.passed], ["warn", s.warned], ["fail", s.failed]]) {
+        const bar = el("i", { className: tone });
+        bar.style.width = `${(n / s.checks) * 100}%`;
+        meter.append(bar);
+      }
+      const kpi = (label, value, note, extra) => el("div", { className: "mdb-card kpi" },
+        el("div", { className: "label", textContent: label }),
+        el("div", { className: "value", textContent: value }),
+        el("div", { className: "note", textContent: note }),
+        ...(extra ? [extra] : []));
+      at("kpis").replaceChildren(
+        kpi("Checks passed", `${s.passed} of ${s.checks}`, `${s.failed} failed, ${s.warned} warned`, meter),
+        kpi("Columns with gaps", `${s.missing_columns} of ${s.columns}`, "have at least one missing value"),
+        kpi("Drifted columns", String(s.drifted.length), s.drifted.length ? list(s.drifted) : "none moved far from the reference"),
+        kpi("Shifted columns", String(s.shifted.length), s.shifted.length ? list(s.shifted) : "none moved a little"),
+      );
+    } catch (err) {
+      mdb.render(at("verdict"), err);
+    }
+  }
+
+  let showAll = false;
+  async function drawChecks() {
+    prov("checks-prov", "profile.checks");
+    try {
+      const rows = records(await mdb.table("profile.checks"));
+      const shown = showAll ? rows : rows.slice(0, SHOWN);
+      const table = el("table", { className: "checks" },
+        el("thead", {}, el("tr", {},
+          el("th", { textContent: "Status" }), el("th", { textContent: "Check" }), el("th", { textContent: "Column" }),
+          el("th", { className: "num", textContent: "Failing rows" }), el("th", { className: "num", textContent: "Share" }),
+          el("th", { textContent: "Examples" }))),
+        el("tbody", {}, ...shown.map((r) => el("tr", { className: r.status === "pass" ? "passed-row" : "" },
+          el("td", {}, el("span", { className: `status ${r.status}`, textContent: { fail: "Failed", warn: "Warning", pass: "Passed" }[r.status] })),
+          el("td", { textContent: r.check }),
+          el("td", {}, el("code", { textContent: r.column })),
+          el("td", { className: "num", textContent: r.failing_rows ? count(r.failing_rows) : "–" }),
+          el("td", { className: "num", textContent: r.failing_rows ? pct(r.failing_share) : "–" }),
+          el("td", { className: "example", textContent: r.example || "" })))));
+      const kids = [table];
+      if (rows.length > SHOWN) {
+        kids.push(el("button", {
+          className: "more", type: "button",
+          textContent: showAll ? "Show fewer" : `Show all ${rows.length} checks`,
+          onclick: () => { showAll = !showAll; drawChecks(); },
+        }));
+      }
+      at("checks").replaceChildren(...kids);
+    } catch (err) {
+      mdb.render(at("checks"), err);
+    }
+  }
+
+  async function draw() {
+    const { manifest } = await mdb.ready();
+    const runs = manifest.runs.length;
+    at("page").textContent = manifest.asOf
+      ? `${runs} run${runs === 1 ? "" : "s"} · as of ${when(manifest.asOf)}`
+      : "never run";
+    prov("missing-prov", "profile.columns");
+    prov("drift-prov", "profile.columns");
+    prov("distributions-prov", "profile.distributions");
+    await Promise.all([
+      drawSummary(),
+      drawChecks(),
+      mdb.chart(at("missing"), "missing.vl.json"),
+      mdb.chart(at("drift"), "drift.vl.json"),
+      mdb.chart(at("distributions"), "distributions.vl.json"),
+    ]);
+  }
+
+  await draw();
+  mdb.on("change", draw); // under `mdb ui`, redraw when a run finishes
+</script>
+</body>
+</html>

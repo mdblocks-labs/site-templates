@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stores against target</title>
+  <link rel="stylesheet" href="mdb.css" />
+  <script src="mdb.js"></script>
+  <style>
+    /* Layout only: every colour is a `--mdb-*` token from `mdb.css`. */
+    .top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 24px; margin: 4px 0 12px; }
+    .eyebrow { display: flex; align-items: center; gap: 8px; margin: 0 0 2px; font-size: 12px; font-weight: 600; color: var(--mdb-text-muted); }
+    .tag { border: 1px solid var(--mdb-border-strong); border-radius: 999px; padding: 0 8px; font-size: 11px; font-weight: 500; line-height: 18px; }
+    .mdb-site h1 { font-size: 22px; line-height: 1.2; letter-spacing: -0.01em; margin: 0; }
+    .lede { margin: 2px 0 0; font-size: 13px; color: var(--mdb-text-muted); }
+    .mdb-prov { font-size: 11.5px; margin: 0; }
+
+    .kpis { display: grid; gap: 12px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .side { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+    .side .kpi-prov { margin: -4px 0 0; }
+    .kpi { padding: 14px 16px; }
+    .kpi .label { font-size: 13px; color: var(--mdb-text-muted); }
+    .kpi .value { font-size: 26px; font-weight: 600; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; margin: 2px 0; }
+    .kpi .value.fail { color: var(--mdb-alert); }
+    .kpi .note { font-size: 12px; color: var(--mdb-text-muted); font-variant-numeric: tabular-nums; }
+    .split { display: flex; height: 6px; margin-top: 8px; border-radius: 3px; overflow: hidden; background: var(--mdb-surface-2); }
+    .split i { display: block; height: 100%; }
+    .split .fail { background: var(--mdb-alert); } .split .warn { background: var(--mdb-attention); } .split .pass { background: var(--mdb-success); }
+    .kpi-prov { margin: 8px 0 0; }
+
+    .mdb-card { padding: 16px 18px; min-width: 0; }
+    .mdb-card h2 { margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--mdb-text); }
+    .caption { margin: 2px 0; font-size: 13px; color: var(--mdb-text-muted); }
+    .row { display: grid; gap: 16px; margin-top: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+    .row.lead { margin-top: 0; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: start; }
+    @media (max-width: 960px) { .row.lead { grid-template-columns: minmax(0, 1fr); } }
+    .row > .mdb-card { display: flex; flex-direction: column; }
+    .chart { padding-top: 12px; }
+    .row .chart { margin-top: auto; }
+
+    .behind { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13px; font-variant-numeric: tabular-nums; }
+    .behind th { text-align: right; font-size: 12px; font-weight: 600; color: var(--mdb-text-muted); padding: 6px 8px; border-bottom: 1px solid var(--mdb-border); }
+    .behind td { text-align: right; padding: 7px 8px; border-bottom: 1px solid var(--mdb-border); white-space: nowrap; }
+    .behind th:first-child, .behind td:first-child { text-align: left; }
+    .behind .sub { display: block; font-size: 12px; color: var(--mdb-text-muted); }
+    .behind .fail { color: var(--mdb-alert); font-weight: 600; }
+    .behind .warn { color: var(--mdb-attention); font-weight: 600; }
+    .behind .up { color: var(--mdb-success); } .behind .down { color: var(--mdb-alert); }
+    .foot { margin-top: 28px; font-size: 12px; color: var(--mdb-text-muted); }
+  </style>
+</head>
+<body>
+<main class="mdb-site">
+  <header class="top">
+    <div>
+      <p class="eyebrow">Wrenfield Garden Centres <span class="tag">Sample data</span></p>
+      <h1>Which stores are behind target?</h1>
+      <p class="lede" id="lede"></p>
+    </div>
+    <p class="mdb-prov" id="page"></p>
+  </header>
+
+  <div class="row lead">
+    <section class="mdb-card">
+      <h2>Where they are</h2>
+      <div class="chart" id="map"></div>
+      <p class="caption">Each circle is a store, as large as its sales; stores more than 10% behind are named. Point at one for its figures.</p>
+      <p class="mdb-prov" id="map-prov"></p>
+    </section>
+    <div class="side">
+    <div class="kpis" id="kpis"></div>
+    <p class="mdb-prov kpi-prov" id="summary-prov"></p>
+    <section class="mdb-card">
+      <h2>Furthest behind</h2>
+      <p class="caption">Sales against target for the year so far, and over the last three months: is the store catching up?</p>
+      <p class="mdb-prov" id="stores-prov"></p>
+      <div id="behind"></div>
+    </section>
+    </div>
+  </div>
+
+  <div class="row">
+    <section class="mdb-card">
+      <h2>By region</h2>
+      <p class="caption">Each region's sales against its target, weakest first.</p>
+      <p class="mdb-prov" id="regions-prov"></p>
+      <div class="chart" id="regions"></div>
+    </section>
+    <section class="mdb-card">
+      <h2>Month by month</h2>
+      <p class="caption">The whole chain's sales against its target. Garden centres sell most in spring.</p>
+      <p class="mdb-prov" id="monthly-prov"></p>
+      <div class="chart" id="monthly"></div>
+    </section>
+  </div>
+
+  <p class="foot">The towns are real; the stores, sales and targets are invented sample data for a made-up company. Map outlines from Natural Earth.</p>
+</main>
+<script type="module">
+  /// <reference path="mdb.d.ts" />
+  // Every output this page reads is listed under `reads:` in `site.md`, and
+  // `mdb.d.ts` types them: keep the three in step.
+  const CURRENCY = "GBP";
+  const SHOWN = 7; // stores in the list
+  const at = (id) => document.getElementById(id);
+  const when = (iso) => (iso ? `${iso.slice(0, 16).replace("T", " ")} UTC` : "");
+  const records = ({ columns, rows }) => rows.map((row) => Object.fromEntries(columns.map((c, i) => [c, row[i]])));
+  const money = (v) => new Intl.NumberFormat("en-GB", {
+    style: "currency", currency: CURRENCY, notation: "compact", maximumSignificantDigits: 3,
+  }).format(v);
+  const pct = (v, digits = 1) => `${(v * 100).toFixed(digits)}%`;
+  const signed = (v) => `${v >= 0 ? "+" : "−"}${pct(Math.abs(v))}`;
+  const month = (ym, opts = { month: "long", year: "numeric" }) =>
+    new Date(`${ym}-01T00:00:00Z`).toLocaleDateString("en-GB", { ...opts, timeZone: "UTC" });
+  const el = (tag, props = {}, ...kids) => {
+    const node = Object.assign(document.createElement(tag), props);
+    node.append(...kids);
+    return node;
+  };
+
+  /* The run that answered an endpoint, beside the value it describes. */
+  function prov(id, endpoint) {
+    const entry = mdb.entry(endpoint);
+    const answered = mdb.resolved(endpoint);
+    at(id).textContent = entry.absent
+      ? `${endpoint} · not carried (${entry.absent})`
+      : [endpoint, `run ${answered.run}`, when(answered.recordedAt), entry.how === "result entry" ? "from the cached result" : null]
+          .filter(Boolean).join(" · ");
+  }
+
+  async function drawSummary() {
+    prov("summary-prov", "attainment.summary");
+    try {
+      const s = await mdb.value("attainment.summary");
+      at("lede").textContent = `${s.stores} stores, sales against target from ${month(s.first_month, { month: "long" })} to ${month(s.through)}.`;
+      const split = el("div", { className: "split" });
+      for (const [tone, n] of [["fail", s.behind], ["warn", s.near], ["pass", s.ahead]]) {
+        const bar = el("i", { className: tone });
+        bar.style.width = `${(n / s.stores) * 100}%`;
+        split.append(bar);
+      }
+      const kpi = (label, value, note, tone, extra) => el("div", { className: "mdb-card kpi" },
+        el("div", { className: "label", textContent: label }),
+        el("div", { className: `value ${tone || ""}`, textContent: value }),
+        el("div", { className: "note", textContent: note }),
+        ...(extra ? [extra] : []));
+      at("kpis").replaceChildren(
+        kpi("Sales against target", signed(s.attainment - 1), `${money(s.sales)} sold, ${money(s.target)} planned`),
+        kpi("Stores behind", `${s.behind} of ${s.stores}`, `${s.near} near, ${s.ahead} ahead`, s.behind ? "fail" : "", split),
+        kpi("Shortfall of those behind", money(-s.shortfall), "sales they need to reach target"),
+        kpi("Weakest region", s.weakest_region, `${signed(s.weakest_attainment - 1)}; strongest is ${s.strongest_region}, ${signed(s.strongest_attainment - 1)}`),
+      );
+    } catch (err) {
+      mdb.render(at("kpis"), err);
+    }
+  }
+
+  async function drawBehind() {
+    prov("stores-prov", "attainment.stores");
+    try {
+      const rows = records(await mdb.table("attainment.stores")).filter((r) => r.status !== "Ahead").slice(0, SHOWN);
+      if (rows.length === 0) {
+        at("behind").replaceChildren(el("p", { className: "caption", textContent: "Every store is at or above target." }));
+        return;
+      }
+      at("behind").replaceChildren(el("table", { className: "behind" },
+        el("thead", {}, el("tr", {}, ...["Store", "Year to date", "Gap", "Last 3 months"].map((h) => el("th", { textContent: h })))),
+        el("tbody", {}, ...rows.map((r) => el("tr", {},
+          el("td", {}, r.town, el("span", { className: "sub", textContent: r.region })),
+          el("td", { className: r.status === "Behind" ? "fail" : "warn", textContent: signed(r.attainment - 1) }),
+          el("td", { textContent: money(r.gap) }),
+          el("td", { className: r.recent > r.attainment + 0.01 ? "up" : r.recent < r.attainment - 0.01 ? "down" : "",
+            textContent: `${signed(r.recent - 1)} ${r.recent > r.attainment + 0.01 ? "↑" : r.recent < r.attainment - 0.01 ? "↓" : ""}` }))))));
+    } catch (err) {
+      mdb.render(at("behind"), err);
+    }
+  }
+
+  async function draw() {
+    const { manifest } = await mdb.ready();
+    const runs = manifest.runs.length;
+    at("page").textContent = manifest.asOf
+      ? `${runs} run${runs === 1 ? "" : "s"} · as of ${when(manifest.asOf)}`
+      : "never run";
+    prov("map-prov", "attainment.stores");
+    prov("regions-prov", "attainment.regions");
+    prov("monthly-prov", "attainment.monthly");
+    await Promise.all([
+      drawSummary(),
+      drawBehind(),
+      mdb.chart(at("map"), "map.vl.json"),
+      mdb.chart(at("regions"), "regions.vl.json"),
+      mdb.chart(at("monthly"), "monthly.vl.json"),
+    ]);
+  }
+
+  await draw();
+  mdb.on("change", draw); // under `mdb ui`, redraw when a run finishes
+</script>
+</body>
+</html>

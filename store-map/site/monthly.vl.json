@@ -1,0 +1,110 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "The whole chain's sales and target, month by month.",
+  "data": {
+    "name": "attainment.monthly"
+  },
+  "transform": [
+    {
+      "fold": [
+        "sales",
+        "target"
+      ],
+      "as": [
+        "which",
+        "amount"
+      ]
+    },
+    {
+      "calculate": "datum.which == 'sales' ? 'Sales' : 'Target'",
+      "as": "Series"
+    },
+    {
+      "calculate": "toDate(datum.month + '-01T00:00:00')",
+      "as": "date"
+    },
+    {
+      "calculate": "(datum.amount < 0 ? '−£' : '£') + format(abs(datum.amount), ',.0f')",
+      "as": "Amount"
+    }
+  ],
+  "height": 240,
+  "width": "container",
+  "mark": {
+    "type": "line",
+    "point": {
+      "size": 28,
+      "filled": true
+    },
+    "strokeWidth": 2
+  },
+  "encoding": {
+    "x": {
+      "field": "date",
+      "type": "temporal",
+      "title": null,
+      "axis": {
+        "format": "%b",
+        "tickCount": 11
+      }
+    },
+    "y": {
+      "field": "amount",
+      "type": "quantitative",
+      "title": null,
+      "axis": {
+        "labelExpr": "'£' + format(datum.value, '.2~s')"
+      }
+    },
+    "color": {
+      "field": "Series",
+      "type": "nominal",
+      "title": null,
+      "scale": {
+        "domain": [
+          "Sales",
+          "Target"
+        ],
+        "range": [
+          "var(--mdb-type-table)",
+          "var(--mdb-border-strong)"
+        ]
+      }
+    },
+    "strokeDash": {
+      "field": "Series",
+      "type": "nominal",
+      "scale": {
+        "domain": [
+          "Sales",
+          "Target"
+        ],
+        "range": [
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            4
+          ]
+        ]
+      },
+      "legend": null
+    },
+    "tooltip": [
+      {
+        "field": "date",
+        "type": "temporal",
+        "title": "Month",
+        "format": "%B %Y"
+      },
+      {
+        "field": "Series"
+      },
+      {
+        "field": "Amount"
+      }
+    ]
+  }
+}

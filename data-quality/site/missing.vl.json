@@ -1,0 +1,88 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Share of rows missing a value, per column, in both batches.",
+  "data": {
+    "name": "profile.columns"
+  },
+  "transform": [
+    {
+      "filter": "datum.missing > 0 || datum.missing_reference > 0"
+    },
+    {
+      "fold": [
+        "missing",
+        "missing_reference"
+      ],
+      "as": [
+        "which",
+        "share"
+      ]
+    },
+    {
+      "calculate": "datum.which == 'missing' ? 'Current' : 'Reference'",
+      "as": "Batch"
+    }
+  ],
+  "height": 220,
+  "mark": {
+    "type": "bar"
+  },
+  "encoding": {
+    "y": {
+      "field": "column",
+      "type": "nominal",
+      "title": null,
+      "sort": {
+        "field": "missing",
+        "op": "max",
+        "order": "descending"
+      }
+    },
+    "x": {
+      "field": "share",
+      "type": "quantitative",
+      "title": "Rows missing a value",
+      "axis": {
+        "format": ".0%",
+        "tickCount": 5
+      }
+    },
+    "yOffset": {
+      "field": "Batch",
+      "sort": [
+        "Current",
+        "Reference"
+      ]
+    },
+    "color": {
+      "field": "Batch",
+      "type": "nominal",
+      "title": null,
+      "scale": {
+        "domain": [
+          "Current",
+          "Reference"
+        ],
+        "range": [
+          "var(--mdb-type-table)",
+          "var(--mdb-border-strong)"
+        ]
+      }
+    },
+    "tooltip": [
+      {
+        "field": "column",
+        "title": "Column"
+      },
+      {
+        "field": "Batch"
+      },
+      {
+        "field": "share",
+        "type": "quantitative",
+        "title": "Missing",
+        "format": ".2%"
+      }
+    ]
+  }
+}

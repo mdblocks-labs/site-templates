@@ -1,0 +1,13 @@
+[
+  { "column": "order_id", "check": "unique" },
+  { "column": "order_id", "check": "not_null" },
+  { "column": "customer_id", "check": "not_null" },
+  { "column": "country", "check": "missing", "warn": 0.02, "fail": 0.05 },
+  { "column": "email", "check": "missing", "warn": 0.01, "fail": 0.05 },
+  { "column": "order_date", "check": "between", "min": "2026-11-23", "max": "2026-11-29" },
+  { "column": "order_total", "check": "between", "min": 0, "max": 5000 },
+  { "column": "items", "check": "between", "min": 1, "max": 50 },
+  { "column": "discount_pct", "check": "between", "min": 0, "max": 100 },
+  { "column": "delivery_days", "check": "between", "min": 0, "max": 30 },
+  { "column": "payment_method", "check": "one_of", "values": ["card", "paypal", "bank_transfer", "gift_card"], "severity": "warn" }
+]

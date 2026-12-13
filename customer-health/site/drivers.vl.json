@@ -1,0 +1,22 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "What pulls the flagged accounts down: MRR per main drag, by band.",
+  "data": { "name": "score.drivers" },
+  "height": 170,
+  "mark": { "type": "bar" },
+  "encoding": {
+    "y": { "field": "driver", "type": "nominal", "title": null, "sort": { "op": "sum", "field": "mrr", "order": "descending" } },
+    "x": { "aggregate": "sum", "field": "mrr", "type": "quantitative", "title": "MRR", "axis": { "format": "$.2~s", "tickCount": 4 } },
+    "color": {
+      "field": "band", "type": "nominal", "title": null,
+      "scale": { "domain": ["At risk", "Watch"], "range": ["var(--mdb-alert)", "var(--mdb-attention)"] }
+    },
+    "order": { "field": "band", "sort": "ascending" },
+    "tooltip": [
+      { "field": "driver", "title": "Main drag" },
+      { "field": "band", "title": "Band" },
+      { "aggregate": "sum", "field": "accounts", "type": "quantitative", "title": "Accounts" },
+      { "aggregate": "sum", "field": "mrr", "type": "quantitative", "title": "MRR", "format": "$,.0f" }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+account,type,group
+Client projects,income,Income
+Retainers,income,Income
+Software licences,income,Income
+Workshops,income,Income
+Salaries,cost,People
+Contractors,cost,People
+Benefits,cost,People
+Rent,cost,Office
+Utilities,cost,Office
+Software,cost,Tools
+Cloud hosting,cost,Tools
+Hardware,cost,Tools
+Marketing,cost,Growth
+Travel,cost,Growth
+Events,cost,Growth
+Accounting and legal,cost,Other
+Insurance,cost,Other

@@ -1,0 +1,99 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Precision, recall and F1 for each class.",
+  "data": {
+    "name": "evaluate.per_class"
+  },
+  "transform": [
+    {
+      "fold": [
+        "precision",
+        "recall",
+        "f1"
+      ],
+      "as": [
+        "key",
+        "value"
+      ]
+    },
+    {
+      "calculate": "datum.key == 'f1' ? 'F1' : upper(substring(datum.key, 0, 1)) + substring(datum.key, 1)",
+      "as": "Measure"
+    }
+  ],
+  "height": 260,
+  "mark": {
+    "type": "bar"
+  },
+  "encoding": {
+    "y": {
+      "field": "class",
+      "type": "nominal",
+      "title": null,
+      "sort": {
+        "field": "support",
+        "order": "descending"
+      }
+    },
+    "x": {
+      "field": "value",
+      "type": "quantitative",
+      "title": null,
+      "scale": {
+        "domain": [
+          0,
+          1
+        ]
+      },
+      "axis": {
+        "format": ".0%",
+        "tickCount": 5
+      }
+    },
+    "yOffset": {
+      "field": "Measure",
+      "sort": [
+        "Precision",
+        "Recall",
+        "F1"
+      ]
+    },
+    "color": {
+      "field": "Measure",
+      "type": "nominal",
+      "title": null,
+      "scale": {
+        "domain": [
+          "Precision",
+          "Recall",
+          "F1"
+        ],
+        "range": [
+          "var(--mdb-type-table)",
+          "var(--mdb-type-bytes)",
+          "var(--mdb-type-json)"
+        ]
+      }
+    },
+    "tooltip": [
+      {
+        "field": "class",
+        "title": "Class"
+      },
+      {
+        "field": "Measure"
+      },
+      {
+        "field": "value",
+        "type": "quantitative",
+        "title": "Value",
+        "format": ".1%"
+      },
+      {
+        "field": "support",
+        "type": "quantitative",
+        "title": "Examples"
+      }
+    ]
+  }
+}

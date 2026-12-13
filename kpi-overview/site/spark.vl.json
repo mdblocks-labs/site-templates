@@ -1,0 +1,18 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "One KPI's value per day: this month in the series hue, last month in grey. The page sets `metric`.",
+  "data": { "name": "kpis.daily_values" },
+  "params": [{ "name": "metric", "value": "revenue" }],
+  "transform": [{ "filter": "datum.metric == metric && isValid(datum.value)" }],
+  "height": 44,
+  "padding": 0,
+  "encoding": {
+    "x": { "field": "day", "type": "quantitative", "axis": null, "scale": { "domain": [1, 31] } },
+    "y": { "field": "value", "type": "quantitative", "axis": null, "scale": { "zero": false } },
+    "color": {
+      "field": "month", "type": "ordinal", "legend": null,
+      "scale": { "range": ["var(--mdb-border-strong)", "var(--mdb-type-table)"] }
+    }
+  },
+  "mark": { "type": "line", "strokeWidth": 1.75, "tooltip": false, "interpolate": "monotone" }
+}

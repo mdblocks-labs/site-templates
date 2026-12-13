@@ -1,0 +1,1501 @@
+id,text,actual,predicted,confidence
+T-20410,Refund for the annual plan please for our team,Billing,Billing,0.907
+T-20411,Can tasks repeat every second Tuesday,Feature request,Feature request,0.901
+T-20412,The board view is blank after the update since yesterday,Bug report,Bug report,0.924
+T-20413,I was charged twice this month,Billing,Billing,0.963
+T-20414,How do I share a board with a client for our team,How-to,How-to,0.941
+T-20415,Why did my bill go up on the Growth plan,Billing,Billing,0.935
+T-20416,Mobile app crashes when I attach a photo on the Growth plan,Bug report,Bug report,0.946
+T-20417,Refund for the annual plan please for our team,Billing,Billing,0.951
+T-20418,Would love dark mode on mobile,Feature request,Feature request,0.936
+T-20419,Reset link expired before I used it since yesterday,Account access,Account access,0.927
+T-20420,Change the billing email — urgent,Billing,Billing,0.772
+T-20421,Transfer ownership of the workspace,Account access,Billing,0.625
+T-20422,Card declined but the payment went through for our team,Billing,Billing,0.773
+T-20423,Card declined but the payment went through since yesterday,Billing,Billing,0.663
+T-20424,Why did my bill go up — urgent,Billing,Billing,0.938
+T-20425,Why did my bill go up for our team,Billing,Billing,0.922
+T-20426,Where do I set working hours for our team,How-to,How-to,0.834
+T-20427,Remove a former employee's access on the Growth plan,Account access,Account access,0.539
+T-20428,Would love dark mode on mobile for our team,Feature request,Feature request,0.862
+T-20429,Card declined but the payment went through — urgent,Billing,Billing,0.824
+T-20430,Search returns nothing for exact names (third time asking),Bug report,Bug report,0.985
+T-20431,Dates show a day early in the calendar,Bug report,Bug report,0.989
+T-20432,Reset link expired before I used it for our team,Account access,Account access,0.871
+T-20433,An API for time entries would help on the Growth plan,Feature request,Feature request,0.937
+T-20434,Please add a Gantt view (third time asking),Feature request,Feature request,0.949
+T-20435,Refund for the annual plan please,Billing,Billing,0.728
+T-20436,Refund for the annual plan please — urgent,Billing,Billing,0.887
+T-20437,An API for time entries would help since yesterday,Feature request,Feature request,0.819
+T-20438,Would love dark mode on mobile,Feature request,Feature request,0.957
+T-20439,Locked out after too many tries since yesterday,Account access,Account access,0.941
+T-20440,Where do I set working hours for our team,How-to,How-to,0.890
+T-20441,An API for time entries would help,Feature request,Feature request,0.898
+T-20442,Dates show a day early in the calendar on the Growth plan,Bug report,How-to,0.553
+T-20443,Remove a former employee's access for our team,Account access,Account access,0.929
+T-20444,I was charged twice this month — urgent,Billing,Billing,0.718
+T-20445,An API for time entries would help for our team,Feature request,How-to,0.199
+T-20446,I was charged twice this month since yesterday,Billing,Billing,0.746
+T-20447,I can't log in after changing my email (third time asking),Account access,Account access,0.767
+T-20448,Export to CSV hangs at 99% on the Growth plan,Bug report,Bug report,0.931
+T-20449,Remove a former employee's access on the Growth plan,Account access,Account access,0.750
+T-20450,Change the billing email since yesterday,Billing,Billing,0.925
+T-20451,Where do I set working hours (third time asking),How-to,How-to,0.549
+T-20452,I was charged twice this month on the Growth plan,Billing,Billing,0.841
+T-20453,I can't log in after changing my email on the Growth plan,Account access,Account access,0.505
+T-20454,Can I get an invoice with our VAT number since yesterday,Billing,Billing,0.826
+T-20455,An API for time entries would help since yesterday,Feature request,Feature request,0.894
+T-20456,Mobile app crashes when I attach a photo,Bug report,Bug report,0.805
+T-20457,Can I import tasks from a spreadsheet for our team,How-to,How-to,0.960
+T-20458,Why did my bill go up,Billing,Billing,0.758
+T-20459,Locked out after too many tries on the Growth plan,Account access,Account access,0.835
+T-20460,Refund for the annual plan please since yesterday,Billing,Billing,0.845
+T-20461,The board view is blank after the update on the Growth plan,Bug report,Bug report,0.963
+T-20462,Notifications arrive twice,Bug report,Bug report,0.937
+T-20463,Please add a Gantt view for our team,Feature request,Feature request,0.901
+T-20464,Allow comments on attachments,Feature request,Feature request,0.756
+T-20465,How do I add a custom field on the Growth plan,How-to,How-to,0.911
+T-20466,Where do I set working hours on the Growth plan,How-to,How-to,0.959
+T-20467,Where do I set working hours,How-to,Bug report,0.526
+T-20468,Mobile app crashes when I attach a photo since yesterday,Bug report,How-to,0.424
+T-20469,I was charged twice this month for our team,Billing,Billing,0.951
+T-20470,Why did my bill go up for our team,Billing,Billing,0.904
+T-20471,Where do I set working hours (third time asking),How-to,Bug report,0.599
+T-20472,Card declined but the payment went through,Billing,Billing,0.924
+T-20473,How do I share a board with a client on the Growth plan,How-to,How-to,0.887
+T-20474,Remove a former employee's access for our team,Account access,Account access,0.815
+T-20475,Refund for the annual plan please — urgent,Billing,Billing,0.910
+T-20476,Remove a former employee's access — urgent,Account access,Account access,0.715
+T-20477,How do I archive a finished project since yesterday,How-to,How-to,0.759
+T-20478,Export to CSV hangs at 99%,Bug report,Bug report,0.823
+T-20479,Would love dark mode on mobile — urgent,Feature request,Feature request,0.909
+T-20480,Dates show a day early in the calendar,Bug report,Bug report,0.741
+T-20481,Can I get an invoice with our VAT number since yesterday,Billing,Account access,0.652
+T-20482,Can I get an invoice with our VAT number since yesterday,Billing,Billing,0.862
+T-20483,Mobile app crashes when I attach a photo for our team,Bug report,Bug report,0.884
+T-20484,Can I get an invoice with our VAT number on the Growth plan,Billing,Billing,0.921
+T-20485,Dates show a day early in the calendar since yesterday,Bug report,Bug report,0.809
+T-20486,Why did my bill go up — urgent,Billing,How-to,0.312
+T-20487,Dates show a day early in the calendar for our team,Bug report,Bug report,0.948
+T-20488,I can't log in after changing my email,Account access,Account access,0.871
+T-20489,I was charged twice this month — urgent,Billing,Billing,0.969
+T-20490,Remove a former employee's access — urgent,Account access,Billing,0.844
+T-20491,Notifications arrive twice — urgent,Bug report,Bug report,0.966
+T-20492,How do I add a custom field since yesterday,How-to,How-to,0.836
+T-20493,Search returns nothing for exact names for our team,Bug report,Bug report,0.844
+T-20494,The board view is blank after the update (third time asking),Bug report,Bug report,0.908
+T-20495,Mobile app crashes when I attach a photo on the Growth plan,Bug report,Bug report,0.797
+T-20496,An API for time entries would help since yesterday,Feature request,How-to,0.690
+T-20497,Refund for the annual plan please — urgent,Billing,Billing,0.916
+T-20498,I was charged twice this month,Billing,Billing,0.883
+T-20499,Search returns nothing for exact names (third time asking),Bug report,Bug report,0.859
+T-20500,Can I import tasks from a spreadsheet (third time asking),How-to,How-to,0.899
+T-20501,Why did my bill go up,Billing,Billing,0.883
+T-20502,Search returns nothing for exact names for our team,Bug report,Bug report,0.913
+T-20503,I can't log in after changing my email since yesterday,Account access,Account access,0.995
+T-20504,How do I share a board with a client since yesterday,How-to,How-to,0.955
+T-20505,Where do I set working hours for our team,How-to,How-to,0.827
+T-20506,Export to CSV hangs at 99% for our team,Bug report,Bug report,0.955
+T-20507,Mobile app crashes when I attach a photo since yesterday,Bug report,Bug report,0.751
+T-20508,The board view is blank after the update (third time asking),Bug report,Bug report,0.878
+T-20509,Remove a former employee's access for our team,Account access,Account access,0.967
+T-20510,How do I archive a finished project (third time asking),How-to,How-to,0.890
+T-20511,Is there a keyboard shortcut for new tasks on the Growth plan,How-to,How-to,0.799
+T-20512,I was charged twice this month,Billing,Account access,0.858
+T-20513,Search returns nothing for exact names on the Growth plan,Bug report,Bug report,0.920
+T-20514,Can I get an invoice with our VAT number for our team,Billing,Billing,0.891
+T-20515,Let us colour-code tags — urgent,Feature request,Feature request,0.858
+T-20516,How do I archive a finished project — urgent,How-to,How-to,0.827
+T-20517,Refund for the annual plan please,Billing,Account access,0.676
+T-20518,The board view is blank after the update — urgent,Bug report,Bug report,0.838
+T-20519,Can I import tasks from a spreadsheet since yesterday,How-to,How-to,0.919
+T-20520,Can I import tasks from a spreadsheet,How-to,Bug report,0.801
+T-20521,How do I add a custom field — urgent,How-to,How-to,0.980
+T-20522,Can I import tasks from a spreadsheet,How-to,How-to,0.892
+T-20523,Export to CSV hangs at 99% since yesterday,Bug report,Bug report,0.757
+T-20524,Locked out after too many tries on the Growth plan,Account access,Account access,0.927
+T-20525,Dates show a day early in the calendar (third time asking),Bug report,Bug report,0.945
+T-20526,Please add a Gantt view (third time asking),Feature request,Feature request,0.885
+T-20527,Two-factor codes stopped working (third time asking),Account access,Account access,0.936
+T-20528,Refund for the annual plan please,Billing,Billing,0.839
+T-20529,Can I get an invoice with our VAT number since yesterday,Billing,Billing,0.743
+T-20530,How do I add a custom field,How-to,How-to,0.836
+T-20531,Where do I set working hours — urgent,How-to,How-to,0.752
+T-20532,Mobile app crashes when I attach a photo (third time asking),Bug report,Bug report,0.878
+T-20533,Dates show a day early in the calendar on the Growth plan,Bug report,How-to,0.896
+T-20534,I can't log in after changing my email since yesterday,Account access,Account access,0.859
+T-20535,Locked out after too many tries,Account access,Account access,0.958
+T-20536,I was charged twice this month (third time asking),Billing,Billing,0.941
+T-20537,I was charged twice this month on the Growth plan,Billing,Billing,0.946
+T-20538,Refund for the annual plan please for our team,Billing,Billing,0.855
+T-20539,Can tasks repeat every second Tuesday on the Growth plan,Feature request,Feature request,0.725
+T-20540,Where do I set working hours on the Growth plan,How-to,Bug report,0.843
+T-20541,Is there a keyboard shortcut for new tasks — urgent,How-to,Billing,0.790
+T-20542,Allow comments on attachments (third time asking),Feature request,Feature request,0.774
+T-20543,Can I import tasks from a spreadsheet — urgent,How-to,How-to,0.873
+T-20544,Card declined but the payment went through,Billing,Billing,0.802
+T-20545,How do I add a custom field since yesterday,How-to,How-to,0.843
+T-20546,Reset link expired before I used it since yesterday,Account access,Account access,0.978
+T-20547,Transfer ownership of the workspace,Account access,Account access,0.755
+T-20548,Mobile app crashes when I attach a photo,Bug report,How-to,0.646
+T-20549,I can't log in after changing my email for our team,Account access,Account access,0.721
+T-20550,An API for time entries would help since yesterday,Feature request,Feature request,0.952
+T-20551,Dates show a day early in the calendar on the Growth plan,Bug report,Bug report,0.899
+T-20552,Two-factor codes stopped working for our team,Account access,Account access,0.781
+T-20553,Why did my bill go up,Billing,Billing,0.678
+T-20554,Can I import tasks from a spreadsheet since yesterday,How-to,How-to,0.829
+T-20555,Change the billing email — urgent,Billing,Billing,0.923
+T-20556,Dates show a day early in the calendar,Bug report,How-to,0.430
+T-20557,Remove a former employee's access on the Growth plan,Account access,Account access,0.982
+T-20558,An API for time entries would help,Feature request,Feature request,0.940
+T-20559,Dates show a day early in the calendar for our team,Bug report,Bug report,0.467
+T-20560,Allow comments on attachments since yesterday,Feature request,Feature request,0.981
+T-20561,The board view is blank after the update (third time asking),Bug report,How-to,0.638
+T-20562,Refund for the annual plan please — urgent,Billing,Billing,0.921
+T-20563,Can I import tasks from a spreadsheet since yesterday,How-to,Bug report,0.592
+T-20564,Mobile app crashes when I attach a photo on the Growth plan,Bug report,Bug report,0.797
+T-20565,Card declined but the payment went through since yesterday,Billing,Billing,0.983
+T-20566,Please add a Gantt view — urgent,Feature request,Feature request,0.982
+T-20567,Can I get an invoice with our VAT number,Billing,Billing,0.702
+T-20568,Locked out after too many tries for our team,Account access,Billing,0.696
+T-20569,Can tasks repeat every second Tuesday,Feature request,Feature request,0.975
+T-20570,Why did my bill go up — urgent,Billing,Billing,0.930
+T-20571,Dates show a day early in the calendar since yesterday,Bug report,Bug report,0.960
+T-20572,Notifications arrive twice since yesterday,Bug report,Bug report,0.876
+T-20573,I was charged twice this month on the Growth plan,Billing,Billing,0.929
+T-20574,How do I add a custom field — urgent,How-to,How-to,0.844
+T-20575,Transfer ownership of the workspace on the Growth plan,Account access,Account access,0.918
+T-20576,Notifications arrive twice,Bug report,Bug report,0.928
+T-20577,Notifications arrive twice for our team,Bug report,Bug report,0.916
+T-20578,Can I get an invoice with our VAT number since yesterday,Billing,Billing,0.933
+T-20579,Transfer ownership of the workspace on the Growth plan,Account access,Account access,0.932
+T-20580,How do I share a board with a client on the Growth plan,How-to,How-to,0.783
+T-20581,Can I get an invoice with our VAT number,Billing,Billing,0.912
+T-20582,Can I get an invoice with our VAT number — urgent,Billing,Billing,0.848
+T-20583,Transfer ownership of the workspace (third time asking),Account access,Billing,0.474
+T-20584,Can I import tasks from a spreadsheet,How-to,How-to,0.955
+T-20585,Card declined but the payment went through (third time asking),Billing,Billing,0.928
+T-20586,Where do I set working hours for our team,How-to,How-to,0.947
+T-20587,Can I import tasks from a spreadsheet for our team,How-to,How-to,0.910
+T-20588,Why did my bill go up — urgent,Billing,Billing,0.744
+T-20589,Refund for the annual plan please for our team,Billing,Billing,0.912
+T-20590,Can I import tasks from a spreadsheet for our team,How-to,Bug report,0.749
+T-20591,Why did my bill go up for our team,Billing,Billing,0.626
+T-20592,Refund for the annual plan please,Billing,Billing,0.724
+T-20593,Two-factor codes stopped working,Account access,Account access,0.897
+T-20594,Two-factor codes stopped working on the Growth plan,Account access,Account access,0.857
+T-20595,Change the billing email since yesterday,Billing,Billing,0.831
+T-20596,Please add a Gantt view for our team,Feature request,Feature request,0.967
+T-20597,I can't log in after changing my email for our team,Account access,Account access,0.873
+T-20598,Notifications arrive twice (third time asking),Bug report,How-to,0.617
+T-20599,Export to CSV hangs at 99% for our team,Bug report,Bug report,0.925
+T-20600,Refund for the annual plan please — urgent,Billing,Billing,0.514
+T-20601,The board view is blank after the update (third time asking),Bug report,Bug report,0.881
+T-20602,Where do I set working hours (third time asking),How-to,How-to,0.949
+T-20603,How do I share a board with a client since yesterday,How-to,How-to,0.982
+T-20604,How do I add a custom field on the Growth plan,How-to,How-to,0.840
+T-20605,Would love dark mode on mobile (third time asking),Feature request,Feature request,0.986
+T-20606,Change the billing email (third time asking),Billing,Billing,0.934
+T-20607,Remove a former employee's access (third time asking),Account access,Billing,0.671
+T-20608,Card declined but the payment went through since yesterday,Billing,Billing,0.893
+T-20609,Dates show a day early in the calendar since yesterday,Bug report,Bug report,0.781
+T-20610,Remove a former employee's access (third time asking),Account access,Account access,0.860
+T-20611,Can I import tasks from a spreadsheet,How-to,How-to,0.783
+T-20612,Refund for the annual plan please on the Growth plan,Billing,Billing,0.849
+T-20613,How do I add a custom field for our team,How-to,How-to,0.966
+T-20614,Why did my bill go up on the Growth plan,Billing,Billing,0.768
+T-20615,Reset link expired before I used it (third time asking),Account access,Account access,0.901
+T-20616,Dates show a day early in the calendar on the Growth plan,Bug report,Bug report,0.906
+T-20617,Dates show a day early in the calendar — urgent,Bug report,Bug report,0.923
+T-20618,How do I share a board with a client on the Growth plan,How-to,How-to,0.773
+T-20619,Search returns nothing for exact names,Bug report,Bug report,0.829
+T-20620,Transfer ownership of the workspace for our team,Account access,Billing,0.746
+T-20621,Export to CSV hangs at 99% since yesterday,Bug report,Bug report,0.994
+T-20622,Dates show a day early in the calendar (third time asking),Bug report,Bug report,0.981
+T-20623,Search returns nothing for exact names,Bug report,Bug report,0.815
+T-20624,The board view is blank after the update — urgent,Bug report,Bug report,0.956
+T-20625,Refund for the annual plan please for our team,Billing,Billing,0.758
+T-20626,Why did my bill go up,Billing,Billing,0.925
+T-20627,Two-factor codes stopped working,Account access,Account access,0.909
+T-20628,How do I add a custom field — urgent,How-to,How-to,0.983
+T-20629,Two-factor codes stopped working for our team,Account access,Account access,0.946
+T-20630,Card declined but the payment went through — urgent,Billing,Billing,0.929
+T-20631,Card declined but the payment went through,Billing,Billing,0.793
+T-20632,How do I archive a finished project since yesterday,How-to,How-to,0.889
+T-20633,Reset link expired before I used it — urgent,Account access,Billing,0.582
+T-20634,Notifications arrive twice (third time asking),Bug report,Bug report,0.982
+T-20635,I was charged twice this month — urgent,Billing,Billing,0.913
+T-20636,How do I add a custom field on the Growth plan,How-to,How-to,0.806
+T-20637,Two-factor codes stopped working since yesterday,Account access,Account access,0.885
+T-20638,I was charged twice this month (third time asking),Billing,Billing,0.964
+T-20639,Please add a Gantt view,Feature request,Feature request,0.824
+T-20640,Is there a keyboard shortcut for new tasks for our team,How-to,How-to,0.920
+T-20641,Where do I set working hours — urgent,How-to,How-to,0.951
+T-20642,The board view is blank after the update since yesterday,Bug report,Bug report,0.763
+T-20643,Can I import tasks from a spreadsheet,How-to,Billing,0.370
+T-20644,Change the billing email since yesterday,Billing,Billing,0.625
+T-20645,The board view is blank after the update on the Growth plan,Bug report,Bug report,0.772
+T-20646,Why did my bill go up for our team,Billing,Billing,0.843
+T-20647,I was charged twice this month for our team,Billing,Billing,0.965
+T-20648,Why did my bill go up on the Growth plan,Billing,Billing,0.917
+T-20649,Is there a keyboard shortcut for new tasks (third time asking),How-to,How-to,0.856
+T-20650,Refund for the annual plan please since yesterday,Billing,Account access,0.913
+T-20651,Please add a Gantt view for our team,Feature request,Feature request,0.841
+T-20652,Search returns nothing for exact names,Bug report,Bug report,0.847
+T-20653,How do I share a board with a client on the Growth plan,How-to,How-to,0.901
+T-20654,Would love dark mode on mobile (third time asking),Feature request,Feature request,0.979
+T-20655,I was charged twice this month for our team,Billing,Billing,0.988
+T-20656,The board view is blank after the update on the Growth plan,Bug report,Bug report,0.946
+T-20657,Search returns nothing for exact names since yesterday,Bug report,Bug report,0.959
+T-20658,Can I import tasks from a spreadsheet on the Growth plan,How-to,How-to,0.793
+T-20659,Dates show a day early in the calendar — urgent,Bug report,Bug report,0.890
+T-20660,Remove a former employee's access — urgent,Account access,Account access,0.677
+T-20661,How do I share a board with a client — urgent,How-to,How-to,0.854
+T-20662,Why did my bill go up (third time asking),Billing,Billing,0.917
+T-20663,Change the billing email for our team,Billing,Billing,0.834
+T-20664,Can tasks repeat every second Tuesday — urgent,Feature request,Feature request,0.778
+T-20665,Search returns nothing for exact names (third time asking),Bug report,Bug report,0.954
+T-20666,Reset link expired before I used it on the Growth plan,Account access,Account access,0.939
+T-20667,Two-factor codes stopped working,Account access,Account access,0.826
+T-20668,Refund for the annual plan please (third time asking),Billing,Billing,0.982
+T-20669,Dates show a day early in the calendar — urgent,Bug report,Bug report,0.968
+T-20670,I can't log in after changing my email (third time asking),Account access,Account access,0.994
+T-20671,Can I get an invoice with our VAT number — urgent,Billing,Billing,0.963
+T-20672,Locked out after too many tries (third time asking),Account access,Account access,0.832
+T-20673,Dates show a day early in the calendar on the Growth plan,Bug report,Bug report,0.896
+T-20674,Mobile app crashes when I attach a photo (third time asking),Bug report,Bug report,0.702
+T-20675,Locked out after too many tries since yesterday,Account access,Account access,0.982
+T-20676,An API for time entries would help since yesterday,Feature request,How-to,0.411
+T-20677,Remove a former employee's access for our team,Account access,Account access,0.874
+T-20678,How do I archive a finished project for our team,How-to,Bug report,0.642
+T-20679,Where do I set working hours,How-to,How-to,0.993
+T-20680,Can I get an invoice with our VAT number (third time asking),Billing,Billing,0.949
+T-20681,Can tasks repeat every second Tuesday for our team,Feature request,How-to,0.853
+T-20682,The board view is blank after the update for our team,Bug report,How-to,0.482
+T-20683,Export to CSV hangs at 99% on the Growth plan,Bug report,Bug report,0.487
+T-20684,How do I add a custom field for our team,How-to,How-to,0.799
+T-20685,Can I get an invoice with our VAT number on the Growth plan,Billing,Account access,0.714
+T-20686,How do I archive a finished project since yesterday,How-to,How-to,0.593
+T-20687,Is there a keyboard shortcut for new tasks since yesterday,How-to,How-to,0.784
+T-20688,Locked out after too many tries — urgent,Account access,Billing,0.383
+T-20689,Change the billing email — urgent,Billing,Billing,0.907
+T-20690,Notifications arrive twice,Bug report,Feature request,0.402
+T-20691,Reset link expired before I used it — urgent,Account access,Account access,0.566
+T-20692,Can I import tasks from a spreadsheet (third time asking),How-to,How-to,0.905
+T-20693,Search returns nothing for exact names since yesterday,Bug report,Bug report,0.644
+T-20694,I can't log in after changing my email,Account access,Account access,0.897
+T-20695,Can I get an invoice with our VAT number — urgent,Billing,Billing,0.944
+T-20696,I was charged twice this month — urgent,Billing,Billing,0.823
+T-20697,How do I add a custom field,How-to,How-to,0.771
+T-20698,Can tasks repeat every second Tuesday,Feature request,Feature request,0.921
+T-20699,I was charged twice this month (third time asking),Billing,Billing,0.880
+T-20700,I can't log in after changing my email — urgent,Account access,Account access,0.738
+T-20701,How do I share a board with a client for our team,How-to,How-to,0.922
+T-20702,Can I get an invoice with our VAT number — urgent,Billing,Billing,0.886
+T-20703,Export to CSV hangs at 99% (third time asking),Bug report,Bug report,0.758
+T-20704,Notifications arrive twice for our team,Bug report,How-to,0.207
+T-20705,Can I get an invoice with our VAT number for our team,Billing,Billing,0.993
+T-20706,Transfer ownership of the workspace (third time asking),Account access,Billing,0.701
+T-20707,An API for time entries would help (third time asking),Feature request,Feature request,0.848
+T-20708,Can I import tasks from a spreadsheet — urgent,How-to,How-to,0.840
+T-20709,I was charged twice this month for our team,Billing,Billing,0.911
+T-20710,An API for time entries would help — urgent,Feature request,Feature request,0.621
+T-20711,Allow comments on attachments,Feature request,How-to,0.444
+T-20712,Two-factor codes stopped working for our team,Account access,Account access,0.749
+T-20713,How do I share a board with a client,How-to,How-to,0.606
+T-20714,Export to CSV hangs at 99%,Bug report,Bug report,0.650
+T-20715,Mobile app crashes when I attach a photo,Bug report,Bug report,0.811
+T-20716,Card declined but the payment went through,Billing,Billing,0.988
+T-20717,Export to CSV hangs at 99%,Bug report,Bug report,0.629
+T-20718,Why did my bill go up,Billing,Billing,0.979
+T-20719,Can I get an invoice with our VAT number for our team,Billing,Billing,0.958
+T-20720,Search returns nothing for exact names — urgent,Bug report,Bug report,0.851
+T-20721,Mobile app crashes when I attach a photo for our team,Bug report,Bug report,0.974
+T-20722,Locked out after too many tries for our team,Account access,Account access,0.933
+T-20723,I was charged twice this month (third time asking),Billing,Billing,0.968
+T-20724,Can I get an invoice with our VAT number since yesterday,Billing,Billing,0.993
+T-20725,I was charged twice this month on the Growth plan,Billing,Billing,0.595
+T-20726,Dates show a day early in the calendar — urgent,Bug report,Bug report,0.907
+T-20727,Mobile app crashes when I attach a photo — urgent,Bug report,How-to,0.606
+T-20728,Dates show a day early in the calendar,Bug report,Bug report,0.896
+T-20729,Can I import tasks from a spreadsheet (third time asking),How-to,How-to,0.835
+T-20730,Locked out after too many tries on the Growth plan,Account access,Account access,0.962
+T-20731,Why did my bill go up,Billing,Account access,0.509
+T-20732,Can I get an invoice with our VAT number (third time asking),Billing,Account access,0.290
+T-20733,Transfer ownership of the workspace for our team,Account access,Account access,0.985
+T-20734,How do I share a board with a client on the Growth plan,How-to,Bug report,0.819
+T-20735,Notifications arrive twice since yesterday,Bug report,Bug report,0.865
+T-20736,Change the billing email for our team,Billing,Billing,0.477
+T-20737,Mobile app crashes when I attach a photo for our team,Bug report,How-to,0.523
+T-20738,An API for time entries would help (third time asking),Feature request,Feature request,0.885
+T-20739,Export to CSV hangs at 99% since yesterday,Bug report,Bug report,0.814
+T-20740,Export to CSV hangs at 99% (third time asking),Bug report,Bug report,0.979
+T-20741,How do I add a custom field (third time asking),How-to,How-to,0.360
+T-20742,Notifications arrive twice — urgent,Bug report,Bug report,0.996
+T-20743,The board view is blank after the update since yesterday,Bug report,How-to,0.694
+T-20744,Search returns nothing for exact names on the Growth plan,Bug report,How-to,0.361
+T-20745,I can't log in after changing my email on the Growth plan,Account access,Account access,0.733
+T-20746,Refund for the annual plan please on the Growth plan,Billing,Billing,0.968
+T-20747,How do I add a custom field for our team,How-to,Bug report,0.588
+T-20748,Search returns nothing for exact names on the Growth plan,Bug report,Bug report,0.817
+T-20749,Two-factor codes stopped working (third time asking),Account access,Account access,0.929
+T-20750,Export to CSV hangs at 99% (third time asking),Bug report,Bug report,0.882
+T-20751,I can't log in after changing my email (third time asking),Account access,Account access,0.906
+T-20752,Remove a former employee's access,Account access,Account access,0.897
+T-20753,Mobile app crashes when I attach a photo on the Growth plan,Bug report,Bug report,0.930
+T-20754,Please add a Gantt view since yesterday,Feature request,Feature request,0.964
+T-20755,Card declined but the payment went through (third time asking),Billing,Billing,0.983
+T-20756,Notifications arrive twice — urgent,Bug report,Bug report,0.920
+T-20757,Card declined but the payment went through for our team,Billing,Billing,0.942
+T-20758,Refund for the annual plan please,Billing,Billing,0.709
+T-20759,Please add a Gantt view — urgent,Feature request,Feature request,0.847
+T-20760,Let us colour-code tags (third time asking),Feature request,Feature request,0.918
+T-20761,Is there a keyboard shortcut for new tasks since yesterday,How-to,How-to,0.788
+T-20762,The board view is blank after the update for our team,Bug report,How-to,0.220
+T-20763,Would love dark mode on mobile since yesterday,Feature request,Billing,0.309
+T-20764,Allow comments on attachments (third time asking),Feature request,Feature request,0.962
+T-20765,Change the billing email,Billing,Billing,0.671
+T-20766,How do I add a custom field (third time asking),How-to,How-to,0.925
+T-20767,Change the billing email on the Growth plan,Billing,Account access,0.675
+T-20768,Change the billing email for our team,Billing,Billing,0.739
+T-20769,How do I archive a finished project since yesterday,How-to,How-to,0.852
+T-20770,Mobile app crashes when I attach a photo (third time asking),Bug report,Bug report,0.930
+T-20771,I was charged twice this month (third time asking),Billing,Billing,0.989
+T-20772,Two-factor codes stopped working since yesterday,Account access,Account access,0.818
+T-20773,Where do I set working hours — urgent,How-to,Bug report,0.272
+T-20774,Why did my bill go up since yesterday,Billing,Billing,0.923
+T-20775,Is there a keyboard shortcut for new tasks (third time asking),How-to,How-to,0.871
+T-20776,Is there a keyboard shortcut for new tasks (third time asking),How-to,How-to,0.782
+T-20777,Where do I set working hours for our team,How-to,How-to,0.742
+T-20778,Notifications arrive twice — urgent,Bug report,Feature request,0.602
+T-20779,Refund for the annual plan please — urgent,Billing,Billing,0.770
+T-20780,The board view is blank after the update for our team,Bug report,Bug report,0.887
+T-20781,How do I add a custom field since yesterday,How-to,How-to,0.981
+T-20782,Can I get an invoice with our VAT number for our team,Billing,Billing,0.850
+T-20783,Can I import tasks from a spreadsheet,How-to,How-to,0.942
+T-20784,Let us colour-code tags (third time asking),Feature request,Feature request,0.773
+T-20785,Please add a Gantt view — urgent,Feature request,Feature request,0.756
+T-20786,Search returns nothing for exact names — urgent,Bug report,Bug report,0.953
+T-20787,Can I get an invoice with our VAT number on the Growth plan,Billing,Billing,0.925
+T-20788,Notifications arrive twice (third time asking),Bug report,Bug report,0.814
+T-20789,Why did my bill go up on the Growth plan,Billing,Billing,0.983
+T-20790,Change the billing email (third time asking),Billing,Billing,0.995
+T-20791,Card declined but the payment went through since yesterday,Billing,Billing,0.937
+T-20792,Can I import tasks from a spreadsheet — urgent,How-to,How-to,0.912
+T-20793,Export to CSV hangs at 99% — urgent,Bug report,Bug report,0.892
+T-20794,Where do I set working hours,How-to,How-to,0.918
+T-20795,Transfer ownership of the workspace on the Growth plan,Account access,Account access,0.765
+T-20796,I was charged twice this month,Billing,Account access,0.669
+T-20797,Refund for the annual plan please — urgent,Billing,Billing,0.932
+T-20798,I was charged twice this month for our team,Billing,Billing,0.925
+T-20799,Search returns nothing for exact names — urgent,Bug report,Bug report,0.971
+T-20800,Export to CSV hangs at 99% since yesterday,Bug report,How-to,0.451
+T-20801,Is there a keyboard shortcut for new tasks,How-to,How-to,0.883
+T-20802,Refund for the annual plan please (third time asking),Billing,Billing,0.922
+T-20803,How do I add a custom field since yesterday,How-to,Bug report,0.729
+T-20804,Remove a former employee's access for our team,Account access,Account access,0.745
+T-20805,How do I archive a finished project,How-to,How-to,0.758
+T-20806,Dates show a day early in the calendar on the Growth plan,Bug report,Bug report,0.967
+T-20807,Would love dark mode on mobile since yesterday,Feature request,How-to,0.447
+T-20808,Can I import tasks from a spreadsheet — urgent,How-to,How-to,0.820
+T-20809,Let us colour-code tags (third time asking),Feature request,How-to,0.762
+T-20810,Export to CSV hangs at 99%,Bug report,Bug report,0.951
+T-20811,How do I add a custom field — urgent,How-to,How-to,0.945
+T-20812,Change the billing email (third time asking),Billing,Billing,0.983
+T-20813,Why did my bill go up on the Growth plan,Billing,Billing,0.828
+T-20814,The board view is blank after the update since yesterday,Bug report,Bug report,0.779
+T-20815,How do I share a board with a client — urgent,How-to,How-to,0.925
+T-20816,Allow comments on attachments (third time asking),Feature request,Feature request,0.785
+T-20817,Transfer ownership of the workspace for our team,Account access,Account access,0.868
+T-20818,I was charged twice this month since yesterday,Billing,Billing,0.936
+T-20819,Where do I set working hours on the Growth plan,How-to,How-to,0.894
+T-20820,Search returns nothing for exact names,Bug report,How-to,0.763
+T-20821,The board view is blank after the update on the Growth plan,Bug report,Bug report,0.792
+T-20822,Can I get an invoice with our VAT number — urgent,Billing,Billing,0.619
+T-20823,Export to CSV hangs at 99% — urgent,Bug report,Bug report,0.728
+T-20824,Export to CSV hangs at 99% since yesterday,Bug report,Bug report,0.849
+T-20825,Dates show a day early in the calendar on the Growth plan,Bug report,Bug report,0.806
+T-20826,Why did my bill go up,Billing,Billing,0.902
+T-20827,Please add a Gantt view for our team,Feature request,How-to,0.734
+T-20828,Card declined but the payment went through on the Growth plan,Billing,Billing,0.908
+T-20829,Locked out after too many tries (third time asking),Account access,Account access,0.737
+T-20830,Transfer ownership of the workspace,Account access,Account access,0.977
+T-20831,Mobile app crashes when I attach a photo on the Growth plan,Bug report,Bug report,0.791
+T-20832,Mobile app crashes when I attach a photo since yesterday,Bug report,Bug report,0.961
+T-20833,Card declined but the payment went through,Billing,Billing,0.745
+T-20834,I was charged twice this month since yesterday,Billing,Billing,0.968
+T-20835,Refund for the annual plan please since yesterday,Billing,Billing,0.940
+T-20836,How do I share a board with a client (third time asking),How-to,How-to,0.933
+T-20837,Card declined but the payment went through,Billing,Billing,0.867
+T-20838,Notifications arrive twice on the Growth plan,Bug report,Bug report,0.843
+T-20839,Is there a keyboard shortcut for new tasks on the Growth plan,How-to,How-to,0.899
+T-20840,Refund for the annual plan please,Billing,Billing,0.735
+T-20841,I can't log in after changing my email on the Growth plan,Account access,Account access,0.581
+T-20842,Remove a former employee's access on the Growth plan,Account access,Account access,0.887
+T-20843,Locked out after too many tries (third time asking),Account access,Account access,0.717
+T-20844,Let us colour-code tags since yesterday,Feature request,Feature request,0.657
+T-20845,Would love dark mode on mobile — urgent,Feature request,Feature request,0.776
+T-20846,Locked out after too many tries on the Growth plan,Account access,Account access,0.654
+T-20847,How do I share a board with a client (third time asking),How-to,How-to,0.888
+T-20848,Export to CSV hangs at 99%,Bug report,Bug report,0.857
+T-20849,Why did my bill go up (third time asking),Billing,Billing,0.933
+T-20850,Reset link expired before I used it since yesterday,Account access,Account access,0.809
+T-20851,Can tasks repeat every second Tuesday,Feature request,Account access,0.821
+T-20852,Allow comments on attachments on the Growth plan,Feature request,Feature request,0.732
+T-20853,Export to CSV hangs at 99%,Bug report,Bug report,0.868
+T-20854,I can't log in after changing my email,Account access,Account access,0.977
+T-20855,Two-factor codes stopped working for our team,Account access,Account access,0.954
+T-20856,Would love dark mode on mobile for our team,Feature request,How-to,0.230
+T-20857,I was charged twice this month on the Growth plan,Billing,Billing,0.393
+T-20858,Is there a keyboard shortcut for new tasks for our team,How-to,How-to,0.792
+T-20859,Card declined but the payment went through since yesterday,Billing,Billing,0.901
+T-20860,Refund for the annual plan please,Billing,Billing,0.647
+T-20861,I can't log in after changing my email (third time asking),Account access,Account access,0.866
+T-20862,Please add a Gantt view — urgent,Feature request,Feature request,0.874
+T-20863,Dates show a day early in the calendar on the Growth plan,Bug report,Bug report,0.970
+T-20864,Can I get an invoice with our VAT number,Billing,Billing,0.901
+T-20865,How do I archive a finished project — urgent,How-to,Feature request,0.480
+T-20866,Refund for the annual plan please,Billing,Billing,0.857
+T-20867,Two-factor codes stopped working (third time asking),Account access,Account access,0.848
+T-20868,Card declined but the payment went through for our team,Billing,Billing,0.984
+T-20869,Please add a Gantt view on the Growth plan,Feature request,Feature request,0.897
+T-20870,Can I import tasks from a spreadsheet (third time asking),How-to,How-to,0.833
+T-20871,Please add a Gantt view,Feature request,Feature request,0.836
+T-20872,Change the billing email — urgent,Billing,Billing,0.897
+T-20873,Dates show a day early in the calendar — urgent,Bug report,Bug report,0.709
+T-20874,Can I get an invoice with our VAT number since yesterday,Billing,Billing,0.957
+T-20875,Locked out after too many tries,Account access,Account access,0.966
+T-20876,I was charged twice this month,Billing,Billing,0.995
+T-20877,How do I archive a finished project — urgent,How-to,Bug report,0.885
+T-20878,Export to CSV hangs at 99% (third time asking),Bug report,Bug report,0.861
+T-20879,Refund for the annual plan please on the Growth plan,Billing,Billing,0.879
+T-20880,Card declined but the payment went through for our team,Billing,Billing,0.833
+T-20881,Notifications arrive twice since yesterday,Bug report,Bug report,0.696
+T-20882,Why did my bill go up,Billing,Account access,0.405
+T-20883,Can I get an invoice with our VAT number for our team,Billing,Billing,0.887
+T-20884,Refund for the annual plan please since yesterday,Billing,Billing,0.753
+T-20885,How do I add a custom field (third time asking),How-to,How-to,0.862
+T-20886,Why did my bill go up for our team,Billing,Billing,0.961
+T-20887,I was charged twice this month — urgent,Billing,Billing,0.580
+T-20888,The board view is blank after the update (third time asking),Bug report,Bug report,0.863
+T-20889,I was charged twice this month,Billing,Account access,0.823
+T-20890,Is there a keyboard shortcut for new tasks (third time asking),How-to,How-to,0.543
+T-20891,Search returns nothing for exact names — urgent,Bug report,Bug report,0.925
+T-20892,How do I share a board with a client for our team,How-to,How-to,0.873
+T-20893,Where do I set working hours,How-to,Bug report,0.282
+T-20894,Change the billing email since yesterday,Billing,Account access,0.503
+T-20895,I was charged twice this month since yesterday,Billing,Billing,0.833
+T-20896,Why did my bill go up (third time asking),Billing,Billing,0.834
+T-20897,Card declined but the payment went through (third time asking),Billing,Billing,0.931
+T-20898,Where do I set working hours (third time asking),How-to,How-to,0.931
+T-20899,Allow comments on attachments,Feature request,Feature request,0.826
+T-20900,Search returns nothing for exact names on the Growth plan,Bug report,How-to,0.436
+T-20901,Transfer ownership of the workspace (third time asking),Account access,Account access,0.859
+T-20902,Notifications arrive twice since yesterday,Bug report,Billing,0.625
+T-20903,How do I archive a finished project for our team,How-to,How-to,0.642
+T-20904,Let us colour-code tags,Feature request,Feature request,0.936
+T-20905,Where do I set working hours,How-to,How-to,0.846
+T-20906,Locked out after too many tries since yesterday,Account access,Account access,0.737
+T-20907,An API for time entries would help for our team,Feature request,Feature request,0.876
+T-20908,Dates show a day early in the calendar on the Growth plan,Bug report,Bug report,0.913
+T-20909,How do I share a board with a client — urgent,How-to,How-to,0.618
+T-20910,Change the billing email — urgent,Billing,Billing,0.894
+T-20911,Let us colour-code tags (third time asking),Feature request,Feature request,0.929
+T-20912,Mobile app crashes when I attach a photo,Bug report,How-to,0.620
+T-20913,How do I add a custom field on the Growth plan,How-to,How-to,0.793
+T-20914,Can I get an invoice with our VAT number,Billing,Billing,0.815
+T-20915,How do I add a custom field since yesterday,How-to,How-to,0.941
+T-20916,I can't log in after changing my email — urgent,Account access,Account access,0.975
+T-20917,Locked out after too many tries (third time asking),Account access,Account access,0.869
+T-20918,Reset link expired before I used it for our team,Account access,Account access,0.936
+T-20919,Let us colour-code tags,Feature request,Bug report,0.368
+T-20920,Card declined but the payment went through — urgent,Billing,Billing,0.787
+T-20921,Refund for the annual plan please (third time asking),Billing,Billing,0.969
+T-20922,How do I add a custom field for our team,How-to,How-to,0.908
+T-20923,How do I archive a finished project for our team,How-to,How-to,0.871
+T-20924,Dates show a day early in the calendar — urgent,Bug report,Bug report,0.909
+T-20925,Change the billing email since yesterday,Billing,Billing,0.918
+T-20926,Can I import tasks from a spreadsheet since yesterday,How-to,How-to,0.847
+T-20927,Mobile app crashes when I attach a photo since yesterday,Bug report,Bug report,0.828
+T-20928,Let us colour-code tags (third time asking),Feature request,Feature request,0.703
+T-20929,Can I get an invoice with our VAT number for our team,Billing,Billing,0.888
+T-20930,Search returns nothing for exact names — urgent,Bug report,Bug report,0.820
+T-20931,Why did my bill go up,Billing,Billing,0.792
+T-20932,Card declined but the payment went through on the Growth plan,Billing,Billing,0.844
+T-20933,How do I archive a finished project for our team,How-to,How-to,0.828
+T-20934,How do I archive a finished project since yesterday,How-to,How-to,0.937
+T-20935,Can I get an invoice with our VAT number for our team,Billing,Billing,0.911
+T-20936,Is there a keyboard shortcut for new tasks for our team,How-to,How-to,0.879
+T-20937,How do I add a custom field since yesterday,How-to,How-to,0.834
+T-20938,Is there a keyboard shortcut for new tasks since yesterday,How-to,Bug report,0.614
+T-20939,I was charged twice this month (third time asking),Billing,Billing,0.708
+T-20940,Card declined but the payment went through since yesterday,Billing,Billing,0.883
+T-20941,Mobile app crashes when I attach a photo for our team,Bug report,Bug report,0.908
+T-20942,How do I share a board with a client since yesterday,How-to,How-to,0.738
+T-20943,Would love dark mode on mobile for our team,Feature request,Feature request,0.926
+T-20944,How do I archive a finished project (third time asking),How-to,How-to,0.982
+T-20945,Card declined but the payment went through — urgent,Billing,Billing,0.824
+T-20946,An API for time entries would help,Feature request,Feature request,0.876
+T-20947,Change the billing email — urgent,Billing,Billing,0.873
+T-20948,Reset link expired before I used it — urgent,Account access,Account access,0.852
+T-20949,Export to CSV hangs at 99% since yesterday,Bug report,Bug report,0.882
+T-20950,Search returns nothing for exact names for our team,Bug report,Bug report,0.977
+T-20951,Why did my bill go up for our team,Billing,Billing,0.932
+T-20952,Card declined but the payment went through — urgent,Billing,Billing,0.595
+T-20953,The board view is blank after the update,Bug report,Bug report,0.831
+T-20954,Refund for the annual plan please on the Growth plan,Billing,Billing,0.741
+T-20955,Locked out after too many tries since yesterday,Account access,Account access,0.898
+T-20956,I was charged twice this month (third time asking),Billing,Billing,0.689
+T-20957,Let us colour-code tags,Feature request,Feature request,0.890
+T-20958,How do I share a board with a client (third time asking),How-to,How-to,0.628
+T-20959,Notifications arrive twice (third time asking),Bug report,How-to,0.255
+T-20960,Mobile app crashes when I attach a photo on the Growth plan,Bug report,How-to,0.475
+T-20961,How do I archive a finished project — urgent,How-to,How-to,0.739
+T-20962,Mobile app crashes when I attach a photo (third time asking),Bug report,Bug report,0.961
+T-20963,The board view is blank after the update (third time asking),Bug report,Bug report,0.773
+T-20964,Can I get an invoice with our VAT number on the Growth plan,Billing,Billing,0.883
+T-20965,Locked out after too many tries (third time asking),Account access,Account access,0.752
+T-20966,Card declined but the payment went through for our team,Billing,Billing,0.712
+T-20967,Change the billing email — urgent,Billing,Billing,0.868
+T-20968,Two-factor codes stopped working since yesterday,Account access,Account access,0.957
+T-20969,Where do I set working hours on the Growth plan,How-to,How-to,0.967
+T-20970,Card declined but the payment went through (third time asking),Billing,Billing,0.745
+T-20971,Notifications arrive twice since yesterday,Bug report,Bug report,0.926
+T-20972,Is there a keyboard shortcut for new tasks (third time asking),How-to,How-to,0.656
+T-20973,Change the billing email — urgent,Billing,Billing,0.882
+T-20974,Dates show a day early in the calendar since yesterday,Bug report,Bug report,0.816
+T-20975,Refund for the annual plan please,Billing,Billing,0.760
+T-20976,Search returns nothing for exact names on the Growth plan,Bug report,Bug report,0.834
+T-20977,Notifications arrive twice (third time asking),Bug report,How-to,0.244
+T-20978,Mobile app crashes when I attach a photo for our team,Bug report,Bug report,0.643
+T-20979,How do I share a board with a client (third time asking),How-to,How-to,0.940
+T-20980,How do I share a board with a client,How-to,How-to,0.742
+T-20981,Card declined but the payment went through on the Growth plan,Billing,Billing,0.837
+T-20982,Can I import tasks from a spreadsheet — urgent,How-to,How-to,0.836
+T-20983,Why did my bill go up on the Growth plan,Billing,Billing,0.891
+T-20984,Search returns nothing for exact names on the Growth plan,Bug report,Bug report,0.896
+T-20985,Is there a keyboard shortcut for new tasks on the Growth plan,How-to,How-to,0.929
+T-20986,Let us colour-code tags,Feature request,Feature request,0.644
+T-20987,Notifications arrive twice on the Growth plan,Bug report,Bug report,0.881
+T-20988,Export to CSV hangs at 99% — urgent,Bug report,Bug report,0.878
+T-20989,How do I add a custom field for our team,How-to,How-to,0.908
+T-20990,I was charged twice this month — urgent,Billing,Billing,0.880
+T-20991,Search returns nothing for exact names,Bug report,Bug report,0.821
+T-20992,Can I import tasks from a spreadsheet on the Growth plan,How-to,How-to,0.976
+T-20993,I was charged twice this month on the Growth plan,Billing,Billing,0.721
+T-20994,Dates show a day early in the calendar since yesterday,Bug report,Bug report,0.969
+T-20995,Can I get an invoice with our VAT number (third time asking),Billing,Billing,0.802
+T-20996,Card declined but the payment went through,Billing,Billing,0.843
+T-20997,Can I import tasks from a spreadsheet — urgent,How-to,How-to,0.708
+T-20998,Is there a keyboard shortcut for new tasks since yesterday,How-to,How-to,0.838
+T-20999,Would love dark mode on mobile — urgent,Feature request,Feature request,0.826
+T-21000,Notifications arrive twice — urgent,Bug report,Bug report,0.712
+T-21001,Dates show a day early in the calendar — urgent,Bug report,Bug report,0.917
+T-21002,Why did my bill go up (third time asking),Billing,Billing,0.895
+T-21003,Remove a former employee's access since yesterday,Account access,Account access,0.898
+T-21004,Is there a keyboard shortcut for new tasks since yesterday,How-to,Bug report,0.555
+T-21005,How do I add a custom field for our team,How-to,How-to,0.836
+T-21006,Transfer ownership of the workspace (third time asking),Account access,Billing,0.563
+T-21007,Export to CSV hangs at 99% for our team,Bug report,Bug report,0.556
+T-21008,How do I add a custom field on the Growth plan,How-to,Billing,0.822
+T-21009,Why did my bill go up for our team,Billing,Billing,0.894
+T-21010,How do I archive a finished project,How-to,How-to,0.980
+T-21011,Card declined but the payment went through on the Growth plan,Billing,Billing,0.998
+T-21012,Search returns nothing for exact names since yesterday,Bug report,Bug report,0.974
+T-21013,How do I share a board with a client for our team,How-to,How-to,0.806
+T-21014,Change the billing email,Billing,Billing,0.737
+T-21015,Two-factor codes stopped working for our team,Account access,Account access,0.724
+T-21016,How do I archive a finished project since yesterday,How-to,How-to,0.870
+T-21017,Dates show a day early in the calendar — urgent,Bug report,Bug report,0.657
+T-21018,Dates show a day early in the calendar — urgent,Bug report,Bug report,0.954
+T-21019,How do I add a custom field — urgent,How-to,How-to,0.941
+T-21020,How do I archive a finished project (third time asking),How-to,How-to,0.760
+T-21021,Is there a keyboard shortcut for new tasks on the Growth plan,How-to,How-to,0.949
+T-21022,Can I get an invoice with our VAT number,Billing,Billing,0.961
+T-21023,Refund for the annual plan please since yesterday,Billing,Billing,0.780
+T-21024,Is there a keyboard shortcut for new tasks since yesterday,How-to,How-to,0.793
+T-21025,Two-factor codes stopped working since yesterday,Account access,Account access,0.853
+T-21026,The board view is blank after the update since yesterday,Bug report,Bug report,0.870
+T-21027,I was charged twice this month,Billing,Billing,0.953
+T-21028,Search returns nothing for exact names,Bug report,Bug report,0.932
+T-21029,Mobile app crashes when I attach a photo (third time asking),Bug report,Bug report,0.856
+T-21030,Can I get an invoice with our VAT number (third time asking),Billing,Billing,0.925
+T-21031,Remove a former employee's access,Account access,Account access,0.827
+T-21032,Can I get an invoice with our VAT number,Billing,Billing,0.925
+T-21033,Is there a keyboard shortcut for new tasks — urgent,How-to,How-to,0.684
+T-21034,Refund for the annual plan please on the Growth plan,Billing,Billing,0.801
+T-21035,Two-factor codes stopped working since yesterday,Account access,Account access,0.782
+T-21036,Would love dark mode on mobile,Feature request,Feature request,0.964
+T-21037,How do I add a custom field,How-to,How-to,0.964
+T-21038,Change the billing email,Billing,Billing,0.894
+T-21039,Change the billing email (third time asking),Billing,Billing,0.815
+T-21040,Dates show a day early in the calendar,Bug report,Bug report,0.853
+T-21041,Mobile app crashes when I attach a photo on the Growth plan,Bug report,Bug report,0.776
+T-21042,How do I share a board with a client (third time asking),How-to,Feature request,0.322
+T-21043,Change the billing email — urgent,Billing,Billing,0.912
+T-21044,Can I get an invoice with our VAT number — urgent,Billing,Billing,0.794
+T-21045,Change the billing email since yesterday,Billing,Billing,0.835
+T-21046,Dates show a day early in the calendar — urgent,Bug report,Bug report,0.735
+T-21047,Refund for the annual plan please on the Growth plan,Billing,Billing,0.973
+T-21048,Card declined but the payment went through (third time asking),Billing,Account access,0.587
+T-21049,Can tasks repeat every second Tuesday for our team,Feature request,Bug report,0.702
+T-21050,I was charged twice this month (third time asking),Billing,Billing,0.799
+T-21051,An API for time entries would help on the Growth plan,Feature request,Feature request,0.908
+T-21052,Mobile app crashes when I attach a photo (third time asking),Bug report,Bug report,0.670
+T-21053,Can I import tasks from a spreadsheet since yesterday,How-to,How-to,0.824
+T-21054,Why did my bill go up — urgent,Billing,Account access,0.484
+T-21055,Can I get an invoice with our VAT number (third time asking),Billing,Billing,0.937
+T-21056,An API for time entries would help on the Growth plan,Feature request,Feature request,0.748
+T-21057,Can I get an invoice with our VAT number since yesterday,Billing,Billing,0.878
+T-21058,Is there a keyboard shortcut for new tasks since yesterday,How-to,How-to,0.942
+T-21059,Can I get an invoice with our VAT number on the Growth plan,Billing,Billing,0.924
+T-21060,Reset link expired before I used it for our team,Account access,Account access,0.826
+T-21061,Change the billing email — urgent,Billing,Account access,0.713
+T-21062,Allow comments on attachments,Feature request,How-to,0.880
+T-21063,Would love dark mode on mobile — urgent,Feature request,Feature request,0.865
+T-21064,Dates show a day early in the calendar since yesterday,Bug report,Bug report,0.929
+T-21065,Can I get an invoice with our VAT number for our team,Billing,Billing,0.836
+T-21066,Is there a keyboard shortcut for new tasks for our team,How-to,How-to,0.704
+T-21067,Where do I set working hours — urgent,How-to,How-to,0.957
+T-21068,Dates show a day early in the calendar (third time asking),Bug report,Bug report,0.985
+T-21069,How do I archive a finished project for our team,How-to,How-to,0.969
+T-21070,I can't log in after changing my email since yesterday,Account access,Account access,0.870
+T-21071,How do I add a custom field,How-to,How-to,0.970
+T-21072,Why did my bill go up for our team,Billing,Billing,0.747
+T-21073,Remove a former employee's access for our team,Account access,Account access,0.929
+T-21074,Why did my bill go up,Billing,Billing,0.926
+T-21075,An API for time entries would help — urgent,Feature request,Feature request,0.957
+T-21076,Dates show a day early in the calendar,Bug report,Bug report,0.862
+T-21077,Refund for the annual plan please for our team,Billing,Billing,0.823
+T-21078,Is there a keyboard shortcut for new tasks on the Growth plan,How-to,How-to,0.916
+T-21079,Remove a former employee's access,Account access,Account access,0.795
+T-21080,Let us colour-code tags — urgent,Feature request,Feature request,0.847
+T-21081,Export to CSV hangs at 99%,Bug report,Bug report,0.996
+T-21082,Can tasks repeat every second Tuesday for our team,Feature request,Feature request,0.727
+T-21083,Card declined but the payment went through (third time asking),Billing,Billing,0.797
+T-21084,Change the billing email for our team,Billing,Billing,0.687
+T-21085,I was charged twice this month — urgent,Billing,Billing,0.860
+T-21086,How do I archive a finished project on the Growth plan,How-to,How-to,0.774
+T-21087,Why did my bill go up on the Growth plan,Billing,Billing,0.766
+T-21088,How do I add a custom field for our team,How-to,How-to,0.984
+T-21089,Change the billing email — urgent,Billing,Billing,0.875
+T-21090,Please add a Gantt view,Feature request,How-to,0.658
+T-21091,Where do I set working hours,How-to,How-to,0.850
+T-21092,Dates show a day early in the calendar since yesterday,Bug report,Bug report,0.950
+T-21093,Is there a keyboard shortcut for new tasks on the Growth plan,How-to,How-to,0.886
+T-21094,Search returns nothing for exact names on the Growth plan,Bug report,Bug report,0.832
+T-21095,Please add a Gantt view (third time asking),Feature request,Billing,0.757
+T-21096,Card declined but the payment went through since yesterday,Billing,Billing,0.703
+T-21097,Please add a Gantt view since yesterday,Feature request,Feature request,0.898
+T-21098,I was charged twice this month on the Growth plan,Billing,Billing,0.950
+T-21099,Export to CSV hangs at 99%,Bug report,Bug report,0.828
+T-21100,Notifications arrive twice since yesterday,Bug report,Bug report,0.982
+T-21101,Remove a former employee's access on the Growth plan,Account access,Account access,0.738
+T-21102,Search returns nothing for exact names,Bug report,Bug report,0.754
+T-21103,I can't log in after changing my email on the Growth plan,Account access,Account access,0.927
+T-21104,Please add a Gantt view on the Growth plan,Feature request,How-to,0.579
+T-21105,Change the billing email (third time asking),Billing,Billing,0.998
+T-21106,I was charged twice this month for our team,Billing,How-to,0.613
+T-21107,How do I add a custom field for our team,How-to,How-to,0.871
+T-21108,Would love dark mode on mobile on the Growth plan,Feature request,How-to,0.473
+T-21109,Dates show a day early in the calendar,Bug report,How-to,0.797
+T-21110,I was charged twice this month on the Growth plan,Billing,How-to,0.823
+T-21111,How do I add a custom field since yesterday,How-to,How-to,0.868
+T-21112,Card declined but the payment went through — urgent,Billing,Billing,0.862
+T-21113,I was charged twice this month on the Growth plan,Billing,Billing,0.608
+T-21114,Notifications arrive twice on the Growth plan,Bug report,Bug report,0.849
+T-21115,Locked out after too many tries (third time asking),Account access,Account access,0.984
+T-21116,Can tasks repeat every second Tuesday,Feature request,Feature request,0.965
+T-21117,Why did my bill go up — urgent,Billing,Billing,0.979
+T-21118,I was charged twice this month since yesterday,Billing,Billing,0.872
+T-21119,Card declined but the payment went through,Billing,Billing,0.951
+T-21120,Dates show a day early in the calendar since yesterday,Bug report,Bug report,0.767
+T-21121,Notifications arrive twice,Bug report,Bug report,0.949
+T-21122,How do I add a custom field for our team,How-to,How-to,0.476
+T-21123,Is there a keyboard shortcut for new tasks for our team,How-to,How-to,0.910
+T-21124,How do I add a custom field on the Growth plan,How-to,How-to,0.946
+T-21125,Where do I set working hours (third time asking),How-to,Bug report,0.343
+T-21126,Export to CSV hangs at 99% on the Growth plan,Bug report,Bug report,0.706
+T-21127,Why did my bill go up for our team,Billing,Billing,0.963
+T-21128,Transfer ownership of the workspace — urgent,Account access,Account access,0.516
+T-21129,Let us colour-code tags since yesterday,Feature request,Feature request,0.931
+T-21130,How do I add a custom field (third time asking),How-to,How-to,0.658
+T-21131,Can I get an invoice with our VAT number for our team,Billing,Billing,0.652
+T-21132,Can tasks repeat every second Tuesday since yesterday,Feature request,How-to,0.683
+T-21133,Is there a keyboard shortcut for new tasks,How-to,How-to,0.924
+T-21134,Can I get an invoice with our VAT number (third time asking),Billing,Billing,0.973
+T-21135,How do I archive a finished project,How-to,How-to,0.882
+T-21136,Can I get an invoice with our VAT number — urgent,Billing,Account access,0.489
+T-21137,Export to CSV hangs at 99% (third time asking),Bug report,Bug report,0.923
+T-21138,Reset link expired before I used it for our team,Account access,Account access,0.926
+T-21139,The board view is blank after the update (third time asking),Bug report,How-to,0.837
+T-21140,Search returns nothing for exact names on the Growth plan,Bug report,Bug report,0.965
+T-21141,Is there a keyboard shortcut for new tasks on the Growth plan,How-to,How-to,0.882
+T-21142,Can I import tasks from a spreadsheet since yesterday,How-to,How-to,0.915
+T-21143,Transfer ownership of the workspace on the Growth plan,Account access,Account access,0.768
+T-21144,Locked out after too many tries for our team,Account access,Account access,0.932
+T-21145,Card declined but the payment went through,Billing,Billing,0.881
+T-21146,Dates show a day early in the calendar since yesterday,Bug report,How-to,0.859
+T-21147,Card declined but the payment went through (third time asking),Billing,Billing,0.722
+T-21148,Refund for the annual plan please on the Growth plan,Billing,Billing,0.928
+T-21149,I was charged twice this month (third time asking),Billing,Billing,0.858
+T-21150,Why did my bill go up since yesterday,Billing,Billing,0.639
+T-21151,Card declined but the payment went through since yesterday,Billing,Billing,0.677
+T-21152,Dates show a day early in the calendar on the Growth plan,Bug report,Bug report,0.984
+T-21153,Why did my bill go up — urgent,Billing,Billing,0.797
+T-21154,Refund for the annual plan please (third time asking),Billing,Account access,0.790
+T-21155,Is there a keyboard shortcut for new tasks for our team,How-to,How-to,0.704
+T-21156,Why did my bill go up,Billing,Billing,0.818
+T-21157,Can I import tasks from a spreadsheet for our team,How-to,How-to,0.983
+T-21158,I can't log in after changing my email (third time asking),Account access,Account access,0.985
+T-21159,Card declined but the payment went through on the Growth plan,Billing,Billing,0.862
+T-21160,Is there a keyboard shortcut for new tasks for our team,How-to,How-to,0.805
+T-21161,Search returns nothing for exact names for our team,Bug report,How-to,0.702
+T-21162,Remove a former employee's access (third time asking),Account access,Account access,0.770
+T-21163,How do I archive a finished project,How-to,How-to,0.975
+T-21164,Please add a Gantt view (third time asking),Feature request,Feature request,0.770
+T-21165,Dates show a day early in the calendar,Bug report,Bug report,0.764
+T-21166,I was charged twice this month (third time asking),Billing,Billing,0.772
+T-21167,Allow comments on attachments since yesterday,Feature request,Feature request,0.861
+T-21168,Notifications arrive twice since yesterday,Bug report,Bug report,0.928
+T-21169,I can't log in after changing my email (third time asking),Account access,Account access,0.908
+T-21170,Remove a former employee's access,Account access,Account access,0.954
+T-21171,I was charged twice this month since yesterday,Billing,Billing,0.883
+T-21172,I was charged twice this month for our team,Billing,Billing,0.990
+T-21173,Card declined but the payment went through on the Growth plan,Billing,Billing,0.911
+T-21174,Dates show a day early in the calendar since yesterday,Bug report,Bug report,0.860
+T-21175,Two-factor codes stopped working,Account access,Account access,0.698
+T-21176,How do I share a board with a client for our team,How-to,How-to,0.759
+T-21177,Two-factor codes stopped working on the Growth plan,Account access,Account access,0.962
+T-21178,Can I get an invoice with our VAT number,Billing,Billing,0.785
+T-21179,Change the billing email — urgent,Billing,Billing,0.835
+T-21180,Can I import tasks from a spreadsheet for our team,How-to,Bug report,0.692
+T-21181,How do I add a custom field on the Growth plan,How-to,How-to,0.796
+T-21182,Notifications arrive twice since yesterday,Bug report,Bug report,0.844
+T-21183,Allow comments on attachments — urgent,Feature request,Feature request,0.962
+T-21184,Mobile app crashes when I attach a photo (third time asking),Bug report,Bug report,0.873
+T-21185,Can I get an invoice with our VAT number (third time asking),Billing,Billing,0.890
+T-21186,Why did my bill go up for our team,Billing,Billing,0.836
+T-21187,The board view is blank after the update for our team,Bug report,Bug report,0.737
+T-21188,Dates show a day early in the calendar (third time asking),Bug report,Bug report,0.910
+T-21189,Can I import tasks from a spreadsheet for our team,How-to,How-to,0.886
+T-21190,Can tasks repeat every second Tuesday (third time asking),Feature request,Feature request,0.814
+T-21191,Dates show a day early in the calendar,Bug report,Bug report,0.793
+T-21192,Reset link expired before I used it — urgent,Account access,Account access,0.825
+T-21193,How do I add a custom field on the Growth plan,How-to,How-to,0.945
+T-21194,Export to CSV hangs at 99% (third time asking),Bug report,How-to,0.693
+T-21195,Card declined but the payment went through — urgent,Billing,Billing,0.885
+T-21196,The board view is blank after the update — urgent,Bug report,Bug report,0.831
+T-21197,Card declined but the payment went through (third time asking),Billing,Billing,0.887
+T-21198,Remove a former employee's access for our team,Account access,Account access,0.766
+T-21199,Why did my bill go up since yesterday,Billing,Billing,0.892
+T-21200,Why did my bill go up,Billing,Billing,0.788
+T-21201,Dates show a day early in the calendar on the Growth plan,Bug report,Bug report,0.947
+T-21202,Can I import tasks from a spreadsheet — urgent,How-to,How-to,0.831
+T-21203,I was charged twice this month (third time asking),Billing,Billing,0.886
+T-21204,Mobile app crashes when I attach a photo since yesterday,Bug report,Bug report,0.598
+T-21205,Export to CSV hangs at 99% — urgent,Bug report,Bug report,0.879
+T-21206,Mobile app crashes when I attach a photo (third time asking),Bug report,Bug report,0.886
+T-21207,Where do I set working hours — urgent,How-to,How-to,0.804
+T-21208,Card declined but the payment went through — urgent,Billing,Billing,0.790
+T-21209,Refund for the annual plan please since yesterday,Billing,Billing,0.982
+T-21210,Where do I set working hours — urgent,How-to,How-to,0.978
+T-21211,Where do I set working hours,How-to,How-to,0.813
+T-21212,Mobile app crashes when I attach a photo,Bug report,Bug report,0.920
+T-21213,Why did my bill go up on the Growth plan,Billing,Billing,0.901
+T-21214,Why did my bill go up (third time asking),Billing,Billing,0.631
+T-21215,Is there a keyboard shortcut for new tasks since yesterday,How-to,Bug report,0.331
+T-21216,Mobile app crashes when I attach a photo — urgent,Bug report,Bug report,0.796
+T-21217,Refund for the annual plan please for our team,Billing,Billing,0.928
+T-21218,Notifications arrive twice (third time asking),Bug report,Bug report,0.875
+T-21219,Remove a former employee's access,Account access,Billing,0.906
+T-21220,Can I get an invoice with our VAT number on the Growth plan,Billing,Billing,0.935
+T-21221,Locked out after too many tries — urgent,Account access,Account access,0.996
+T-21222,Notifications arrive twice since yesterday,Bug report,Bug report,0.988
+T-21223,Please add a Gantt view since yesterday,Feature request,Feature request,0.840
+T-21224,Transfer ownership of the workspace for our team,Account access,Account access,0.970
+T-21225,Notifications arrive twice — urgent,Bug report,Bug report,0.972
+T-21226,Notifications arrive twice — urgent,Bug report,Bug report,0.901
+T-21227,Remove a former employee's access (third time asking),Account access,Billing,0.408
+T-21228,An API for time entries would help since yesterday,Feature request,Billing,0.074
+T-21229,Card declined but the payment went through — urgent,Billing,Billing,0.868
+T-21230,How do I add a custom field — urgent,How-to,How-to,0.965
+T-21231,Two-factor codes stopped working,Account access,Account access,0.879
+T-21232,Please add a Gantt view (third time asking),Feature request,Feature request,0.739
+T-21233,I was charged twice this month,Billing,Billing,0.820
+T-21234,Change the billing email for our team,Billing,Billing,0.815
+T-21235,I was charged twice this month (third time asking),Billing,Billing,0.872
+T-21236,How do I share a board with a client for our team,How-to,How-to,0.910
+T-21237,Card declined but the payment went through since yesterday,Billing,Billing,0.937
+T-21238,Can I import tasks from a spreadsheet for our team,How-to,How-to,0.943
+T-21239,Let us colour-code tags since yesterday,Feature request,Feature request,0.916
+T-21240,Export to CSV hangs at 99% — urgent,Bug report,Bug report,0.825
+T-21241,Is there a keyboard shortcut for new tasks,How-to,How-to,0.707
+T-21242,How do I share a board with a client,How-to,How-to,0.951
+T-21243,The board view is blank after the update on the Growth plan,Bug report,Bug report,0.873
+T-21244,Allow comments on attachments — urgent,Feature request,Feature request,0.945
+T-21245,Allow comments on attachments on the Growth plan,Feature request,How-to,0.483
+T-21246,The board view is blank after the update (third time asking),Bug report,Bug report,0.784
+T-21247,Can I import tasks from a spreadsheet since yesterday,How-to,How-to,0.565
+T-21248,Can tasks repeat every second Tuesday,Feature request,Feature request,0.805
+T-21249,Mobile app crashes when I attach a photo on the Growth plan,Bug report,Bug report,0.828
+T-21250,Let us colour-code tags since yesterday,Feature request,Feature request,0.940
+T-21251,Export to CSV hangs at 99% (third time asking),Bug report,Bug report,0.851
+T-21252,How do I share a board with a client on the Growth plan,How-to,How-to,0.827
+T-21253,Two-factor codes stopped working for our team,Account access,Account access,0.955
+T-21254,How do I share a board with a client on the Growth plan,How-to,How-to,0.829
+T-21255,The board view is blank after the update for our team,Bug report,Bug report,0.729
+T-21256,Can I get an invoice with our VAT number (third time asking),Billing,Billing,0.826
+T-21257,Can I import tasks from a spreadsheet for our team,How-to,How-to,0.923
+T-21258,Would love dark mode on mobile — urgent,Feature request,Feature request,0.857
+T-21259,Refund for the annual plan please (third time asking),Billing,Billing,0.924
+T-21260,I can't log in after changing my email for our team,Account access,Account access,0.788
+T-21261,Locked out after too many tries for our team,Account access,Account access,0.690
+T-21262,Remove a former employee's access for our team,Account access,Account access,0.958
+T-21263,I can't log in after changing my email (third time asking),Account access,Account access,0.957
+T-21264,Mobile app crashes when I attach a photo for our team,Bug report,Bug report,0.892
+T-21265,Can tasks repeat every second Tuesday on the Growth plan,Feature request,How-to,0.500
+T-21266,Where do I set working hours (third time asking),How-to,How-to,0.935
+T-21267,Two-factor codes stopped working since yesterday,Account access,Account access,0.879
+T-21268,Refund for the annual plan please on the Growth plan,Billing,Billing,0.943
+T-21269,The board view is blank after the update,Bug report,Bug report,0.816
+T-21270,Locked out after too many tries,Account access,Account access,0.795
+T-21271,The board view is blank after the update — urgent,Bug report,Bug report,0.945
+T-21272,The board view is blank after the update,Bug report,Bug report,0.817
+T-21273,Card declined but the payment went through since yesterday,Billing,Billing,0.922
+T-21274,Can I get an invoice with our VAT number — urgent,Billing,Billing,0.979
+T-21275,Let us colour-code tags since yesterday,Feature request,How-to,0.350
+T-21276,Dates show a day early in the calendar,Bug report,Bug report,0.794
+T-21277,Export to CSV hangs at 99% for our team,Bug report,Bug report,0.900
+T-21278,Two-factor codes stopped working since yesterday,Account access,Billing,0.841
+T-21279,Export to CSV hangs at 99% — urgent,Bug report,Bug report,0.804
+T-21280,Mobile app crashes when I attach a photo,Bug report,Bug report,0.705
+T-21281,Remove a former employee's access,Account access,Account access,0.983
+T-21282,Allow comments on attachments on the Growth plan,Feature request,Feature request,0.602
+T-21283,Card declined but the payment went through,Billing,Billing,0.778
+T-21284,Refund for the annual plan please,Billing,Billing,0.917
+T-21285,Mobile app crashes when I attach a photo since yesterday,Bug report,Bug report,0.951
+T-21286,I was charged twice this month — urgent,Billing,Billing,0.826
+T-21287,Would love dark mode on mobile for our team,Feature request,Feature request,0.993
+T-21288,Mobile app crashes when I attach a photo on the Growth plan,Bug report,Bug report,0.914
+T-21289,I was charged twice this month on the Growth plan,Billing,Billing,0.933
+T-21290,How do I add a custom field (third time asking),How-to,How-to,0.971
+T-21291,Remove a former employee's access (third time asking),Account access,Account access,0.691
+T-21292,Transfer ownership of the workspace for our team,Account access,Feature request,0.440
+T-21293,An API for time entries would help for our team,Feature request,Feature request,0.812
+T-21294,An API for time entries would help for our team,Feature request,Feature request,0.889
+T-21295,The board view is blank after the update since yesterday,Bug report,How-to,0.668
+T-21296,Reset link expired before I used it since yesterday,Account access,Account access,0.925
+T-21297,Search returns nothing for exact names — urgent,Bug report,Bug report,0.993
+T-21298,Allow comments on attachments since yesterday,Feature request,How-to,0.935
+T-21299,Can tasks repeat every second Tuesday (third time asking),Feature request,How-to,0.799
+T-21300,How do I add a custom field (third time asking),How-to,How-to,0.910
+T-21301,I was charged twice this month,Billing,Billing,0.946
+T-21302,Dates show a day early in the calendar since yesterday,Bug report,How-to,0.645
+T-21303,Change the billing email,Billing,Billing,0.868
+T-21304,How do I add a custom field — urgent,How-to,How-to,0.930
+T-21305,Allow comments on attachments — urgent,Feature request,Billing,0.622
+T-21306,Export to CSV hangs at 99%,Bug report,Bug report,0.909
+T-21307,Notifications arrive twice since yesterday,Bug report,Bug report,0.643
+T-21308,Where do I set working hours for our team,How-to,How-to,0.821
+T-21309,An API for time entries would help since yesterday,Feature request,Feature request,0.928
+T-21310,Card declined but the payment went through — urgent,Billing,Billing,0.616
+T-21311,The board view is blank after the update on the Growth plan,Bug report,Bug report,0.979
+T-21312,Export to CSV hangs at 99% on the Growth plan,Bug report,Bug report,0.960
+T-21313,Locked out after too many tries on the Growth plan,Account access,Account access,0.739
+T-21314,I can't log in after changing my email — urgent,Account access,Account access,0.905
+T-21315,Mobile app crashes when I attach a photo for our team,Bug report,Bug report,0.910
+T-21316,Refund for the annual plan please,Billing,Billing,0.856
+T-21317,Export to CSV hangs at 99% (third time asking),Bug report,How-to,0.538
+T-21318,I was charged twice this month — urgent,Billing,Billing,0.855
+T-21319,Why did my bill go up (third time asking),Billing,Billing,0.954
+T-21320,The board view is blank after the update (third time asking),Bug report,Bug report,0.963
+T-21321,Can I get an invoice with our VAT number,Billing,Billing,0.928
+T-21322,Change the billing email since yesterday,Billing,Billing,0.806
+T-21323,Where do I set working hours,How-to,How-to,0.890
+T-21324,Where do I set working hours since yesterday,How-to,How-to,0.854
+T-21325,Where do I set working hours on the Growth plan,How-to,How-to,0.941
+T-21326,Is there a keyboard shortcut for new tasks (third time asking),How-to,How-to,0.584
+T-21327,Mobile app crashes when I attach a photo for our team,Bug report,Bug report,0.659
+T-21328,The board view is blank after the update,Bug report,How-to,0.214
+T-21329,Can I import tasks from a spreadsheet — urgent,How-to,How-to,0.934
+T-21330,Notifications arrive twice — urgent,Bug report,Bug report,0.854
+T-21331,Can I get an invoice with our VAT number on the Growth plan,Billing,Billing,0.966
+T-21332,Allow comments on attachments since yesterday,Feature request,Feature request,0.904
+T-21333,Would love dark mode on mobile for our team,Feature request,How-to,0.547
+T-21334,Can I import tasks from a spreadsheet (third time asking),How-to,How-to,0.953
+T-21335,Mobile app crashes when I attach a photo on the Growth plan,Bug report,Bug report,0.805
+T-21336,I was charged twice this month,Billing,Account access,0.645
+T-21337,Search returns nothing for exact names — urgent,Bug report,Bug report,0.601
+T-21338,How do I archive a finished project,How-to,How-to,0.872
+T-21339,Where do I set working hours (third time asking),How-to,How-to,0.869
+T-21340,Notifications arrive twice since yesterday,Bug report,Bug report,0.957
+T-21341,Reset link expired before I used it for our team,Account access,Account access,0.801
+T-21342,Search returns nothing for exact names on the Growth plan,Bug report,Bug report,0.933
+T-21343,Refund for the annual plan please (third time asking),Billing,Billing,0.831
+T-21344,Is there a keyboard shortcut for new tasks — urgent,How-to,How-to,0.934
+T-21345,Can I get an invoice with our VAT number,Billing,Billing,0.928
+T-21346,Can I get an invoice with our VAT number on the Growth plan,Billing,Billing,0.950
+T-21347,Why did my bill go up (third time asking),Billing,Billing,0.856
+T-21348,Card declined but the payment went through since yesterday,Billing,Billing,0.801
+T-21349,How do I share a board with a client — urgent,How-to,Billing,0.757
+T-21350,Can tasks repeat every second Tuesday (third time asking),Feature request,How-to,0.718
+T-21351,Dates show a day early in the calendar for our team,Bug report,Bug report,0.907
+T-21352,Two-factor codes stopped working for our team,Account access,Account access,0.792
+T-21353,The board view is blank after the update for our team,Bug report,Bug report,0.843
+T-21354,Change the billing email,Billing,Billing,0.928
+T-21355,Mobile app crashes when I attach a photo (third time asking),Bug report,Bug report,0.856
+T-21356,Can I get an invoice with our VAT number since yesterday,Billing,Billing,0.840
+T-21357,Reset link expired before I used it,Account access,Account access,0.807
+T-21358,Where do I set working hours on the Growth plan,How-to,How-to,0.779
+T-21359,Remove a former employee's access for our team,Account access,Account access,0.706
+T-21360,Notifications arrive twice — urgent,Bug report,Bug report,0.925
+T-21361,Can I import tasks from a spreadsheet,How-to,How-to,0.754
+T-21362,An API for time entries would help — urgent,Feature request,Feature request,0.831
+T-21363,Why did my bill go up (third time asking),Billing,Billing,0.839
+T-21364,Two-factor codes stopped working (third time asking),Account access,Account access,0.854
+T-21365,Notifications arrive twice on the Growth plan,Bug report,How-to,0.421
+T-21366,Change the billing email — urgent,Billing,Billing,0.846
+T-21367,Two-factor codes stopped working on the Growth plan,Account access,Account access,0.995
+T-21368,Can I import tasks from a spreadsheet,How-to,How-to,0.848
+T-21369,Change the billing email on the Growth plan,Billing,Billing,0.892
+T-21370,The board view is blank after the update,Bug report,Bug report,0.971
+T-21371,Why did my bill go up — urgent,Billing,Billing,0.898
+T-21372,Search returns nothing for exact names,Bug report,How-to,0.592
+T-21373,Refund for the annual plan please (third time asking),Billing,Billing,0.900
+T-21374,The board view is blank after the update — urgent,Bug report,Bug report,0.775
+T-21375,Export to CSV hangs at 99%,Bug report,Bug report,0.691
+T-21376,Why did my bill go up (third time asking),Billing,Billing,0.696
+T-21377,Locked out after too many tries (third time asking),Account access,Account access,0.962
+T-21378,Would love dark mode on mobile — urgent,Feature request,Feature request,0.968
+T-21379,Can I get an invoice with our VAT number (third time asking),Billing,Billing,0.889
+T-21380,Can I import tasks from a spreadsheet — urgent,How-to,How-to,0.595
+T-21381,Change the billing email,Billing,Billing,0.990
+T-21382,Can I import tasks from a spreadsheet (third time asking),How-to,How-to,0.947
+T-21383,I was charged twice this month,Billing,Billing,0.871
+T-21384,Reset link expired before I used it,Account access,Account access,0.923
+T-21385,Reset link expired before I used it on the Growth plan,Account access,Account access,0.912
+T-21386,Can I get an invoice with our VAT number (third time asking),Billing,Billing,0.964
+T-21387,Mobile app crashes when I attach a photo,Bug report,Bug report,0.994
+T-21388,Can I get an invoice with our VAT number on the Growth plan,Billing,Billing,0.585
+T-21389,Why did my bill go up — urgent,Billing,Billing,0.934
+T-21390,Please add a Gantt view on the Growth plan,Feature request,How-to,0.176
+T-21391,Transfer ownership of the workspace (third time asking),Account access,Account access,0.878
+T-21392,Can tasks repeat every second Tuesday — urgent,Feature request,Feature request,0.892
+T-21393,Refund for the annual plan please (third time asking),Billing,Billing,0.872
+T-21394,An API for time entries would help on the Growth plan,Feature request,Feature request,0.919
+T-21395,Export to CSV hangs at 99%,Bug report,Bug report,0.778
+T-21396,How do I add a custom field (third time asking),How-to,How-to,0.947
+T-21397,Is there a keyboard shortcut for new tasks for our team,How-to,How-to,0.838
+T-21398,Why did my bill go up,Billing,Billing,0.558
+T-21399,How do I archive a finished project on the Growth plan,How-to,How-to,0.896
+T-21400,Can I import tasks from a spreadsheet on the Growth plan,How-to,How-to,0.846
+T-21401,Where do I set working hours for our team,How-to,How-to,0.903
+T-21402,Search returns nothing for exact names on the Growth plan,Bug report,Bug report,0.875
+T-21403,Can tasks repeat every second Tuesday for our team,Feature request,Feature request,0.859
+T-21404,Can tasks repeat every second Tuesday on the Growth plan,Feature request,How-to,0.302
+T-21405,I was charged twice this month,Billing,Billing,0.911
+T-21406,Where do I set working hours since yesterday,How-to,How-to,0.926
+T-21407,I was charged twice this month (third time asking),Billing,Billing,0.830
+T-21408,Mobile app crashes when I attach a photo (third time asking),Bug report,Bug report,0.585
+T-21409,Notifications arrive twice for our team,Bug report,Bug report,0.890
+T-21410,The board view is blank after the update for our team,Bug report,Bug report,0.948
+T-21411,How do I archive a finished project — urgent,How-to,How-to,0.934
+T-21412,Export to CSV hangs at 99% (third time asking),Bug report,Bug report,0.958
+T-21413,Search returns nothing for exact names on the Growth plan,Bug report,Bug report,0.911
+T-21414,The board view is blank after the update for our team,Bug report,Bug report,0.881
+T-21415,Notifications arrive twice on the Growth plan,Bug report,Bug report,0.587
+T-21416,Can I get an invoice with our VAT number on the Growth plan,Billing,Billing,0.534
+T-21417,How do I add a custom field — urgent,How-to,How-to,0.807
+T-21418,Transfer ownership of the workspace on the Growth plan,Account access,Account access,0.767
+T-21419,Search returns nothing for exact names since yesterday,Bug report,Bug report,0.978
+T-21420,Let us colour-code tags,Feature request,Feature request,0.843
+T-21421,Refund for the annual plan please — urgent,Billing,Billing,0.592
+T-21422,How do I add a custom field (third time asking),How-to,How-to,0.978
+T-21423,Where do I set working hours — urgent,How-to,How-to,0.808
+T-21424,Card declined but the payment went through (third time asking),Billing,Billing,0.923
+T-21425,Mobile app crashes when I attach a photo,Bug report,Bug report,0.926
+T-21426,Card declined but the payment went through since yesterday,Billing,Billing,0.823
+T-21427,Can I get an invoice with our VAT number on the Growth plan,Billing,Billing,0.786
+T-21428,Can I import tasks from a spreadsheet on the Growth plan,How-to,How-to,0.943
+T-21429,Why did my bill go up — urgent,Billing,Billing,0.870
+T-21430,Dates show a day early in the calendar for our team,Bug report,Bug report,0.726
+T-21431,Locked out after too many tries on the Growth plan,Account access,Account access,0.955
+T-21432,Mobile app crashes when I attach a photo on the Growth plan,Bug report,Bug report,0.809
+T-21433,Remove a former employee's access — urgent,Account access,Account access,0.855
+T-21434,Would love dark mode on mobile for our team,Feature request,Feature request,0.985
+T-21435,Would love dark mode on mobile — urgent,Feature request,Feature request,0.859
+T-21436,I was charged twice this month,Billing,Billing,0.770
+T-21437,The board view is blank after the update for our team,Bug report,Bug report,0.890
+T-21438,Mobile app crashes when I attach a photo on the Growth plan,Bug report,Bug report,0.605
+T-21439,I was charged twice this month on the Growth plan,Billing,Billing,0.901
+T-21440,How do I share a board with a client (third time asking),How-to,How-to,0.735
+T-21441,I was charged twice this month,Billing,Billing,0.935
+T-21442,Where do I set working hours — urgent,How-to,How-to,0.994
+T-21443,How do I archive a finished project (third time asking),How-to,How-to,0.691
+T-21444,Can I import tasks from a spreadsheet on the Growth plan,How-to,How-to,0.820
+T-21445,Can I get an invoice with our VAT number for our team,Billing,Billing,0.709
+T-21446,I can't log in after changing my email on the Growth plan,Account access,Account access,0.961
+T-21447,Transfer ownership of the workspace,Account access,Account access,0.860
+T-21448,How do I share a board with a client (third time asking),How-to,How-to,0.907
+T-21449,How do I share a board with a client — urgent,How-to,How-to,0.904
+T-21450,The board view is blank after the update on the Growth plan,Bug report,Bug report,0.859
+T-21451,How do I add a custom field — urgent,How-to,How-to,0.687
+T-21452,The board view is blank after the update — urgent,Bug report,Bug report,0.962
+T-21453,Where do I set working hours (third time asking),How-to,How-to,0.874
+T-21454,Would love dark mode on mobile — urgent,Feature request,How-to,0.838
+T-21455,Notifications arrive twice,Bug report,Bug report,0.939
+T-21456,Notifications arrive twice for our team,Bug report,Account access,0.551
+T-21457,Refund for the annual plan please for our team,Billing,Billing,0.885
+T-21458,Change the billing email on the Growth plan,Billing,Billing,0.820
+T-21459,How do I share a board with a client — urgent,How-to,How-to,0.931
+T-21460,Card declined but the payment went through since yesterday,Billing,Billing,0.874
+T-21461,Export to CSV hangs at 99% for our team,Bug report,Bug report,0.860
+T-21462,Is there a keyboard shortcut for new tasks since yesterday,How-to,How-to,0.710
+T-21463,Dates show a day early in the calendar on the Growth plan,Bug report,Bug report,0.739
+T-21464,Card declined but the payment went through for our team,Billing,Billing,0.820
+T-21465,How do I archive a finished project — urgent,How-to,How-to,0.915
+T-21466,Allow comments on attachments for our team,Feature request,Feature request,0.801
+T-21467,Can I get an invoice with our VAT number,Billing,Billing,0.967
+T-21468,I was charged twice this month on the Growth plan,Billing,Billing,0.796
+T-21469,Two-factor codes stopped working — urgent,Account access,Account access,0.924
+T-21470,How do I add a custom field on the Growth plan,How-to,How-to,0.929
+T-21471,Mobile app crashes when I attach a photo,Bug report,Bug report,0.903
+T-21472,Mobile app crashes when I attach a photo on the Growth plan,Bug report,How-to,0.590
+T-21473,Transfer ownership of the workspace on the Growth plan,Account access,Account access,0.885
+T-21474,Can I import tasks from a spreadsheet,How-to,How-to,0.961
+T-21475,Change the billing email on the Growth plan,Billing,How-to,0.835
+T-21476,Refund for the annual plan please on the Growth plan,Billing,Billing,0.838
+T-21477,Reset link expired before I used it since yesterday,Account access,Account access,0.965
+T-21478,How do I add a custom field on the Growth plan,How-to,How-to,0.687
+T-21479,Export to CSV hangs at 99% for our team,Bug report,Bug report,0.873
+T-21480,The board view is blank after the update — urgent,Bug report,Bug report,0.987
+T-21481,Where do I set working hours,How-to,How-to,0.958
+T-21482,Can I get an invoice with our VAT number — urgent,Billing,Billing,0.898
+T-21483,Would love dark mode on mobile — urgent,Feature request,Feature request,0.883
+T-21484,Search returns nothing for exact names — urgent,Bug report,Bug report,0.930
+T-21485,Reset link expired before I used it,Account access,Account access,0.856
+T-21486,How do I archive a finished project,How-to,How-to,0.839
+T-21487,Refund for the annual plan please,Billing,Billing,0.888
+T-21488,Please add a Gantt view — urgent,Feature request,Feature request,0.793
+T-21489,Search returns nothing for exact names,Bug report,Bug report,0.762
+T-21490,Two-factor codes stopped working,Account access,Account access,0.927
+T-21491,Can I get an invoice with our VAT number on the Growth plan,Billing,Billing,0.852
+T-21492,Change the billing email on the Growth plan,Billing,Billing,0.773
+T-21493,Can I get an invoice with our VAT number (third time asking),Billing,Account access,0.270
+T-21494,Mobile app crashes when I attach a photo (third time asking),Bug report,Bug report,0.902
+T-21495,Mobile app crashes when I attach a photo since yesterday,Bug report,Bug report,0.360
+T-21496,Why did my bill go up,Billing,Billing,0.766
+T-21497,How do I archive a finished project — urgent,How-to,Bug report,0.442
+T-21498,Search returns nothing for exact names,Bug report,Bug report,0.867
+T-21499,Can I import tasks from a spreadsheet on the Growth plan,How-to,Bug report,0.342
+T-21500,Please add a Gantt view — urgent,Feature request,Feature request,0.899
+T-21501,Remove a former employee's access on the Growth plan,Account access,Account access,0.917
+T-21502,Can I import tasks from a spreadsheet since yesterday,How-to,How-to,0.702
+T-21503,Transfer ownership of the workspace — urgent,Account access,Account access,0.897
+T-21504,How do I archive a finished project since yesterday,How-to,How-to,0.936
+T-21505,The board view is blank after the update on the Growth plan,Bug report,Bug report,0.773
+T-21506,Change the billing email,Billing,Account access,0.528
+T-21507,Transfer ownership of the workspace on the Growth plan,Account access,Account access,0.703
+T-21508,Search returns nothing for exact names for our team,Bug report,Bug report,0.740
+T-21509,Transfer ownership of the workspace (third time asking),Account access,Account access,0.904
+T-21510,Can I import tasks from a spreadsheet for our team,How-to,How-to,0.925
+T-21511,Reset link expired before I used it on the Growth plan,Account access,Account access,0.895
+T-21512,The board view is blank after the update — urgent,Bug report,Bug report,0.913
+T-21513,Why did my bill go up (third time asking),Billing,Billing,0.948
+T-21514,How do I add a custom field on the Growth plan,How-to,How-to,0.869
+T-21515,I can't log in after changing my email for our team,Account access,Account access,0.891
+T-21516,Search returns nothing for exact names — urgent,Bug report,Bug report,0.617
+T-21517,Export to CSV hangs at 99% on the Growth plan,Bug report,Bug report,0.895
+T-21518,Why did my bill go up (third time asking),Billing,Billing,0.983
+T-21519,I can't log in after changing my email,Account access,Billing,0.993
+T-21520,Remove a former employee's access,Account access,Account access,0.923
+T-21521,The board view is blank after the update for our team,Bug report,Bug report,0.883
+T-21522,How do I archive a finished project since yesterday,How-to,Bug report,0.870
+T-21523,Refund for the annual plan please (third time asking),Billing,Billing,0.812
+T-21524,Change the billing email (third time asking),Billing,Billing,0.912
+T-21525,How do I add a custom field since yesterday,How-to,How-to,0.841
+T-21526,How do I archive a finished project since yesterday,How-to,How-to,0.949
+T-21527,Card declined but the payment went through since yesterday,Billing,Billing,0.661
+T-21528,The board view is blank after the update — urgent,Bug report,Bug report,0.568
+T-21529,Change the billing email since yesterday,Billing,Billing,0.797
+T-21530,I was charged twice this month since yesterday,Billing,Billing,0.867
+T-21531,Can I get an invoice with our VAT number since yesterday,Billing,Billing,0.737
+T-21532,How do I share a board with a client (third time asking),How-to,How-to,0.983
+T-21533,Refund for the annual plan please for our team,Billing,Billing,0.903
+T-21534,I can't log in after changing my email for our team,Account access,Account access,0.963
+T-21535,Why did my bill go up (third time asking),Billing,Billing,0.934
+T-21536,Please add a Gantt view (third time asking),Feature request,Billing,0.515
+T-21537,Can I get an invoice with our VAT number — urgent,Billing,Billing,0.917
+T-21538,Where do I set working hours since yesterday,How-to,How-to,0.719
+T-21539,Is there a keyboard shortcut for new tasks (third time asking),How-to,How-to,0.824
+T-21540,Is there a keyboard shortcut for new tasks since yesterday,How-to,How-to,0.792
+T-21541,How do I share a board with a client on the Growth plan,How-to,Bug report,0.566
+T-21542,How do I share a board with a client,How-to,How-to,0.892
+T-21543,Mobile app crashes when I attach a photo since yesterday,Bug report,Bug report,0.897
+T-21544,Search returns nothing for exact names on the Growth plan,Bug report,Bug report,0.958
+T-21545,Card declined but the payment went through on the Growth plan,Billing,Billing,0.906
+T-21546,Dates show a day early in the calendar since yesterday,Bug report,Bug report,0.945
+T-21547,An API for time entries would help,Feature request,Feature request,0.941
+T-21548,How do I add a custom field for our team,How-to,How-to,0.919
+T-21549,Two-factor codes stopped working for our team,Account access,Account access,0.903
+T-21550,I was charged twice this month — urgent,Billing,Billing,0.810
+T-21551,An API for time entries would help on the Growth plan,Feature request,Feature request,0.546
+T-21552,Refund for the annual plan please — urgent,Billing,Bug report,0.350
+T-21553,Can I get an invoice with our VAT number — urgent,Billing,Billing,0.951
+T-21554,Transfer ownership of the workspace on the Growth plan,Account access,Account access,0.828
+T-21555,Can I get an invoice with our VAT number — urgent,Billing,Billing,0.888
+T-21556,Notifications arrive twice — urgent,Bug report,Bug report,0.861
+T-21557,Can I get an invoice with our VAT number since yesterday,Billing,Billing,0.765
+T-21558,Would love dark mode on mobile (third time asking),Feature request,Feature request,0.692
+T-21559,Transfer ownership of the workspace for our team,Account access,Account access,0.886
+T-21560,Is there a keyboard shortcut for new tasks for our team,How-to,How-to,0.865
+T-21561,Why did my bill go up since yesterday,Billing,Billing,0.909
+T-21562,Reset link expired before I used it — urgent,Account access,Account access,0.897
+T-21563,Can I import tasks from a spreadsheet since yesterday,How-to,How-to,0.919
+T-21564,Allow comments on attachments for our team,Feature request,Feature request,0.966
+T-21565,Refund for the annual plan please,Billing,Billing,0.748
+T-21566,Is there a keyboard shortcut for new tasks since yesterday,How-to,How-to,0.933
+T-21567,Let us colour-code tags on the Growth plan,Feature request,Feature request,0.906
+T-21568,Dates show a day early in the calendar,Bug report,Bug report,0.873
+T-21569,Mobile app crashes when I attach a photo since yesterday,Bug report,Bug report,0.638
+T-21570,Why did my bill go up,Billing,Billing,0.989
+T-21571,Search returns nothing for exact names for our team,Bug report,Bug report,0.992
+T-21572,Card declined but the payment went through,Billing,Billing,0.774
+T-21573,Mobile app crashes when I attach a photo on the Growth plan,Bug report,Bug report,0.884
+T-21574,Allow comments on attachments — urgent,Feature request,Feature request,0.923
+T-21575,Card declined but the payment went through — urgent,Billing,Billing,0.755
+T-21576,Two-factor codes stopped working since yesterday,Account access,Account access,0.886
+T-21577,Can I get an invoice with our VAT number since yesterday,Billing,Billing,0.940
+T-21578,I can't log in after changing my email for our team,Account access,Account access,0.937
+T-21579,Why did my bill go up — urgent,Billing,Billing,0.849
+T-21580,Mobile app crashes when I attach a photo for our team,Bug report,How-to,0.899
+T-21581,Why did my bill go up since yesterday,Billing,Billing,0.997
+T-21582,Notifications arrive twice,Bug report,Bug report,0.838
+T-21583,How do I add a custom field on the Growth plan,How-to,How-to,0.753
+T-21584,Export to CSV hangs at 99% since yesterday,Bug report,Bug report,0.888
+T-21585,Export to CSV hangs at 99% on the Growth plan,Bug report,Bug report,0.940
+T-21586,Two-factor codes stopped working (third time asking),Account access,Account access,0.962
+T-21587,The board view is blank after the update on the Growth plan,Bug report,Bug report,0.891
+T-21588,Mobile app crashes when I attach a photo (third time asking),Bug report,Bug report,0.923
+T-21589,How do I add a custom field,How-to,How-to,0.786
+T-21590,Card declined but the payment went through on the Growth plan,Billing,Billing,0.973
+T-21591,Mobile app crashes when I attach a photo since yesterday,Bug report,Bug report,0.726
+T-21592,Allow comments on attachments,Feature request,Feature request,0.882
+T-21593,Can tasks repeat every second Tuesday — urgent,Feature request,Feature request,0.727
+T-21594,Two-factor codes stopped working for our team,Account access,Account access,0.859
+T-21595,How do I archive a finished project since yesterday,How-to,Bug report,0.718
+T-21596,Remove a former employee's access on the Growth plan,Account access,Account access,0.618
+T-21597,Let us colour-code tags for our team,Feature request,Feature request,0.892
+T-21598,Refund for the annual plan please (third time asking),Billing,Account access,0.883
+T-21599,The board view is blank after the update (third time asking),Bug report,Bug report,0.586
+T-21600,How do I share a board with a client,How-to,Feature request,0.739
+T-21601,I was charged twice this month (third time asking),Billing,Billing,0.671
+T-21602,Is there a keyboard shortcut for new tasks,How-to,How-to,0.512
+T-21603,Transfer ownership of the workspace for our team,Account access,Account access,0.834
+T-21604,Locked out after too many tries on the Growth plan,Account access,Account access,0.935
+T-21605,Export to CSV hangs at 99% (third time asking),Bug report,Bug report,0.776
+T-21606,How do I add a custom field for our team,How-to,How-to,0.741
+T-21607,An API for time entries would help,Feature request,Feature request,0.810
+T-21608,Can I import tasks from a spreadsheet for our team,How-to,How-to,0.847
+T-21609,An API for time entries would help for our team,Feature request,How-to,0.679
+T-21610,Is there a keyboard shortcut for new tasks since yesterday,How-to,How-to,0.833
+T-21611,Reset link expired before I used it — urgent,Account access,Account access,0.943
+T-21612,Where do I set working hours since yesterday,How-to,How-to,0.805
+T-21613,Export to CSV hangs at 99% for our team,Bug report,Bug report,0.909
+T-21614,Card declined but the payment went through — urgent,Billing,Billing,0.754
+T-21615,Transfer ownership of the workspace on the Growth plan,Account access,Billing,0.346
+T-21616,Why did my bill go up for our team,Billing,Billing,0.946
+T-21617,Refund for the annual plan please on the Growth plan,Billing,Billing,0.915
+T-21618,Allow comments on attachments,Feature request,Feature request,0.802
+T-21619,Export to CSV hangs at 99% since yesterday,Bug report,How-to,0.650
+T-21620,Locked out after too many tries,Account access,Account access,0.823
+T-21621,Can tasks repeat every second Tuesday for our team,Feature request,Feature request,0.981
+T-21622,Search returns nothing for exact names (third time asking),Bug report,Bug report,0.886
+T-21623,Refund for the annual plan please,Billing,Billing,0.905
+T-21624,Mobile app crashes when I attach a photo since yesterday,Bug report,Bug report,0.946
+T-21625,Would love dark mode on mobile,Feature request,Feature request,0.763
+T-21626,Refund for the annual plan please — urgent,Billing,Billing,0.759
+T-21627,Locked out after too many tries for our team,Account access,Feature request,0.955
+T-21628,Refund for the annual plan please (third time asking),Billing,Account access,0.444
+T-21629,I can't log in after changing my email on the Growth plan,Account access,Account access,0.959
+T-21630,Locked out after too many tries — urgent,Account access,Account access,0.968
+T-21631,Refund for the annual plan please since yesterday,Billing,Billing,0.963
+T-21632,Mobile app crashes when I attach a photo — urgent,Bug report,Bug report,0.733
+T-21633,Export to CSV hangs at 99% on the Growth plan,Bug report,Bug report,0.673
+T-21634,How do I add a custom field (third time asking),How-to,How-to,0.961
+T-21635,Allow comments on attachments — urgent,Feature request,Feature request,0.678
+T-21636,Where do I set working hours,How-to,How-to,0.863
+T-21637,Allow comments on attachments since yesterday,Feature request,Feature request,0.696
+T-21638,I was charged twice this month,Billing,Billing,0.869
+T-21639,Where do I set working hours — urgent,How-to,How-to,0.951
+T-21640,Is there a keyboard shortcut for new tasks — urgent,How-to,How-to,0.668
+T-21641,Change the billing email on the Growth plan,Billing,Billing,0.883
+T-21642,I was charged twice this month since yesterday,Billing,Billing,0.764
+T-21643,Notifications arrive twice for our team,Bug report,Bug report,0.637
+T-21644,Two-factor codes stopped working — urgent,Account access,Account access,0.978
+T-21645,Card declined but the payment went through since yesterday,Billing,Billing,0.895
+T-21646,Mobile app crashes when I attach a photo on the Growth plan,Bug report,Bug report,0.989
+T-21647,Notifications arrive twice,Bug report,Bug report,0.941
+T-21648,I was charged twice this month for our team,Billing,Billing,0.949
+T-21649,Dates show a day early in the calendar since yesterday,Bug report,Bug report,0.802
+T-21650,Can I import tasks from a spreadsheet,How-to,How-to,0.824
+T-21651,I can't log in after changing my email on the Growth plan,Account access,Account access,0.926
+T-21652,Remove a former employee's access for our team,Account access,Account access,0.787
+T-21653,I was charged twice this month since yesterday,Billing,Billing,0.930
+T-21654,Transfer ownership of the workspace,Account access,Account access,0.776
+T-21655,Reset link expired before I used it,Account access,Account access,0.889
+T-21656,The board view is blank after the update on the Growth plan,Bug report,Bug report,0.808
+T-21657,Export to CSV hangs at 99% on the Growth plan,Bug report,Bug report,0.811
+T-21658,Card declined but the payment went through (third time asking),Billing,Billing,0.946
+T-21659,Search returns nothing for exact names since yesterday,Bug report,How-to,0.718
+T-21660,Can I import tasks from a spreadsheet for our team,How-to,Bug report,0.557
+T-21661,Locked out after too many tries for our team,Account access,Account access,0.909
+T-21662,Is there a keyboard shortcut for new tasks (third time asking),How-to,Bug report,0.540
+T-21663,Notifications arrive twice since yesterday,Bug report,Bug report,0.917
+T-21664,Can tasks repeat every second Tuesday for our team,Feature request,Feature request,0.914
+T-21665,Two-factor codes stopped working,Account access,Account access,0.677
+T-21666,Search returns nothing for exact names since yesterday,Bug report,Bug report,0.907
+T-21667,Export to CSV hangs at 99% (third time asking),Bug report,Bug report,0.968
+T-21668,Can I import tasks from a spreadsheet on the Growth plan,How-to,How-to,0.938
+T-21669,Refund for the annual plan please — urgent,Billing,Billing,0.968
+T-21670,Why did my bill go up — urgent,Billing,Billing,0.863
+T-21671,How do I add a custom field since yesterday,How-to,Bug report,0.546
+T-21672,I was charged twice this month on the Growth plan,Billing,Billing,0.832
+T-21673,Remove a former employee's access since yesterday,Account access,Account access,0.868
+T-21674,How do I add a custom field (third time asking),How-to,How-to,0.800
+T-21675,Search returns nothing for exact names (third time asking),Bug report,Bug report,0.772
+T-21676,Refund for the annual plan please (third time asking),Billing,Billing,0.870
+T-21677,Two-factor codes stopped working on the Growth plan,Account access,Account access,0.929
+T-21678,Can I get an invoice with our VAT number — urgent,Billing,Billing,0.784
+T-21679,Export to CSV hangs at 99% — urgent,Bug report,Bug report,0.805
+T-21680,The board view is blank after the update on the Growth plan,Bug report,Bug report,0.809
+T-21681,Refund for the annual plan please — urgent,Billing,Billing,0.953
+T-21682,Why did my bill go up since yesterday,Billing,Billing,0.899
+T-21683,Card declined but the payment went through — urgent,Billing,Billing,0.848
+T-21684,The board view is blank after the update on the Growth plan,Bug report,Bug report,0.940
+T-21685,I was charged twice this month — urgent,Billing,Billing,0.899
+T-21686,Change the billing email on the Growth plan,Billing,Bug report,0.319
+T-21687,Search returns nothing for exact names for our team,Bug report,Bug report,0.917
+T-21688,Remove a former employee's access for our team,Account access,Account access,0.952
+T-21689,Dates show a day early in the calendar since yesterday,Bug report,How-to,0.693
+T-21690,Please add a Gantt view since yesterday,Feature request,Feature request,0.919
+T-21691,Please add a Gantt view — urgent,Feature request,Feature request,0.840
+T-21692,How do I add a custom field,How-to,How-to,0.953
+T-21693,Why did my bill go up since yesterday,Billing,Billing,0.916
+T-21694,Can I import tasks from a spreadsheet (third time asking),How-to,How-to,0.816
+T-21695,Where do I set working hours,How-to,How-to,0.857
+T-21696,Export to CSV hangs at 99% on the Growth plan,Bug report,Bug report,0.569
+T-21697,I can't log in after changing my email,Account access,Account access,0.969
+T-21698,Can I import tasks from a spreadsheet (third time asking),How-to,Bug report,0.498
+T-21699,How do I archive a finished project on the Growth plan,How-to,How-to,0.893
+T-21700,Search returns nothing for exact names — urgent,Bug report,Bug report,0.851
+T-21701,Transfer ownership of the workspace,Account access,Account access,0.783
+T-21702,Dates show a day early in the calendar on the Growth plan,Bug report,Bug report,0.672
+T-21703,Dates show a day early in the calendar on the Growth plan,Bug report,Bug report,0.974
+T-21704,Where do I set working hours on the Growth plan,How-to,How-to,0.902
+T-21705,Allow comments on attachments (third time asking),Feature request,How-to,0.913
+T-21706,Refund for the annual plan please for our team,Billing,Billing,0.880
+T-21707,Card declined but the payment went through since yesterday,Billing,Billing,0.905
+T-21708,Export to CSV hangs at 99% (third time asking),Bug report,Bug report,0.848
+T-21709,Change the billing email since yesterday,Billing,Billing,0.637
+T-21710,Export to CSV hangs at 99%,Bug report,Bug report,0.929
+T-21711,Notifications arrive twice on the Growth plan,Bug report,Bug report,0.961
+T-21712,Dates show a day early in the calendar for our team,Bug report,Bug report,0.806
+T-21713,Why did my bill go up — urgent,Billing,Billing,0.922
+T-21714,Why did my bill go up — urgent,Billing,Billing,0.902
+T-21715,Why did my bill go up (third time asking),Billing,Billing,0.882
+T-21716,Dates show a day early in the calendar,Bug report,Bug report,0.883
+T-21717,Refund for the annual plan please since yesterday,Billing,Billing,0.822
+T-21718,I was charged twice this month since yesterday,Billing,Billing,0.794
+T-21719,Why did my bill go up for our team,Billing,Billing,0.906
+T-21720,Search returns nothing for exact names since yesterday,Bug report,Bug report,0.805
+T-21721,Is there a keyboard shortcut for new tasks on the Growth plan,How-to,How-to,0.942
+T-21722,Locked out after too many tries for our team,Account access,Billing,0.741
+T-21723,I was charged twice this month — urgent,Billing,Billing,0.987
+T-21724,Please add a Gantt view — urgent,Feature request,Feature request,0.946
+T-21725,Card declined but the payment went through — urgent,Billing,Billing,0.793
+T-21726,Change the billing email on the Growth plan,Billing,Billing,0.989
+T-21727,Is there a keyboard shortcut for new tasks — urgent,How-to,How-to,0.861
+T-21728,Dates show a day early in the calendar on the Growth plan,Bug report,Bug report,0.802
+T-21729,How do I add a custom field since yesterday,How-to,How-to,0.927
+T-21730,I was charged twice this month for our team,Billing,Billing,0.835
+T-21731,Can I import tasks from a spreadsheet — urgent,How-to,How-to,0.929
+T-21732,Reset link expired before I used it,Account access,Billing,0.656
+T-21733,Export to CSV hangs at 99% (third time asking),Bug report,Bug report,0.877
+T-21734,Export to CSV hangs at 99% on the Growth plan,Bug report,Bug report,0.709
+T-21735,I was charged twice this month (third time asking),Billing,Billing,0.751
+T-21736,Where do I set working hours for our team,How-to,How-to,0.994
+T-21737,Search returns nothing for exact names,Bug report,Bug report,0.532
+T-21738,Export to CSV hangs at 99%,Bug report,How-to,0.462
+T-21739,Would love dark mode on mobile since yesterday,Feature request,Account access,0.789
+T-21740,Search returns nothing for exact names (third time asking),Bug report,Bug report,0.904
+T-21741,How do I share a board with a client — urgent,How-to,How-to,0.866
+T-21742,Where do I set working hours on the Growth plan,How-to,How-to,0.966
+T-21743,Why did my bill go up for our team,Billing,Billing,0.895
+T-21744,Export to CSV hangs at 99% (third time asking),Bug report,Bug report,0.645
+T-21745,Notifications arrive twice since yesterday,Bug report,Bug report,0.804
+T-21746,Why did my bill go up since yesterday,Billing,Billing,0.962
+T-21747,Where do I set working hours on the Growth plan,How-to,How-to,0.789
+T-21748,Can tasks repeat every second Tuesday (third time asking),Feature request,Feature request,0.904
+T-21749,Is there a keyboard shortcut for new tasks for our team,How-to,How-to,0.794
+T-21750,Refund for the annual plan please since yesterday,Billing,Account access,0.783
+T-21751,Can tasks repeat every second Tuesday on the Growth plan,Feature request,How-to,0.667
+T-21752,How do I archive a finished project (third time asking),How-to,How-to,0.819
+T-21753,How do I add a custom field,How-to,How-to,0.869
+T-21754,Remove a former employee's access,Account access,Account access,0.834
+T-21755,How do I add a custom field since yesterday,How-to,How-to,0.959
+T-21756,Is there a keyboard shortcut for new tasks (third time asking),How-to,How-to,0.898
+T-21757,Export to CSV hangs at 99% — urgent,Bug report,Bug report,0.881
+T-21758,How do I add a custom field,How-to,How-to,0.727
+T-21759,How do I archive a finished project,How-to,How-to,0.826
+T-21760,Export to CSV hangs at 99% on the Growth plan,Bug report,Bug report,0.881
+T-21761,Locked out after too many tries — urgent,Account access,Account access,0.806
+T-21762,I was charged twice this month,Billing,Billing,0.969
+T-21763,Mobile app crashes when I attach a photo for our team,Bug report,Bug report,0.900
+T-21764,Two-factor codes stopped working since yesterday,Account access,Account access,0.908
+T-21765,I was charged twice this month on the Growth plan,Billing,Billing,0.911
+T-21766,Is there a keyboard shortcut for new tasks,How-to,How-to,0.836
+T-21767,The board view is blank after the update — urgent,Bug report,Bug report,0.835
+T-21768,I was charged twice this month since yesterday,Billing,Billing,0.988
+T-21769,Is there a keyboard shortcut for new tasks — urgent,How-to,How-to,0.742
+T-21770,How do I archive a finished project for our team,How-to,How-to,0.832
+T-21771,Two-factor codes stopped working since yesterday,Account access,Account access,0.905
+T-21772,Would love dark mode on mobile,Feature request,Feature request,0.578
+T-21773,Notifications arrive twice,Bug report,Bug report,0.923
+T-21774,Dates show a day early in the calendar — urgent,Bug report,Bug report,0.977
+T-21775,Card declined but the payment went through (third time asking),Billing,Account access,0.581
+T-21776,Change the billing email (third time asking),Billing,Billing,0.917
+T-21777,Can tasks repeat every second Tuesday for our team,Feature request,Feature request,0.861
+T-21778,Can I import tasks from a spreadsheet since yesterday,How-to,How-to,0.890
+T-21779,Card declined but the payment went through on the Growth plan,Billing,Billing,0.593
+T-21780,Card declined but the payment went through on the Growth plan,Billing,Billing,0.969
+T-21781,Refund for the annual plan please (third time asking),Billing,Billing,0.856
+T-21782,Can I import tasks from a spreadsheet — urgent,How-to,How-to,0.916
+T-21783,Can I import tasks from a spreadsheet — urgent,How-to,Bug report,0.370
+T-21784,Two-factor codes stopped working (third time asking),Account access,Account access,0.986
+T-21785,Can I import tasks from a spreadsheet for our team,How-to,How-to,0.963
+T-21786,Export to CSV hangs at 99% (third time asking),Bug report,Bug report,0.938
+T-21787,How do I archive a finished project,How-to,How-to,0.677
+T-21788,The board view is blank after the update since yesterday,Bug report,Bug report,0.774
+T-21789,Is there a keyboard shortcut for new tasks (third time asking),How-to,How-to,0.974
+T-21790,How do I share a board with a client,How-to,How-to,0.934
+T-21791,I can't log in after changing my email since yesterday,Account access,Account access,0.937
+T-21792,Dates show a day early in the calendar,Bug report,Bug report,0.892
+T-21793,Dates show a day early in the calendar (third time asking),Bug report,How-to,0.546
+T-21794,Let us colour-code tags for our team,Feature request,Feature request,0.851
+T-21795,Transfer ownership of the workspace for our team,Account access,Account access,0.943
+T-21796,Where do I set working hours on the Growth plan,How-to,How-to,0.909
+T-21797,Card declined but the payment went through (third time asking),Billing,Billing,0.852
+T-21798,Where do I set working hours (third time asking),How-to,How-to,0.981
+T-21799,How do I add a custom field — urgent,How-to,How-to,0.971
+T-21800,Is there a keyboard shortcut for new tasks (third time asking),How-to,Account access,0.791
+T-21801,Notifications arrive twice (third time asking),Bug report,Bug report,0.800
+T-21802,Card declined but the payment went through — urgent,Billing,Billing,0.937
+T-21803,The board view is blank after the update since yesterday,Bug report,Bug report,0.604
+T-21804,Can I get an invoice with our VAT number,Billing,Billing,0.835
+T-21805,Transfer ownership of the workspace for our team,Account access,Account access,0.883
+T-21806,Refund for the annual plan please — urgent,Billing,Billing,0.850
+T-21807,Allow comments on attachments — urgent,Feature request,Feature request,0.786
+T-21808,Card declined but the payment went through since yesterday,Billing,Billing,0.851
+T-21809,How do I add a custom field since yesterday,How-to,How-to,0.677
+T-21810,Can I import tasks from a spreadsheet for our team,How-to,How-to,0.874
+T-21811,I was charged twice this month (third time asking),Billing,Account access,0.903
+T-21812,How do I share a board with a client since yesterday,How-to,How-to,0.857
+T-21813,The board view is blank after the update for our team,Bug report,Bug report,0.692
+T-21814,Export to CSV hangs at 99% on the Growth plan,Bug report,Bug report,0.847
+T-21815,How do I share a board with a client on the Growth plan,How-to,Bug report,0.455
+T-21816,Change the billing email — urgent,Billing,Billing,0.921
+T-21817,Why did my bill go up on the Growth plan,Billing,Billing,0.808
+T-21818,Notifications arrive twice — urgent,Bug report,Bug report,0.996
+T-21819,Mobile app crashes when I attach a photo (third time asking),Bug report,Bug report,0.846
+T-21820,Can I get an invoice with our VAT number since yesterday,Billing,Billing,0.973
+T-21821,Allow comments on attachments on the Growth plan,Feature request,Feature request,0.919
+T-21822,Search returns nothing for exact names for our team,Bug report,Bug report,0.863
+T-21823,Locked out after too many tries — urgent,Account access,Account access,0.962
+T-21824,Allow comments on attachments (third time asking),Feature request,Feature request,0.842
+T-21825,Mobile app crashes when I attach a photo (third time asking),Bug report,How-to,0.781
+T-21826,Mobile app crashes when I attach a photo for our team,Bug report,Bug report,0.858
+T-21827,Dates show a day early in the calendar on the Growth plan,Bug report,Bug report,0.724
+T-21828,Can I import tasks from a spreadsheet (third time asking),How-to,How-to,0.901
+T-21829,Can I import tasks from a spreadsheet — urgent,How-to,How-to,0.847
+T-21830,How do I share a board with a client on the Growth plan,How-to,How-to,0.945
+T-21831,Card declined but the payment went through since yesterday,Billing,Billing,0.964
+T-21832,I was charged twice this month,Billing,Billing,0.498
+T-21833,Notifications arrive twice (third time asking),Bug report,How-to,0.359
+T-21834,I can't log in after changing my email,Account access,Account access,0.960
+T-21835,An API for time entries would help for our team,Feature request,Feature request,0.881
+T-21836,Why did my bill go up since yesterday,Billing,Bug report,0.714
+T-21837,Let us colour-code tags since yesterday,Feature request,Feature request,0.968
+T-21838,I was charged twice this month for our team,Billing,Billing,0.893
+T-21839,Where do I set working hours since yesterday,How-to,How-to,0.935
+T-21840,Export to CSV hangs at 99% — urgent,Bug report,Bug report,0.863
+T-21841,Would love dark mode on mobile (third time asking),Feature request,Feature request,0.760
+T-21842,How do I archive a finished project (third time asking),How-to,How-to,0.793
+T-21843,Allow comments on attachments since yesterday,Feature request,Feature request,0.984
+T-21844,Dates show a day early in the calendar (third time asking),Bug report,Bug report,0.739
+T-21845,Search returns nothing for exact names,Bug report,Bug report,0.971
+T-21846,Dates show a day early in the calendar for our team,Bug report,How-to,0.692
+T-21847,How do I share a board with a client,How-to,How-to,0.889
+T-21848,Why did my bill go up since yesterday,Billing,Billing,0.687
+T-21849,Dates show a day early in the calendar since yesterday,Bug report,How-to,0.204
+T-21850,Allow comments on attachments on the Growth plan,Feature request,How-to,0.558
+T-21851,I was charged twice this month,Billing,Billing,0.954
+T-21852,Where do I set working hours on the Growth plan,How-to,How-to,0.547
+T-21853,Allow comments on attachments on the Growth plan,Feature request,Feature request,0.969
+T-21854,Let us colour-code tags on the Growth plan,Feature request,Feature request,0.676
+T-21855,Mobile app crashes when I attach a photo for our team,Bug report,Bug report,0.899
+T-21856,Dates show a day early in the calendar — urgent,Bug report,Bug report,0.832
+T-21857,Refund for the annual plan please,Billing,Billing,0.957
+T-21858,Is there a keyboard shortcut for new tasks (third time asking),How-to,How-to,0.986
+T-21859,Mobile app crashes when I attach a photo,Bug report,Bug report,0.952
+T-21860,Two-factor codes stopped working,Account access,Account access,0.854
+T-21861,Notifications arrive twice since yesterday,Bug report,Bug report,0.891
+T-21862,Is there a keyboard shortcut for new tasks on the Growth plan,How-to,How-to,0.826
+T-21863,Search returns nothing for exact names (third time asking),Bug report,Bug report,0.835
+T-21864,How do I archive a finished project (third time asking),How-to,How-to,0.956
+T-21865,Search returns nothing for exact names,Bug report,Bug report,0.945
+T-21866,How do I add a custom field since yesterday,How-to,How-to,0.946
+T-21867,Why did my bill go up,Billing,Billing,0.709
+T-21868,I was charged twice this month — urgent,Billing,Billing,0.820
+T-21869,The board view is blank after the update (third time asking),Bug report,Bug report,0.899
+T-21870,Is there a keyboard shortcut for new tasks on the Growth plan,How-to,How-to,0.982
+T-21871,Is there a keyboard shortcut for new tasks on the Growth plan,How-to,Bug report,0.497
+T-21872,Would love dark mode on mobile (third time asking),Feature request,Feature request,0.781
+T-21873,An API for time entries would help,Feature request,Feature request,0.982
+T-21874,Can I import tasks from a spreadsheet,How-to,Billing,0.632
+T-21875,Notifications arrive twice — urgent,Bug report,Bug report,0.942
+T-21876,The board view is blank after the update on the Growth plan,Bug report,How-to,0.362
+T-21877,Is there a keyboard shortcut for new tasks on the Growth plan,How-to,How-to,0.916
+T-21878,Why did my bill go up,Billing,Billing,0.980
+T-21879,The board view is blank after the update on the Growth plan,Bug report,Bug report,0.868
+T-21880,Remove a former employee's access,Account access,Account access,0.890
+T-21881,Is there a keyboard shortcut for new tasks since yesterday,How-to,How-to,0.975
+T-21882,Two-factor codes stopped working (third time asking),Account access,Account access,0.891
+T-21883,Why did my bill go up since yesterday,Billing,Billing,0.948
+T-21884,Where do I set working hours on the Growth plan,How-to,How-to,0.946
+T-21885,How do I add a custom field (third time asking),How-to,How-to,0.837
+T-21886,Locked out after too many tries,Account access,Account access,0.885
+T-21887,An API for time entries would help,Feature request,Feature request,0.948
+T-21888,Why did my bill go up for our team,Billing,Billing,0.965
+T-21889,How do I add a custom field — urgent,How-to,How-to,0.856
+T-21890,Can I get an invoice with our VAT number since yesterday,Billing,Billing,0.869
+T-21891,The board view is blank after the update on the Growth plan,Bug report,Bug report,0.992
+T-21892,Please add a Gantt view since yesterday,Feature request,Feature request,0.913
+T-21893,The board view is blank after the update since yesterday,Bug report,Bug report,0.707
+T-21894,Locked out after too many tries for our team,Account access,Account access,0.568
+T-21895,How do I add a custom field (third time asking),How-to,How-to,0.734
+T-21896,How do I share a board with a client since yesterday,How-to,How-to,0.934
+T-21897,Search returns nothing for exact names (third time asking),Bug report,Bug report,0.790
+T-21898,Card declined but the payment went through on the Growth plan,Billing,Billing,0.986
+T-21899,Search returns nothing for exact names — urgent,Bug report,Bug report,0.916
+T-21900,Notifications arrive twice for our team,Bug report,Bug report,0.935
+T-21901,Locked out after too many tries (third time asking),Account access,Billing,0.690
+T-21902,Two-factor codes stopped working — urgent,Account access,Account access,0.828
+T-21903,Why did my bill go up since yesterday,Billing,Billing,0.991
+T-21904,Refund for the annual plan please,Billing,Billing,0.688
+T-21905,Locked out after too many tries,Account access,Account access,0.929
+T-21906,Notifications arrive twice since yesterday,Bug report,Bug report,0.679
+T-21907,Search returns nothing for exact names for our team,Bug report,Account access,0.510
+T-21908,I can't log in after changing my email since yesterday,Account access,Account access,0.647
+T-21909,Remove a former employee's access since yesterday,Account access,Account access,0.784

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Twelve months of revenue, stacked by channel.",
+  "data": { "name": "kpis.monthly" },
+  "height": 220,
+  "mark": { "type": "bar" },
+  "encoding": {
+    "x": { "field": "month", "type": "ordinal", "timeUnit": "utcyearmonth", "title": null, "axis": { "format": "%b %y", "labelAngle": 0 } },
+    "y": { "aggregate": "sum", "field": "revenue", "type": "quantitative", "title": null, "axis": { "format": "$.2~s", "tickCount": 5 } },
+    "color": { "field": "channel", "type": "nominal", "title": null, "sort": { "op": "sum", "field": "revenue", "order": "descending" } },
+    "tooltip": [
+      { "field": "month", "type": "temporal", "timeUnit": "utcyearmonth", "title": "Month", "format": "%B %Y" },
+      { "field": "channel", "title": "Channel" },
+      { "aggregate": "sum", "field": "revenue", "type": "quantitative", "title": "Revenue", "format": "$,.0f" }
+    ]
+  }
+}

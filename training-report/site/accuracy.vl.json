@@ -1,0 +1,158 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Training and validation accuracy per epoch.",
+  "data": {
+    "name": "evaluate.curves"
+  },
+  "transform": [
+    {
+      "filter": "datum.metric == 'accuracy'"
+    }
+  ],
+  "height": 220,
+  "encoding": {
+    "x": {
+      "field": "epoch",
+      "type": "quantitative",
+      "title": "Epoch",
+      "scale": {
+        "nice": false
+      },
+      "axis": {
+        "tickMinStep": 1
+      }
+    }
+  },
+  "layer": [
+    {
+      "data": {
+        "name": "evaluate.curves"
+      },
+      "transform": [
+        {
+          "filter": "datum.metric == 'loss' && datum.split == 'Validation'"
+        },
+        {
+          "window": [
+            {
+              "op": "rank",
+              "as": "rank"
+            }
+          ],
+          "sort": [
+            {
+              "field": "value",
+              "order": "ascending"
+            }
+          ]
+        },
+        {
+          "filter": "datum.rank == 1"
+        },
+        {
+          "calculate": "'Best epoch ' + datum.epoch",
+          "as": "label"
+        }
+      ],
+      "layer": [
+        {
+          "mark": {
+            "type": "rule",
+            "strokeDash": [
+              3,
+              3
+            ],
+            "color": "var(--mdb-border-strong)",
+            "tooltip": false
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "baseline": "bottom",
+            "dx": 4,
+            "dy": -4,
+            "y": "height",
+            "color": "var(--mdb-text-muted)",
+            "fontSize": 11,
+            "tooltip": false
+          },
+          "encoding": {
+            "text": {
+              "field": "label"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "mark": {
+        "type": "line",
+        "interpolate": "monotone"
+      },
+      "encoding": {
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "title": "Accuracy",
+          "scale": {
+            "zero": false
+          },
+          "axis": {
+            "format": ".0%",
+            "tickCount": 5
+          }
+        },
+        "color": {
+          "field": "split",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Training",
+              "Validation"
+            ],
+            "range": [
+              "var(--mdb-type-table)",
+              "var(--mdb-type-bytes)"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "point",
+        "size": 26
+      },
+      "encoding": {
+        "y": {
+          "field": "value",
+          "type": "quantitative"
+        },
+        "color": {
+          "field": "split",
+          "type": "nominal"
+        },
+        "tooltip": [
+          {
+            "field": "epoch",
+            "type": "quantitative",
+            "title": "Epoch"
+          },
+          {
+            "field": "split",
+            "title": "Split"
+          },
+          {
+            "field": "value",
+            "type": "quantitative",
+            "title": "Accuracy",
+            "format": ".0%"
+          }
+        ]
+      }
+    }
+  ]
+}

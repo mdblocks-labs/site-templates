@@ -1,0 +1,35 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Every account by health score, sized by MRR and coloured by band.",
+  "height": 280,
+  "layer": [
+    {
+      "data": { "values": [{ "at": 50, "label": "50 · Watch" }, { "at": 70, "label": "70 · Healthy" }] },
+      "layer": [
+        { "mark": { "type": "rule", "strokeDash": [3, 3], "color": "var(--mdb-border-strong)", "tooltip": false }, "encoding": { "x": { "field": "at", "type": "quantitative" } } },
+        { "mark": { "type": "text", "align": "left", "baseline": "top", "dx": 4, "y": 0, "color": "var(--mdb-text-muted)", "fontSize": 11, "tooltip": false }, "encoding": { "x": { "field": "at", "type": "quantitative" }, "text": { "field": "label" } } }
+      ]
+    },
+    {
+      "data": { "name": "score.accounts" },
+      "mark": { "type": "circle", "opacity": 0.85, "stroke": "var(--mdb-surface)", "strokeWidth": 1 },
+      "encoding": {
+        "x": { "field": "score", "type": "quantitative", "title": "Health score", "scale": { "domain": [0, 100] } },
+        "y": { "field": "swarm_y", "type": "quantitative", "axis": null, "scale": { "domain": [-142, 142] } },
+        "size": { "field": "size", "type": "quantitative", "scale": null, "legend": null },
+        "color": {
+          "field": "band", "type": "nominal", "title": null,
+          "scale": { "domain": ["At risk", "Watch", "Healthy"], "range": ["var(--mdb-alert)", "var(--mdb-attention)", "var(--mdb-success)"] }
+        },
+        "order": { "field": "mrr", "sort": "descending" },
+        "tooltip": [
+          { "field": "account", "title": "Account" },
+          { "field": "plan", "title": "Plan" },
+          { "field": "mrr", "type": "quantitative", "title": "MRR", "format": "$,.0f" },
+          { "field": "score", "type": "quantitative", "title": "Score", "format": ".0f" },
+          { "field": "reason", "title": "Main drag" }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Weekly actuals against the forecast and its 80% range.",
+  "data": {
+    "name": "compare.weekly"
+  },
+  "height": 300,
+  "encoding": {
+    "x": {
+      "field": "week",
+      "type": "temporal",
+      "timeUnit": "utcyearmonthdate",
+      "title": null,
+      "axis": {
+        "format": "%b %Y",
+        "tickCount": 12
+      }
+    }
+  },
+  "layer": [
+    {
+      "transform": [
+        {
+          "filter": "isValid(datum.forecast)"
+        }
+      ],
+      "mark": {
+        "type": "area",
+        "line": false,
+        "opacity": 0.18,
+        "interpolate": "monotone",
+        "color": "var(--mdb-type-bytes)"
+      },
+      "encoding": {
+        "y": {
+          "field": "lower",
+          "type": "quantitative"
+        },
+        "y2": {
+          "field": "upper"
+        },
+        "tooltip": null
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "isValid(datum.forecast)"
+        },
+        {
+          "calculate": "'Forecast'",
+          "as": "Series"
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "strokeDash": [
+          5,
+          4
+        ],
+        "interpolate": "monotone",
+        "tooltip": false
+      },
+      "encoding": {
+        "y": {
+          "field": "forecast",
+          "type": "quantitative"
+        },
+        "color": {
+          "field": "Series",
+          "type": "nominal"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "isValid(datum.actual)"
+        },
+        {
+          "calculate": "'Actual'",
+          "as": "Series"
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "interpolate": "monotone"
+      },
+      "encoding": {
+        "y": {
+          "field": "actual",
+          "type": "quantitative",
+          "title": "Units a week",
+          "axis": {
+            "format": ",.0f",
+            "tickCount": 5
+          }
+        },
+        "color": {
+          "field": "Series",
+          "type": "nominal",
+          "legend": {
+            "title": null
+          },
+          "scale": {
+            "domain": [
+              "Actual",
+              "Forecast"
+            ],
+            "range": [
+              "var(--mdb-type-table)",
+              "var(--mdb-type-bytes)"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "params": [
+        {
+          "name": "hover",
+          "select": {
+            "type": "point",
+            "fields": [
+              "week"
+            ],
+            "on": "pointerover",
+            "nearest": true,
+            "clear": "pointerout"
+          }
+        }
+      ],
+      "mark": {
+        "type": "rule",
+        "strokeWidth": 8,
+        "opacity": 0
+      },
+      "encoding": {
+        "opacity": {
+          "condition": {
+            "param": "hover",
+            "empty": false,
+            "value": 0.12
+          },
+          "value": 0
+        },
+        "color": {
+          "value": "var(--mdb-text-muted)"
+        },
+        "tooltip": [
+          {
+            "field": "week",
+            "type": "temporal",
+            "timeUnit": "utcyearmonthdate",
+            "title": "Week of",
+            "format": "%-d %b %Y"
+          },
+          {
+            "field": "actual",
+            "type": "quantitative",
+            "title": "Actual",
+            "format": ",.0f"
+          },
+          {
+            "field": "forecast",
+            "type": "quantitative",
+            "title": "Forecast",
+            "format": ",.0f"
+          },
+          {
+            "field": "lower",
+            "type": "quantitative",
+            "title": "Range from",
+            "format": ",.0f"
+          },
+          {
+            "field": "upper",
+            "type": "quantitative",
+            "title": "Range to",
+            "format": ",.0f"
+          }
+        ]
+      }
+    }
+  ]
+}

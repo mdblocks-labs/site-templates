@@ -1,0 +1,52 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Revenue per channel, this month beside last month, with the change.",
+  "data": { "name": "kpis.channels" },
+  "transform": [
+    { "fold": ["previous", "current"], "as": ["which", "revenue"] },
+    { "calculate": "datum.which == 'current' ? datum.period : datum.previous_period", "as": "month" },
+    { "calculate": "utcFormat(toDate(datum.month + '-01'), '%b %Y')", "as": "Month" }
+  ],
+  "height": 260,
+  "encoding": {
+    "y": { "field": "channel", "type": "nominal", "title": null, "sort": { "field": "current", "op": "max", "order": "descending" } },
+    "x": { "field": "revenue", "type": "quantitative", "title": null, "axis": { "format": "$.2~s", "tickCount": 3 } }
+  },
+  "layer": [
+    {
+      "description": "Room at the right for the change labels.",
+      "transform": [
+        { "joinaggregate": [{ "op": "max", "field": "revenue", "as": "most" }] },
+        { "calculate": "datum.most * 1.18", "as": "room" }
+      ],
+      "mark": { "type": "point", "opacity": 0, "tooltip": false },
+      "encoding": { "x": { "field": "room", "type": "quantitative" } }
+    },
+    {
+      "mark": { "type": "bar" },
+      "encoding": {
+        "yOffset": { "field": "month", "sort": "ascending" },
+        "color": {
+          "field": "Month", "type": "ordinal", "title": null,
+          "sort": { "field": "month" },
+          "scale": { "range": ["var(--mdb-border-strong)", "var(--mdb-type-table)"] }
+        },
+        "tooltip": [
+          { "field": "channel", "title": "Channel" },
+          { "field": "Month" },
+          { "field": "revenue", "type": "quantitative", "title": "Revenue", "format": "$,.0f" },
+          { "field": "change", "type": "quantitative", "title": "Change", "format": "+.1%" }
+        ]
+      }
+    },
+    {
+      "transform": [{ "filter": "datum.which == 'current'" }],
+      "mark": { "type": "text", "align": "left", "dx": 6, "fontWeight": 600 },
+      "encoding": {
+        "yOffset": { "field": "month", "sort": "ascending" },
+        "text": { "field": "change", "type": "quantitative", "format": "+.0%" },
+        "color": { "condition": { "test": "datum.change >= 0", "value": "var(--mdb-success)" }, "value": "var(--mdb-alert)" }
+      }
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Run time as a share of the time allowed, for the pipelines whose run time grew most.",
+  "data": {
+    "name": "status.runtime"
+  },
+  "height": 240,
+  "width": "container",
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "point": {
+          "size": 30,
+          "filled": true
+        },
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "x": {
+          "field": "night",
+          "type": "temporal",
+          "title": null,
+          "axis": {
+            "format": "%d %b",
+            "tickCount": 7
+          }
+        },
+        "y": {
+          "field": "share",
+          "type": "quantitative",
+          "title": "Share of the time allowed",
+          "axis": {
+            "format": ".0%"
+          }
+        },
+        "color": {
+          "field": "pipeline",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "range": [
+              "var(--mdb-type-table)",
+              "var(--mdb-type-bytes)",
+              "var(--mdb-type-json)"
+            ]
+          },
+          "legend": {
+            "columns": 2
+          }
+        },
+        "tooltip": [
+          {
+            "field": "pipeline",
+            "title": "Pipeline"
+          },
+          {
+            "field": "night",
+            "type": "temporal",
+            "title": "Night",
+            "format": "%d %b"
+          },
+          {
+            "field": "minutes",
+            "title": "Minutes"
+          },
+          {
+            "field": "allowed",
+            "title": "Allowed"
+          },
+          {
+            "field": "share",
+            "type": "quantitative",
+            "title": "Share",
+            "format": ".0%"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "at": 1
+          }
+        ]
+      },
+      "mark": {
+        "type": "rule",
+        "strokeDash": [
+          4,
+          3
+        ],
+        "color": "var(--mdb-alert)",
+        "tooltip": false
+      },
+      "encoding": {
+        "y": {
+          "field": "at",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "at": 1,
+            "label": "deadline"
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 4,
+        "dy": -7,
+        "x": 0,
+        "fontSize": 11,
+        "color": "var(--mdb-alert)",
+        "tooltip": false
+      },
+      "encoding": {
+        "y": {
+          "field": "at",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "label"
+        }
+      }
+    }
+  ]
+}

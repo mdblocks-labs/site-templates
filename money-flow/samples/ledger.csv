@@ -1,0 +1,448 @@
+date,account,amount
+2025-12-01,Client projects,99258.35
+2025-12-01,Contractors,-2946.31
+2025-12-01,Insurance,-1882.97
+2025-12-01,Software,-75.36
+2025-12-02,Accounting and legal,-3147.36
+2025-12-05,Cloud hosting,-3834.54
+2025-12-05,Salaries,-92193.38
+2025-12-06,Benefits,-12741.26
+2025-12-06,Software licences,4008.78
+2025-12-06,Travel,-2502.52
+2025-12-07,Contractors,-616.32
+2025-12-07,Contractors,-6964.58
+2025-12-07,Utilities,-1751.34
+2025-12-08,Client projects,2699.83
+2025-12-08,Retainers,9801.88
+2025-12-09,Software licences,258.19
+2025-12-10,Rent,-15251.29
+2025-12-10,Software,-2782.66
+2025-12-11,Hardware,-2528.99
+2025-12-11,Marketing,-3023.75
+2025-12-11,Travel,-191.33
+2025-12-12,Software,-1472.55
+2025-12-13,Retainers,28647.76
+2025-12-13,Software,-1204.59
+2025-12-14,Software,-347.20
+2025-12-15,Client projects,7164.56
+2025-12-21,Client projects,7720.37
+2025-12-22,Marketing,-25.77
+2025-12-23,Marketing,-4569.08
+2025-12-23,Travel,-1188.14
+2025-12-25,Client projects,17054.85
+2025-12-25,Contractors,-11752.67
+2025-12-25,Software licences,8388.23
+2025-12-25,Workshops,6953.85
+2025-12-27,Client projects,253.33
+2025-12-28,Retainers,7152.80
+2025-12-28,Software licences,7032.76
+2026-01-01,Client projects,3319.15
+2026-01-02,Client projects,2576.62
+2026-01-02,Marketing,-2897.24
+2026-01-02,Software,-1692.26
+2026-01-03,Software,-1876.98
+2026-01-03,Utilities,-1691.42
+2026-01-04,Accounting and legal,-3207.37
+2026-01-04,Software licences,6893.46
+2026-01-05,Contractors,-2186.93
+2026-01-05,Travel,-699.06
+2026-01-06,Client projects,79947.21
+2026-01-08,Retainers,6274.99
+2026-01-09,Contractors,-6477.99
+2026-01-09,Hardware,-2829.74
+2026-01-10,Benefits,-11633.86
+2026-01-10,Rent,-14624.85
+2026-01-11,Contractors,-5985.67
+2026-01-12,Insurance,-1841.03
+2026-01-13,Software,-6.11
+2026-01-14,Salaries,-82089.76
+2026-01-15,Client projects,4951.54
+2026-01-15,Retainers,2404.41
+2026-01-18,Software,-1434.17
+2026-01-19,Software licences,3301.24
+2026-01-19,Travel,-3062.64
+2026-01-20,Cloud hosting,-4019.17
+2026-01-20,Software,-1058.88
+2026-01-21,Marketing,-440.92
+2026-01-23,Client projects,23090.34
+2026-01-23,Contractors,-9334.23
+2026-01-24,Software licences,4874.89
+2026-01-24,Travel,-564.94
+2026-01-25,Software licences,4359.93
+2026-01-26,Marketing,-4576.72
+2026-01-27,Client projects,63407.60
+2026-01-27,Retainers,44042.50
+2026-01-28,Workshops,10505.02
+2026-02-01,Software,-260.99
+2026-02-02,Contractors,-9527.94
+2026-02-03,Software licences,1414.09
+2026-02-04,Retainers,5756.40
+2026-02-05,Retainers,14855.82
+2026-02-06,Software licences,9120.31
+2026-02-06,Travel,-770.26
+2026-02-09,Marketing,-2478.57
+2026-02-09,Rent,-14687.02
+2026-02-09,Utilities,-1980.84
+2026-02-11,Client projects,51.23
+2026-02-11,Cloud hosting,-4700.15
+2026-02-11,Software licences,7927.11
+2026-02-12,Accounting and legal,-3135.60
+2026-02-12,Marketing,-1316.05
+2026-02-12,Marketing,-3799.92
+2026-02-12,Travel,-3307.80
+2026-02-13,Retainers,30434.73
+2026-02-15,Client projects,11586.39
+2026-02-15,Hardware,-4061.76
+2026-02-16,Client projects,28653.10
+2026-02-16,Software,-1613.58
+2026-02-17,Client projects,21572.41
+2026-02-17,Insurance,-2219.13
+2026-02-17,Workshops,7845.80
+2026-02-18,Benefits,-11005.84
+2026-02-18,Software,-345.02
+2026-02-19,Contractors,-1368.28
+2026-02-19,Software,-1861.87
+2026-02-22,Contractors,-6343.75
+2026-02-23,Client projects,550.17
+2026-02-24,Client projects,10759.92
+2026-02-25,Contractors,-4441.39
+2026-02-27,Travel,-405.10
+2026-02-28,Salaries,-92441.46
+2026-02-28,Software,-2254.63
+2026-02-28,Software licences,4035.96
+2026-03-01,Software,-767.54
+2026-03-02,Contractors,-5227.37
+2026-03-03,Client projects,14401.96
+2026-03-04,Contractors,-270.71
+2026-03-04,Marketing,-3353.09
+2026-03-05,Contractors,-134.21
+2026-03-05,Travel,-1835.83
+2026-03-06,Benefits,-11071.58
+2026-03-06,Client projects,1435.11
+2026-03-06,Contractors,-14373.15
+2026-03-06,Software licences,13037.16
+2026-03-06,Workshops,8997.13
+2026-03-07,Software licences,5917.35
+2026-03-09,Software,-1634.85
+2026-03-10,Marketing,-288.27
+2026-03-10,Marketing,-4449.35
+2026-03-10,Retainers,22184.48
+2026-03-12,Software,-2656.23
+2026-03-12,Software,-417.30
+2026-03-12,Travel,-1486.58
+2026-03-13,Software,-321.72
+2026-03-14,Client projects,9160.13
+2026-03-14,Retainers,27294.23
+2026-03-15,Accounting and legal,-3027.64
+2026-03-15,Software licences,87.07
+2026-03-15,Utilities,-1629.02
+2026-03-18,Rent,-13941.74
+2026-03-19,Software licences,2817.37
+2026-03-20,Insurance,-1828.21
+2026-03-20,Retainers,3370.47
+2026-03-21,Events,-14252.48
+2026-03-22,Client projects,5739.72
+2026-03-22,Salaries,-80987.80
+2026-03-24,Client projects,35656.40
+2026-03-24,Client projects,6104.70
+2026-03-27,Hardware,-1969.99
+2026-03-27,Travel,-1057.96
+2026-03-28,Cloud hosting,-4918.24
+2026-04-01,Client projects,4409.79
+2026-04-01,Insurance,-2111.01
+2026-04-02,Software,-1678.13
+2026-04-02,Utilities,-1721.35
+2026-04-04,Client projects,29070.30
+2026-04-05,Cloud hosting,-4392.71
+2026-04-05,Contractors,-12312.74
+2026-04-05,Travel,-76.48
+2026-04-06,Software licences,603.74
+2026-04-08,Software,-1908.10
+2026-04-09,Workshops,8751.01
+2026-04-10,Accounting and legal,-2882.01
+2026-04-10,Contractors,-2085.50
+2026-04-10,Hardware,-4248.97
+2026-04-10,Salaries,-92145.02
+2026-04-10,Travel,-4156.18
+2026-04-10,Travel,-496.55
+2026-04-11,Client projects,36009.44
+2026-04-13,Client projects,6922.95
+2026-04-13,Retainers,12124.42
+2026-04-13,Software licences,1428.15
+2026-04-13,Software licences,4960.82
+2026-04-14,Retainers,26096.48
+2026-04-15,Rent,-14408.87
+2026-04-16,Contractors,-340.37
+2026-04-16,Contractors,-6908.84
+2026-04-16,Software,-1123.14
+2026-04-16,Software,-85.62
+2026-04-19,Client projects,18701.91
+2026-04-19,Retainers,18439.57
+2026-04-20,Marketing,-2980.06
+2026-04-21,Marketing,-3608.59
+2026-04-22,Benefits,-10286.74
+2026-04-22,Client projects,9502.48
+2026-04-26,Software,-1689.85
+2026-04-28,Marketing,-1014.28
+2026-04-28,Software licences,14925.27
+2026-05-02,Marketing,-14.04
+2026-05-03,Software,-3133.23
+2026-05-04,Client projects,12584.40
+2026-05-04,Travel,-1940.07
+2026-05-05,Benefits,-12797.33
+2026-05-05,Insurance,-2200.64
+2026-05-07,Client projects,29542.54
+2026-05-08,Software,-2575.81
+2026-05-09,Software,-767.84
+2026-05-10,Contractors,-8401.10
+2026-05-10,Workshops,9829.10
+2026-05-11,Hardware,-5078.47
+2026-05-13,Software licences,4901.40
+2026-05-15,Client projects,4220.69
+2026-05-16,Contractors,-3177.86
+2026-05-16,Marketing,-165.59
+2026-05-16,Software licences,16535.38
+2026-05-16,Utilities,-1854.94
+2026-05-18,Client projects,17867.20
+2026-05-19,Retainers,19505.23
+2026-05-21,Contractors,-5081.60
+2026-05-22,Client projects,25025.26
+2026-05-22,Client projects,26620.82
+2026-05-22,Cloud hosting,-5107.12
+2026-05-22,Software licences,445.77
+2026-05-23,Accounting and legal,-3355.72
+2026-05-23,Marketing,-8247.77
+2026-05-23,Rent,-12875.91
+2026-05-23,Retainers,10106.10
+2026-05-23,Retainers,15990.24
+2026-05-23,Travel,-1519.28
+2026-05-24,Software,-331.73
+2026-05-25,Contractors,-2749.59
+2026-05-25,Salaries,-86636.63
+2026-05-27,Software,-23.65
+2026-05-27,Travel,-482.29
+2026-05-28,Software licences,3601.01
+2026-06-01,Retainers,31637.83
+2026-06-02,Client projects,15611.41
+2026-06-02,Software,-140.88
+2026-06-02,Software licences,2577.30
+2026-06-03,Client projects,27002.07
+2026-06-03,Contractors,-1431.72
+2026-06-03,Events,-13931.34
+2026-06-03,Software,-1076.99
+2026-06-03,Software,-1581.05
+2026-06-04,Marketing,-3603.24
+2026-06-05,Rent,-13272.37
+2026-06-05,Retainers,14737.53
+2026-06-05,Software licences,9312.91
+2026-06-05,Travel,-206.26
+2026-06-05,Workshops,9634.79
+2026-06-07,Insurance,-1995.89
+2026-06-08,Contractors,-1943.57
+2026-06-08,Hardware,-3769.85
+2026-06-09,Client projects,19444.36
+2026-06-09,Contractors,-12039.50
+2026-06-12,Software licences,4076.85
+2026-06-13,Client projects,9310.96
+2026-06-14,Travel,-2580.64
+2026-06-17,Cloud hosting,-5320.55
+2026-06-17,Marketing,-285.83
+2026-06-18,Contractors,-6282.27
+2026-06-19,Software,-2856.99
+2026-06-20,Retainers,6225.53
+2026-06-21,Software licences,7327.88
+2026-06-22,Accounting and legal,-3340.34
+2026-06-22,Client projects,5302.10
+2026-06-22,Salaries,-89075.02
+2026-06-22,Software,-350.04
+2026-06-22,Travel,-1057.07
+2026-06-24,Client projects,2196.68
+2026-06-25,Benefits,-10994.87
+2026-06-26,Marketing,-3899.44
+2026-06-28,Utilities,-1968.87
+2026-07-01,Marketing,-1909.87
+2026-07-02,Cloud hosting,-5221.57
+2026-07-02,Hardware,-3349.15
+2026-07-02,Marketing,-2434.03
+2026-07-02,Software licences,6362.36
+2026-07-03,Software licences,474.25
+2026-07-03,Utilities,-1900.81
+2026-07-04,Software licences,3612.45
+2026-07-04,Travel,-2129.44
+2026-07-05,Client projects,810.23
+2026-07-05,Rent,-12655.15
+2026-07-06,Insurance,-2110.06
+2026-07-06,Software,-798.86
+2026-07-07,Workshops,3851.32
+2026-07-08,Accounting and legal,-2966.79
+2026-07-09,Software,-923.46
+2026-07-10,Contractors,-11384.67
+2026-07-10,Software,-726.42
+2026-07-12,Client projects,17248.00
+2026-07-12,Retainers,10936.02
+2026-07-13,Client projects,1543.62
+2026-07-13,Client projects,19041.66
+2026-07-13,Software licences,14036.63
+2026-07-14,Contractors,-5677.56
+2026-07-14,Retainers,36242.71
+2026-07-15,Benefits,-11222.06
+2026-07-16,Contractors,-10.42
+2026-07-16,Salaries,-81472.55
+2026-07-20,Contractors,-6618.15
+2026-07-22,Travel,-246.45
+2026-07-23,Marketing,-3357.15
+2026-07-24,Client projects,27536.05
+2026-07-25,Software,-3003.16
+2026-07-26,Client projects,7210.28
+2026-07-26,Travel,-2138.21
+2026-07-27,Software,-618.94
+2026-07-28,Retainers,8760.90
+2026-08-01,Software licences,1399.95
+2026-08-02,Software,-1089.33
+2026-08-02,Software,-339.27
+2026-08-03,Travel,-632.14
+2026-08-04,Contractors,-34.49
+2026-08-04,Marketing,-6337.00
+2026-08-06,Client projects,11697.84
+2026-08-06,Retainers,46521.04
+2026-08-07,Cloud hosting,-5690.21
+2026-08-08,Utilities,-1636.99
+2026-08-09,Software licences,6310.67
+2026-08-10,Client projects,3466.44
+2026-08-10,Software,-2939.69
+2026-08-11,Marketing,-1555.22
+2026-08-12,Client projects,2546.84
+2026-08-12,Contractors,-16004.78
+2026-08-14,Insurance,-1931.65
+2026-08-14,Salaries,-94064.76
+2026-08-14,Software licences,15191.82
+2026-08-15,Client projects,5248.41
+2026-08-15,Retainers,3357.21
+2026-08-15,Software,-313.26
+2026-08-15,Workshops,7585.00
+2026-08-16,Rent,-13970.30
+2026-08-17,Hardware,-2211.69
+2026-08-18,Accounting and legal,-2652.53
+2026-08-19,Contractors,-663.71
+2026-08-21,Software,-1858.11
+2026-08-22,Client projects,2310.72
+2026-08-23,Client projects,34150.04
+2026-08-23,Contractors,-3246.42
+2026-08-24,Software licences,618.91
+2026-08-24,Travel,-57.91
+2026-08-25,Retainers,320.26
+2026-08-26,Benefits,-10544.57
+2026-08-26,Marketing,-377.64
+2026-08-28,Travel,-3213.58
+2026-09-01,Rent,-14904.72
+2026-09-01,Software,-728.45
+2026-09-02,Software,-3839.73
+2026-09-02,Workshops,5699.41
+2026-09-03,Contractors,-1664.39
+2026-09-04,Client projects,24759.83
+2026-09-04,Cloud hosting,-5164.91
+2026-09-04,Contractors,-3860.46
+2026-09-05,Accounting and legal,-2727.60
+2026-09-05,Client projects,11497.32
+2026-09-05,Marketing,-2488.00
+2026-09-08,Client projects,32835.66
+2026-09-08,Salaries,-88263.00
+2026-09-09,Marketing,-120.43
+2026-09-11,Retainers,11306.30
+2026-09-13,Hardware,-4589.55
+2026-09-13,Retainers,34017.53
+2026-09-14,Contractors,-1694.91
+2026-09-14,Insurance,-2156.71
+2026-09-14,Software licences,1531.69
+2026-09-15,Client projects,40651.12
+2026-09-16,Marketing,-5510.48
+2026-09-18,Client projects,13286.38
+2026-09-18,Travel,-3226.78
+2026-09-19,Software licences,3771.39
+2026-09-21,Utilities,-2007.61
+2026-09-22,Software licences,7119.53
+2026-09-23,Software,-2204.77
+2026-09-24,Software,-84.18
+2026-09-24,Travel,-1002.60
+2026-09-25,Benefits,-11262.70
+2026-09-25,Contractors,-12096.67
+2026-09-25,Travel,-286.89
+2026-09-26,Software,-199.85
+2026-09-26,Software licences,11087.68
+2026-09-27,Client projects,9120.76
+2026-09-27,Retainers,4353.45
+2026-10-01,Client projects,11416.16
+2026-10-01,Contractors,-6626.61
+2026-10-01,Utilities,-1636.35
+2026-10-02,Events,-12616.57
+2026-10-04,Software licences,7935.21
+2026-10-05,Travel,-2056.97
+2026-10-05,Travel,-2405.80
+2026-10-06,Client projects,31436.61
+2026-10-06,Retainers,15357.99
+2026-10-07,Software,-2247.02
+2026-10-07,Software,-510.81
+2026-10-07,Software,-676.37
+2026-10-08,Workshops,7444.94
+2026-10-09,Software,-543.54
+2026-10-11,Client projects,39677.60
+2026-10-11,Software licences,6427.25
+2026-10-11,Software licences,9016.76
+2026-10-12,Client projects,22545.62
+2026-10-12,Travel,-295.31
+2026-10-13,Accounting and legal,-2707.51
+2026-10-14,Salaries,-87851.13
+2026-10-14,Software licences,3934.01
+2026-10-16,Contractors,-2238.50
+2026-10-16,Contractors,-966.58
+2026-10-17,Cloud hosting,-5123.15
+2026-10-17,Retainers,5357.79
+2026-10-19,Client projects,57897.74
+2026-10-20,Client projects,8718.58
+2026-10-20,Contractors,-10126.91
+2026-10-20,Retainers,35506.22
+2026-10-22,Marketing,-3779.70
+2026-10-22,Rent,-15177.71
+2026-10-23,Insurance,-1807.39
+2026-10-25,Hardware,-2879.18
+2026-10-27,Benefits,-10699.16
+2026-10-27,Marketing,-1633.96
+2026-10-27,Marketing,-3134.00
+2026-10-27,Software,-1743.97
+2026-11-01,Software,-550.51
+2026-11-03,Client projects,26068.06
+2026-11-05,Contractors,-527.46
+2026-11-06,Retainers,27398.06
+2026-11-07,Client projects,11669.32
+2026-11-07,Travel,-2862.52
+2026-11-08,Cloud hosting,-6064.25
+2026-11-09,Software,-846.05
+2026-11-10,Software,-1006.41
+2026-11-10,Utilities,-1843.10
+2026-11-11,Accounting and legal,-2727.17
+2026-11-12,Marketing,-2167.15
+2026-11-13,Client projects,7422.27
+2026-11-13,Software licences,715.72
+2026-11-13,Workshops,9687.48
+2026-11-14,Contractors,-1773.97
+2026-11-14,Software,-3600.59
+2026-11-16,Software licences,136.72
+2026-11-16,Travel,-597.97
+2026-11-17,Software licences,7541.78
+2026-11-17,Travel,-1224.63
+2026-11-18,Client projects,44101.28
+2026-11-18,Contractors,-15620.06
+2026-11-18,Insurance,-2227.84
+2026-11-18,Software licences,18065.57
+2026-11-19,Benefits,-11468.66
+2026-11-20,Client projects,657.03
+2026-11-20,Retainers,5653.22
+2026-11-23,Marketing,-4767.36
+2026-11-23,Software,-168.74
+2026-11-25,Hardware,-1808.22
+2026-11-25,Rent,-12387.73
+2026-11-26,Client projects,3885.40
+2026-11-26,Contractors,-5385.92
+2026-11-26,Marketing,-275.09
+2026-11-26,Salaries,-87871.08
+2026-11-27,Retainers,21548.96

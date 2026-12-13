@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Business overview</title>
+  <link rel="stylesheet" href="mdb.css" />
+  <script src="mdb.js"></script>
+  <style>
+    /* Layout only: every colour is a `--mdb-*` token from `mdb.css`. */
+    .top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 24px; margin: 8px 0 24px; }
+    .eyebrow { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--mdb-text-muted); }
+    .tag { border: 1px solid var(--mdb-border-strong); border-radius: 999px; padding: 0 8px; font-size: 11px; font-weight: 500; line-height: 18px; }
+    .mdb-site h1 { font-size: 28px; line-height: 1.2; letter-spacing: -0.01em; margin: 0; }
+    .lede { margin: 4px 0 0; font-size: 15px; color: var(--mdb-text-muted); }
+    .head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; margin: 28px 0 10px; }
+    .head h2 { margin: 0; }
+    .head .mdb-prov, .mdb-card .mdb-prov { font-size: 11.5px; margin: 0; }
+
+    .kpis { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+    .kpi { display: flex; flex-direction: column; gap: 2px; padding: 14px 16px 10px; }
+    .kpi .label { font-size: 13px; color: var(--mdb-text-muted); }
+    .kpi .value { font-size: 28px; font-weight: 600; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+    .kpi .delta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 12px; color: var(--mdb-text-muted); }
+    .chip { border: 1px solid currentColor; border-radius: 999px; padding: 0 7px; font-weight: 600; line-height: 18px; font-variant-numeric: tabular-nums; }
+    .chip.good { color: var(--mdb-success); }
+    .chip.bad { color: var(--mdb-alert); }
+    .chip.flat { color: var(--mdb-text-muted); }
+    .kpi .spark { margin-top: 8px; min-height: 44px; }
+    .key { display: flex; align-items: center; gap: 6px 14px; flex-wrap: wrap; margin: 10px 0 0; font-size: 12px; color: var(--mdb-text-muted); }
+    .key span { display: inline-flex; align-items: center; gap: 6px; }
+    .key i { width: 14px; height: 2px; border-radius: 1px; }
+    .key .now { background: var(--mdb-type-table); }
+    .key .then { background: var(--mdb-border-strong); }
+
+    .row { display: grid; gap: 16px; margin-top: 16px; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+    @media (max-width: 860px) { .row { grid-template-columns: minmax(0, 1fr); } }
+    .row > .mdb-card, .wide { display: flex; flex-direction: column; min-width: 0; padding: 16px 18px; }
+    .wide { margin-top: 16px; }
+    .mdb-card h2 { margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--mdb-text); }
+    .caption { margin: 2px 0 2px; font-size: 13px; color: var(--mdb-text-muted); }
+    .mdb-card .chart { margin-top: auto; padding-top: 12px; }
+    .foot { margin-top: 28px; font-size: 12px; color: var(--mdb-text-muted); }
+  </style>
+</head>
+<body>
+<main class="mdb-site">
+  <header class="top">
+    <div>
+      <p class="eyebrow">Fernhill Coffee Co. <span class="tag">Sample data</span></p>
+      <h1 id="title">Business overview</h1>
+      <p class="lede" id="lede"></p>
+    </div>
+    <p class="mdb-prov" id="page"></p>
+  </header>
+
+  <div class="head"><h2>Key numbers</h2><p class="mdb-prov" id="kpi-prov"></p></div>
+  <div class="kpis" id="kpis"></div>
+  <p class="key"><span><i class="now"></i><b id="key-now">This month</b></span><span><i class="then"></i><b id="key-then">Last month</b></span>each line is the month, day by day</p>
+
+  <div class="row">
+    <section class="mdb-card">
+      <h2>Revenue by day</h2>
+      <p class="caption">Each day of the month against the same day of the month before.</p>
+      <p class="mdb-prov" id="day-prov"></p>
+      <div class="chart" id="by-day"></div>
+    </section>
+    <section class="mdb-card">
+      <h2>Revenue by channel</h2>
+      <p class="caption">This month beside last month, with the change.</p>
+      <p class="mdb-prov" id="channel-prov"></p>
+      <div class="chart" id="channels"></div>
+    </section>
+  </div>
+
+  <section class="mdb-card wide">
+    <h2>Twelve months of revenue</h2>
+    <p class="caption">Revenue per month, stacked by channel.</p>
+    <p class="mdb-prov" id="monthly-prov"></p>
+    <div class="chart" id="monthly"></div>
+  </section>
+
+  <p class="foot">The figures are invented sample data for a made-up company.</p>
+</main>
+<script type="module">
+  /// <reference path="mdb.d.ts" />
+  // Every output this page reads is listed under `reads:` in `site.md`, and
+  // `mdb.d.ts` types them: keep the three in step.
+  const CURRENCY = "USD";
+  const at = (id) => document.getElementById(id);
+  const when = (iso) => (iso ? `${iso.slice(0, 16).replace("T", " ")} UTC` : "");
+  const records = ({ columns, rows }) => rows.map((row) => Object.fromEntries(columns.map((c, i) => [c, row[i]])));
+  const month = (ym, style = "long") =>
+    new Date(`${ym}-01T00:00:00Z`).toLocaleString("en-US", { month: style, year: style === "long" ? "numeric" : undefined, timeZone: "UTC" });
+
+  const formats = {
+    currency: (v) => v.toLocaleString("en-US", { style: "currency", currency: CURRENCY, maximumFractionDigits: Math.abs(v) < 1000 ? 2 : 0 }),
+    count: (v) => Math.round(v).toLocaleString("en-US"),
+    percent: (v) => `${(v * 100).toFixed(Math.abs(v) < 0.1 ? 2 : 1)}%`,
+  };
+  const show = (unit, v) => (v === null || v === undefined ? "—" : (formats[unit] || formats.count)(v));
+
+  /* The run that answered an endpoint, beside the value it describes. */
+  function prov(id, endpoint) {
+    const entry = mdb.entry(endpoint);
+    const answered = mdb.resolved(endpoint);
+    at(id).textContent = entry.absent
+      ? `${endpoint} · not carried (${entry.absent})`
+      : [endpoint, `run ${answered.run}`, when(answered.recordedAt), entry.how === "result entry" ? "from the cached result" : null]
+          .filter(Boolean).join(" · ");
+  }
+
+  function tile(k) {
+    const card = document.createElement("div");
+    card.className = "mdb-card kpi";
+    const delta = document.createElement("div");
+    delta.className = "delta";
+    const chip = document.createElement("span");
+    if (k.change === null || k.change === undefined) {
+      chip.className = "chip flat";
+      chip.textContent = "no change to show";
+    } else {
+      const points = k.unit === "percent";
+      const size = points ? k.difference * 100 : k.change * 100;
+      const flat = Math.abs(size) < 0.05;
+      const up = size > 0;
+      chip.className = `chip ${flat ? "flat" : up === (k.good === "up") ? "good" : "bad"}`;
+      chip.textContent = `${flat ? "±" : up ? "▲" : "▼"} ${Math.abs(size).toFixed(points ? 2 : 1)}${points ? " pts" : "%"}`;
+    }
+    delta.append(chip, `vs ${show(k.unit, k.previous)} in ${month(k.previous_period, "short")}`);
+    card.append(
+      Object.assign(document.createElement("div"), { className: "label", textContent: k.label }),
+      Object.assign(document.createElement("div"), { className: "value", textContent: show(k.unit, k.current) }),
+      delta,
+      Object.assign(document.createElement("div"), { className: "spark", id: `spark-${k.metric}` }),
+    );
+    return card;
+  }
+
+  async function drawKpis() {
+    prov("kpi-prov", "kpis.summary");
+    try {
+      const summary = records(await mdb.table("kpis.summary"));
+      const [first] = summary;
+      if (first) {
+        at("title").textContent = `${month(first.period)} at a glance`;
+        at("lede").textContent = `Compared with ${month(first.previous_period)}.`;
+        at("key-now").textContent = month(first.period);
+        at("key-then").textContent = month(first.previous_period);
+      }
+      at("kpis").replaceChildren(...summary.map(tile));
+      await Promise.all(summary.map(async (k) => {
+        const spark = await mdb.chart(at(`spark-${k.metric}`), "spark.vl.json");
+        if (spark) await spark.set("metric", k.metric);
+      }));
+    } catch (err) {
+      mdb.render(at("kpis"), err);
+    }
+  }
+
+  async function draw() {
+    const { manifest } = await mdb.ready();
+    const runs = manifest.runs.length;
+    at("page").textContent = manifest.asOf
+      ? `${runs} run${runs === 1 ? "" : "s"} · as of ${when(manifest.asOf)}`
+      : "never run";
+    prov("day-prov", "kpis.daily_values");
+    prov("channel-prov", "kpis.channels");
+    prov("monthly-prov", "kpis.monthly");
+    await Promise.all([
+      drawKpis(),
+      mdb.chart(at("by-day"), "revenue-by-day.vl.json"),
+      mdb.chart(at("channels"), "channels.vl.json"),
+      mdb.chart(at("monthly"), "monthly.vl.json"),
+    ]);
+  }
+
+  await draw();
+  mdb.on("change", draw); // under `mdb ui`, redraw when a run finishes
+</script>
+</body>
+</html>

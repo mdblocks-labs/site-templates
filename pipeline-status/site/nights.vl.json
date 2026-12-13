@@ -1,0 +1,135 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Every pipeline's outcome on each night, worst pipelines first.",
+  "data": {
+    "name": "status.nights"
+  },
+  "width": "container",
+  "transform": [
+    {
+      "calculate": "datum.attempts > 1 ? 'Needed a retry' : ''",
+      "as": "Retry"
+    }
+  ],
+  "encoding": {
+    "y": {
+      "field": "pipeline",
+      "type": "nominal",
+      "title": null,
+      "sort": {
+        "field": "order"
+      },
+      "axis": {
+        "labelFont": "var(--mdb-font-mono)",
+        "labelFontSize": 12,
+        "domain": false,
+        "ticks": false,
+        "labelPadding": 8
+      }
+    },
+    "x": {
+      "field": "night",
+      "type": "ordinal",
+      "title": null,
+      "axis": {
+        "labelExpr": "timeFormat(toDate(datum.value + 'T00:00:00'), '%d %b')",
+        "labelAngle": 0,
+        "domain": false,
+        "ticks": false
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rect",
+        "cornerRadius": 3,
+        "stroke": "var(--mdb-surface)",
+        "strokeWidth": 3
+      },
+      "encoding": {
+        "color": {
+          "field": "outcome",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Succeeded",
+              "Late",
+              "Failed",
+              "Did not run"
+            ],
+            "range": [
+              "var(--mdb-success)",
+              "var(--mdb-attention)",
+              "var(--mdb-alert)",
+              "var(--mdb-border-strong)"
+            ]
+          },
+          "sort": [
+            "Succeeded",
+            "Late",
+            "Failed",
+            "Did not run"
+          ]
+        },
+        "tooltip": [
+          {
+            "field": "pipeline",
+            "title": "Pipeline"
+          },
+          {
+            "field": "night",
+            "title": "Night"
+          },
+          {
+            "field": "outcome",
+            "title": "Outcome"
+          },
+          {
+            "field": "finished",
+            "title": "Finished"
+          },
+          {
+            "field": "deadline",
+            "title": "Deadline"
+          },
+          {
+            "field": "minutes",
+            "title": "Minutes"
+          },
+          {
+            "field": "attempts",
+            "title": "Attempts"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.attempts > 1"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "text": "\u21bb",
+        "fontSize": 13,
+        "fontWeight": 700,
+        "color": "var(--mdb-on-fill)",
+        "tooltip": false
+      }
+    }
+  ],
+  "config": {
+    "view": {
+      "strokeWidth": 0
+    },
+    "axis": {
+      "grid": false
+    }
+  },
+  "height": {
+    "step": 26
+  }
+}

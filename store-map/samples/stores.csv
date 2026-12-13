@@ -1,0 +1,47 @@
+store,town,region,latitude,longitude,size,opened
+Wrenfield Glasgow,Glasgow,Scotland,55.86,-4.25,Standard,2022
+Wrenfield Edinburgh,Edinburgh,Scotland,55.95,-3.19,Standard,2018
+Wrenfield Aberdeen,Aberdeen,Scotland,57.15,-2.09,Standard,2006
+Wrenfield Dundee,Dundee,Scotland,56.46,-2.97,Standard,2005
+Wrenfield Inverness,Inverness,Scotland,57.48,-4.22,Large,2025
+Wrenfield Stirling,Stirling,Scotland,56.12,-3.94,Large,2004
+Wrenfield Manchester,Manchester,North of England,53.48,-2.24,Large,2008
+Wrenfield Leeds,Leeds,North of England,53.8,-1.55,Standard,2020
+Wrenfield Newcastle,Newcastle,North of England,54.98,-1.62,Standard,2018
+Wrenfield Liverpool,Liverpool,North of England,53.41,-2.98,Standard,2009
+Wrenfield Sheffield,Sheffield,North of England,53.38,-1.47,Large,2009
+Wrenfield York,York,North of England,53.96,-1.08,Standard,2020
+Wrenfield Preston,Preston,North of England,53.76,-2.7,Large,2022
+Wrenfield Hull,Hull,North of England,53.74,-0.33,Standard,2008
+Wrenfield Birmingham,Birmingham,Midlands,52.49,-1.89,Standard,2018
+Wrenfield Nottingham,Nottingham,Midlands,52.95,-1.15,Standard,2009
+Wrenfield Leicester,Leicester,Midlands,52.64,-1.13,Standard,2010
+Wrenfield Coventry,Coventry,Midlands,52.41,-1.51,Standard,2004
+Wrenfield Derby,Derby,Midlands,52.92,-1.48,Standard,2020
+Wrenfield Stoke-on-Trent,Stoke-on-Trent,Midlands,53.0,-2.18,Standard,2010
+Wrenfield Lincoln,Lincoln,Midlands,53.23,-0.54,Standard,2025
+Wrenfield Cardiff,Cardiff,Wales,51.48,-3.18,Standard,2012
+Wrenfield Swansea,Swansea,Wales,51.62,-3.94,Large,2010
+Wrenfield Newport,Newport,Wales,51.58,-2.99,Standard,2009
+Wrenfield Wrexham,Wrexham,Wales,53.05,-2.99,Large,2020
+Wrenfield Croydon,Croydon,South East,51.37,-0.1,Standard,2020
+Wrenfield Enfield,Enfield,South East,51.65,-0.08,Standard,2004
+Wrenfield Richmond,Richmond,South East,51.46,-0.3,Standard,2018
+Wrenfield Brighton,Brighton,South East,50.82,-0.14,Large,2018
+Wrenfield Reading,Reading,South East,51.45,-0.98,Standard,2012
+Wrenfield Oxford,Oxford,South East,51.75,-1.26,Standard,2018
+Wrenfield Canterbury,Canterbury,South East,51.28,1.08,Standard,2011
+Wrenfield Guildford,Guildford,South East,51.24,-0.57,Large,2004
+Wrenfield Cambridge,Cambridge,South East,52.21,0.12,Standard,2016
+Wrenfield Norwich,Norwich,South East,52.63,1.3,Large,2011
+Wrenfield Bristol,Bristol,South West,51.45,-2.59,Large,2020
+Wrenfield Exeter,Exeter,South West,50.72,-3.53,Large,2010
+Wrenfield Plymouth,Plymouth,South West,50.38,-4.14,Large,2013
+Wrenfield Bath,Bath,South West,51.38,-2.36,Large,2009
+Wrenfield Bournemouth,Bournemouth,South West,50.72,-1.88,Standard,2018
+Wrenfield Truro,Truro,South West,50.26,-5.05,Standard,2025
+Wrenfield Dublin,Dublin,Ireland,53.35,-6.26,Large,2015
+Wrenfield Cork,Cork,Ireland,51.9,-8.47,Standard,2020
+Wrenfield Galway,Galway,Ireland,53.27,-9.05,Standard,2006
+Wrenfield Limerick,Limerick,Ireland,52.66,-8.63,Large,2025
+Wrenfield Belfast,Belfast,Ireland,54.6,-5.93,Standard,2012

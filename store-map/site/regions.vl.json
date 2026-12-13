@@ -1,0 +1,115 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Each region's sales against its target, weakest first.",
+  "data": {
+    "name": "attainment.regions"
+  },
+  "transform": [
+    {
+      "calculate": "datum.attainment - 1",
+      "as": "difference"
+    },
+    {
+      "calculate": "datum.attainment < 0.95 ? 'Behind' : datum.attainment >= 1 ? 'Ahead' : 'Near'",
+      "as": "status"
+    },
+    {
+      "calculate": "(datum.gap < 0 ? '−£' : '£') + format(abs(datum.gap), ',.0f')",
+      "as": "Gap"
+    }
+  ],
+  "height": 240,
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "cornerRadiusEnd": 2
+      },
+      "encoding": {
+        "y": {
+          "field": "region",
+          "type": "nominal",
+          "title": null,
+          "sort": {
+            "field": "attainment",
+            "order": "ascending"
+          }
+        },
+        "x": {
+          "field": "difference",
+          "type": "quantitative",
+          "title": "Against target",
+          "axis": {
+            "format": "+.0%",
+            "tickCount": 5
+          }
+        },
+        "color": {
+          "field": "status",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Behind",
+              "Near",
+              "Ahead"
+            ],
+            "range": [
+              "var(--mdb-alert)",
+              "var(--mdb-attention)",
+              "var(--mdb-success)"
+            ]
+          },
+          "sort": [
+            "Behind",
+            "Near",
+            "Ahead"
+          ]
+        },
+        "tooltip": [
+          {
+            "field": "region",
+            "title": "Region"
+          },
+          {
+            "field": "stores",
+            "title": "Stores"
+          },
+          {
+            "field": "behind",
+            "title": "Behind"
+          },
+          {
+            "field": "attainment",
+            "type": "quantitative",
+            "title": "Against target",
+            "format": ".1%"
+          },
+          {
+            "field": "Gap"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "x": 0
+          }
+        ]
+      },
+      "mark": {
+        "type": "rule",
+        "color": "var(--mdb-border-strong)",
+        "tooltip": false
+      },
+      "encoding": {
+        "x": {
+          "field": "x",
+          "type": "quantitative"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sales against forecast</title>
+  <link rel="stylesheet" href="mdb.css" />
+  <script src="mdb.js"></script>
+  <style>
+    /* Layout only: every colour is a `--mdb-*` token from `mdb.css`. */
+    .top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 24px; margin: 8px 0 24px; }
+    .eyebrow { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--mdb-text-muted); }
+    .tag { border: 1px solid var(--mdb-border-strong); border-radius: 999px; padding: 0 8px; font-size: 11px; font-weight: 500; line-height: 18px; }
+    .mdb-site h1 { font-size: 28px; line-height: 1.2; letter-spacing: -0.01em; margin: 0; }
+    .lede { margin: 4px 0 0; font-size: 15px; color: var(--mdb-text-muted); }
+    .mdb-prov { font-size: 11.5px; margin: 0; }
+
+    .verdict { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 18px 20px; }
+    .verdict .big { font-size: 34px; font-weight: 600; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+    .verdict .big.above { color: var(--mdb-type-table); }
+    .verdict .big.below { color: var(--mdb-type-bytes); }
+    .verdict .says { font-size: 15px; color: var(--mdb-text-muted); }
+    .kpis { display: grid; gap: 12px; margin-top: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
+    .kpi { padding: 14px 16px; }
+    .kpi .label { font-size: 13px; color: var(--mdb-text-muted); }
+    .kpi .value { font-size: 26px; font-weight: 600; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; margin: 2px 0; }
+    .kpi .note { font-size: 12px; color: var(--mdb-text-muted); font-variant-numeric: tabular-nums; }
+    .meter { height: 6px; margin-top: 8px; border-radius: 3px; background: var(--mdb-surface-2); overflow: hidden; }
+    .meter i { display: block; height: 100%; background: var(--mdb-type-table); }
+    .kpi-prov { margin: 8px 0 0; }
+
+    .mdb-card { padding: 16px 18px; min-width: 0; }
+    .mdb-card h2 { margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--mdb-text); }
+    .caption { margin: 2px 0; font-size: 13px; color: var(--mdb-text-muted); }
+    .wide { margin-top: 16px; }
+    .row { display: grid; gap: 16px; margin-top: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+    .row > .mdb-card { display: flex; flex-direction: column; }
+    .chart { padding-top: 12px; }
+    .row .chart { margin-top: auto; }
+
+    .misses { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13px; font-variant-numeric: tabular-nums; }
+    .misses th { text-align: right; font-size: 12px; font-weight: 600; color: var(--mdb-text-muted); padding: 6px 8px; border-bottom: 1px solid var(--mdb-border); }
+    .misses td { text-align: right; padding: 6px 8px; border-bottom: 1px solid var(--mdb-border); }
+    .misses th:first-child, .misses td:first-child { text-align: left; }
+    .misses .above { color: var(--mdb-type-table); font-weight: 600; }
+    .misses .below { color: var(--mdb-type-bytes); font-weight: 600; }
+    .none { margin-top: 12px; color: var(--mdb-text-muted); }
+    .foot { margin-top: 28px; font-size: 12px; color: var(--mdb-text-muted); }
+  </style>
+</head>
+<body>
+<main class="mdb-site">
+  <header class="top">
+    <div>
+      <p class="eyebrow">Larkspur Bikes <span class="tag">Sample data</span></p>
+      <h1>Sales against forecast</h1>
+      <p class="lede" id="lede"></p>
+    </div>
+    <p class="mdb-prov" id="page"></p>
+  </header>
+
+  <section class="mdb-card verdict" id="verdict"></section>
+  <div class="kpis" id="kpis"></div>
+  <p class="mdb-prov kpi-prov" id="accuracy-prov"></p>
+
+  <section class="mdb-card wide">
+    <h2>Week by week</h2>
+    <p class="caption">Actual units against the forecast. The shaded band is the forecast's 80% range: about one week in five should fall outside it.</p>
+    <p class="mdb-prov" id="weekly-prov"></p>
+    <div class="chart" id="weekly"></div>
+  </section>
+
+  <div class="row">
+    <section class="mdb-card">
+      <h2>By product</h2>
+      <p class="caption">Each product's year to date against its own forecast.</p>
+      <p class="mdb-prov" id="products-prov"></p>
+      <div class="chart" id="products"></div>
+    </section>
+    <section class="mdb-card">
+      <h2>Weeks outside the range</h2>
+      <p class="caption">The weeks the forecast missed, latest first.</p>
+      <p class="mdb-prov" id="misses-prov"></p>
+      <div id="misses"></div>
+    </section>
+  </div>
+
+  <p class="foot">The sales and the forecast are invented sample data for a made-up company.</p>
+</main>
+<script type="module">
+  /// <reference path="mdb.d.ts" />
+  // Every output this page reads is listed under `reads:` in `site.md`, and
+  // `mdb.d.ts` types them: keep the three in step.
+  const UNIT = "units";
+  const at = (id) => document.getElementById(id);
+  const when = (iso) => (iso ? `${iso.slice(0, 16).replace("T", " ")} UTC` : "");
+  const records = ({ columns, rows }) => rows.map((row) => Object.fromEntries(columns.map((c, i) => [c, row[i]])));
+  const count = (v) => Math.round(v).toLocaleString("en-US");
+  const pct = (v, digits = 1) => `${(v * 100).toFixed(digits)}%`;
+  const signed = (v) => `${v >= 0 ? "+" : "−"}${pct(Math.abs(v))}`;
+  const day = (iso, opts = { day: "numeric", month: "short", year: "numeric" }) =>
+    new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", { ...opts, timeZone: "UTC" });
+  const el = (tag, props = {}, ...kids) => {
+    const node = Object.assign(document.createElement(tag), props);
+    node.append(...kids);
+    return node;
+  };
+
+  /* The run that answered an endpoint, beside the value it describes. */
+  function prov(id, endpoint) {
+    const entry = mdb.entry(endpoint);
+    const answered = mdb.resolved(endpoint);
+    at(id).textContent = entry.absent
+      ? `${endpoint} · not carried (${entry.absent})`
+      : [endpoint, `run ${answered.run}`, when(answered.recordedAt), entry.how === "result entry" ? "from the cached result" : null]
+          .filter(Boolean).join(" · ");
+  }
+
+  async function drawAccuracy() {
+    prov("accuracy-prov", "compare.accuracy");
+    try {
+      const a = await mdb.value("compare.accuracy");
+      at("lede").textContent = `Year to date, ${day(a.first_week)} to the week of ${day(a.last_week)}.`;
+      const side = a.ytd_change >= 0 ? "above" : "below";
+      at("verdict").replaceChildren(
+        el("span", { className: `big ${side}`, textContent: signed(a.ytd_change) }),
+        el("span", { className: "says", textContent: `${side} forecast so far: ${count(a.ytd_actual)} ${UNIT} sold against ${count(a.ytd_forecast)} planned.` }),
+      );
+      const kpi = (label, value, note, share) => {
+        const card = el("div", { className: "mdb-card kpi" },
+          el("div", { className: "label", textContent: label }),
+          el("div", { className: "value", textContent: value }),
+          el("div", { className: "note", textContent: note }));
+        if (share !== undefined) {
+          const bar = el("i");
+          bar.style.width = `${Math.max(0, Math.min(1, share)) * 100}%`;
+          card.append(el("div", { className: "meter" }, bar));
+        }
+        return card;
+      };
+      at("kpis").replaceChildren(
+        kpi("Weekly error", pct(a.mape), "mean absolute percentage error"),
+        kpi("Weeks inside the range", `${a.inside} of ${a.weeks}`, `${pct(a.inside / a.weeks, 0)}; the range aims for 80%`, a.inside / a.weeks),
+        kpi("Full-year outlook", count(a.outlook), `${UNIT}: actuals so far, then the forecast`),
+        kpi("Full-year plan", count(a.plan), `outlook ${signed((a.outlook - a.plan) / a.plan)} against it`),
+      );
+    } catch (err) {
+      mdb.render(at("verdict"), err);
+    }
+  }
+
+  async function drawMisses() {
+    prov("misses-prov", "compare.misses");
+    try {
+      const rows = records(await mdb.table("compare.misses"));
+      if (rows.length === 0) {
+        at("misses").replaceChildren(el("p", { className: "none", textContent: "Every week so far fell inside the range." }));
+        return;
+      }
+      at("misses").replaceChildren(el("table", { className: "misses" },
+        el("thead", {}, el("tr", {}, ...["Week of", "Actual", "Forecast", "Range", "Gap"].map((h) => el("th", { textContent: h })))),
+        el("tbody", {}, ...rows.slice(0, 8).map((r) => el("tr", {},
+          el("td", { textContent: day(r.week) }),
+          el("td", { textContent: count(r.actual) }),
+          el("td", { textContent: count(r.forecast) }),
+          el("td", { className: "mdb-muted", textContent: `${count(r.lower)}–${count(r.upper)}` }),
+          el("td", { className: r.side, textContent: `${r.gap >= 0 ? "+" : "−"}${count(Math.abs(r.gap))}` }))))));
+    } catch (err) {
+      mdb.render(at("misses"), err);
+    }
+  }
+
+  async function draw() {
+    const { manifest } = await mdb.ready();
+    const runs = manifest.runs.length;
+    at("page").textContent = manifest.asOf
+      ? `${runs} run${runs === 1 ? "" : "s"} · as of ${when(manifest.asOf)}`
+      : "never run";
+    prov("weekly-prov", "compare.weekly");
+    prov("products-prov", "compare.products");
+    await Promise.all([
+      drawAccuracy(),
+      drawMisses(),
+      mdb.chart(at("weekly"), "weekly.vl.json"),
+      mdb.chart(at("products"), "products.vl.json"),
+    ]);
+  }
+
+  await draw();
+  mdb.on("change", draw); // under `mdb ui`, redraw when a run finishes
+</script>
+</body>
+</html>

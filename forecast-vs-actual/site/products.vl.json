@@ -1,0 +1,27 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Each product's year to date against its forecast.",
+  "data": { "name": "compare.products" },
+  "transform": [{ "calculate": "datum.change >= 0 ? 'Above forecast' : 'Below forecast'", "as": "Side" }],
+  "height": 200,
+  "encoding": {
+    "x": { "field": "change", "type": "quantitative", "title": "Against forecast", "axis": { "format": "+.0%", "tickCount": 5 }, "scale": { "nice": true } }
+  },
+  "layer": [
+    { "mark": { "type": "rule", "color": "var(--mdb-border-strong)", "tooltip": false }, "encoding": { "x": { "datum": 0 } } },
+    {
+      "mark": { "type": "bar" },
+      "encoding": {
+        "y": { "field": "product", "type": "nominal", "title": null, "sort": { "field": "change", "order": "descending" } },
+        "color": { "field": "Side", "type": "nominal", "title": null, "scale": { "domain": ["Above forecast", "Below forecast"], "range": ["var(--mdb-type-table)", "var(--mdb-type-bytes)"] } },
+        "tooltip": [
+          { "field": "product", "title": "Product" },
+          { "field": "actual", "type": "quantitative", "title": "Actual", "format": ",.0f" },
+          { "field": "forecast", "type": "quantitative", "title": "Forecast", "format": ",.0f" },
+          { "field": "change", "type": "quantitative", "title": "Against forecast", "format": "+.1%" },
+          { "field": "mape", "type": "quantitative", "title": "Weekly error", "format": ".1%" }
+        ]
+      }
+    }
+  ]
+}

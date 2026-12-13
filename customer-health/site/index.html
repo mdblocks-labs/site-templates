@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Customer health</title>
+  <link rel="stylesheet" href="mdb.css" />
+  <script src="mdb.js"></script>
+  <style>
+    /* Layout only: every colour is a `--mdb-*` token from `mdb.css`. */
+    .top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 24px; margin: 8px 0 24px; }
+    .eyebrow { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--mdb-text-muted); }
+    .tag { border: 1px solid var(--mdb-border-strong); border-radius: 999px; padding: 0 8px; font-size: 11px; font-weight: 500; line-height: 18px; }
+    .mdb-site h1 { font-size: 28px; line-height: 1.2; letter-spacing: -0.01em; margin: 0; }
+    .lede { margin: 4px 0 0; font-size: 15px; color: var(--mdb-text-muted); }
+    .mdb-prov { font-size: 11.5px; margin: 0; }
+
+    .kpis { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
+    .kpi { padding: 14px 16px; }
+    .kpi .label { font-size: 13px; color: var(--mdb-text-muted); }
+    .kpi .value { font-size: 28px; font-weight: 600; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; margin: 2px 0; }
+    .kpi .note { font-size: 12px; color: var(--mdb-text-muted); font-variant-numeric: tabular-nums; }
+    .kpi.alert .value { color: var(--mdb-alert); }
+    .kpi-prov { margin: 8px 0 0; }
+
+    .mdb-card { padding: 16px 18px; min-width: 0; }
+    .mdb-card h2 { margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--mdb-text); }
+    .caption { margin: 2px 0; font-size: 13px; color: var(--mdb-text-muted); }
+    .wide { margin-top: 16px; }
+    .row { display: grid; gap: 16px; margin-top: 16px; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+    .row > .tall { grid-row: span 2; }
+    @media (max-width: 900px) { .row { grid-template-columns: minmax(0, 1fr); } .row > .tall { grid-row: auto; } }
+    .row > .mdb-card { display: flex; flex-direction: column; }
+    .chart { padding-top: 12px; }
+    .row .chart { margin-top: auto; }
+
+    .watch { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13px; font-variant-numeric: tabular-nums; }
+    .watch th { text-align: left; font-size: 12px; font-weight: 600; color: var(--mdb-text-muted); padding: 6px 8px; border-bottom: 1px solid var(--mdb-border); white-space: nowrap; }
+    .watch td { padding: 7px 8px; border-bottom: 1px solid var(--mdb-border); vertical-align: top; }
+    .watch td.num, .watch th.num { text-align: right; }
+    .watch .who { font-weight: 600; }
+    .watch .sub { display: block; font-size: 12px; color: var(--mdb-text-muted); }
+    .band { font-size: 12px; font-weight: 600; white-space: nowrap; }
+    .band::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; background: currentColor; }
+    .band.risk { color: var(--mdb-alert); }
+    .band.watch { color: var(--mdb-attention); }
+    .more { margin-top: 10px; align-self: flex-start; font: inherit; font-size: 13px; color: var(--mdb-primary); background: none; border: 1px solid var(--mdb-border-strong); border-radius: 8px; padding: 4px 10px; cursor: pointer; }
+    .more:focus-visible { outline: 2px solid var(--mdb-primary); outline-offset: 1px; }
+    .foot { margin-top: 28px; font-size: 12px; color: var(--mdb-text-muted); }
+  </style>
+</head>
+<body>
+<main class="mdb-site">
+  <header class="top">
+    <div>
+      <p class="eyebrow">Brightlane <span class="tag">Sample data</span></p>
+      <h1>Customer health</h1>
+      <p class="lede" id="lede"></p>
+    </div>
+    <p class="mdb-prov" id="page"></p>
+  </header>
+
+  <div class="kpis" id="kpis"></div>
+  <p class="mdb-prov kpi-prov" id="summary-prov"></p>
+
+  <section class="mdb-card wide">
+    <h2>Every account by health score</h2>
+    <p class="caption">Each circle is an account, sized by monthly revenue. Under 50 is at risk; 50 to 69 needs watching.</p>
+    <p class="mdb-prov" id="accounts-prov"></p>
+    <div class="chart" id="swarm"></div>
+  </section>
+
+  <div class="row">
+    <section class="mdb-card tall">
+      <h2>Watchlist</h2>
+      <p class="caption">Accounts at risk or to watch, soonest renewal first.</p>
+      <p class="mdb-prov" id="watch-prov"></p>
+      <div id="watchlist"></div>
+    </section>
+    <section class="mdb-card">
+      <h2>What pulls scores down</h2>
+      <p class="caption">Monthly revenue of the flagged accounts, by the signal that cost each one the most.</p>
+      <p class="mdb-prov" id="drivers-prov"></p>
+      <div class="chart" id="drivers"></div>
+    </section>
+    <section class="mdb-card">
+      <h2>Flagged revenue by owner</h2>
+      <p class="caption">Monthly revenue on the watchlist, per account owner.</p>
+      <p class="mdb-prov" id="owners-prov"></p>
+      <div class="chart" id="owners"></div>
+    </section>
+  </div>
+
+  <p class="foot">The accounts are invented sample data for a made-up company.</p>
+</main>
+<script type="module">
+  /// <reference path="mdb.d.ts" />
+  // Every output this page reads is listed under `reads:` in `site.md`, and
+  // `mdb.d.ts` types them: keep the three in step.
+  const CURRENCY = "USD";
+  const SHOWN = 10;
+  const at = (id) => document.getElementById(id);
+  const when = (iso) => (iso ? `${iso.slice(0, 16).replace("T", " ")} UTC` : "");
+  const records = ({ columns, rows }) => rows.map((row) => Object.fromEntries(columns.map((c, i) => [c, row[i]])));
+  const money = (v) => v.toLocaleString("en-US", { style: "currency", currency: CURRENCY, maximumFractionDigits: 0 });
+  const day = (iso, opts = { day: "numeric", month: "short", year: "numeric" }) =>
+    new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", { ...opts, timeZone: "UTC" });
+  const el = (tag, props = {}, ...kids) => {
+    const node = Object.assign(document.createElement(tag), props);
+    node.append(...kids);
+    return node;
+  };
+
+  /* The run that answered an endpoint, beside the value it describes. */
+  function prov(id, endpoint) {
+    const entry = mdb.entry(endpoint);
+    const answered = mdb.resolved(endpoint);
+    at(id).textContent = entry.absent
+      ? `${endpoint} · not carried (${entry.absent})`
+      : [endpoint, `run ${answered.run}`, when(answered.recordedAt), entry.how === "result entry" ? "from the cached result" : null]
+          .filter(Boolean).join(" · ");
+  }
+
+  function kpi(label, value, note, tone = "") {
+    return el("div", { className: `mdb-card kpi ${tone}` },
+      el("div", { className: "label", textContent: label }),
+      el("div", { className: "value", textContent: value }),
+      el("div", { className: "note", textContent: note }));
+  }
+
+  async function drawSummary() {
+    prov("summary-prov", "score.summary");
+    try {
+      const s = await mdb.value("score.summary");
+      at("lede").textContent = `${s.accounts} accounts, ${money(s.mrr)} in monthly revenue, as of ${day(s.as_of, { day: "numeric", month: "long", year: "numeric" })}.`;
+      at("kpis").replaceChildren(
+        kpi("Healthy accounts", `${Math.round((s.healthy / s.accounts) * 100)}%`, `${s.healthy} of ${s.accounts} · ${s.watch} to watch`),
+        kpi("Revenue at risk", money(s.at_risk_mrr), `${s.at_risk} accounts · ${(s.at_risk_mrr_share * 100).toFixed(1)}% of MRR`, "alert"),
+        kpi("Flagged renewals, next 90 days", String(s.renewals_90d_flagged), `${money(s.renewals_90d_flagged_mrr)} MRR up for renewal`),
+        kpi("Median health score", String(Math.round(s.median_score)), "out of 100"),
+      );
+    } catch (err) {
+      mdb.render(at("kpis"), err);
+    }
+  }
+
+  async function drawWatchlist() {
+    prov("watch-prov", "score.watchlist");
+    try {
+      const rows = records(await mdb.table("score.watchlist"));
+      const table = el("table", { className: "watch" },
+        el("thead", {}, el("tr", {},
+          el("th", { textContent: "Account" }), el("th", { textContent: "Band" }),
+          el("th", { className: "num", textContent: "Score" }), el("th", { className: "num", textContent: "MRR" }),
+          el("th", { textContent: "Renews" }), el("th", { textContent: "Main drag" }))));
+      const body = el("tbody");
+      const fill = (n) => body.replaceChildren(...rows.slice(0, n).map((r) => el("tr", {},
+        el("td", {}, el("span", { className: "who", textContent: r.account }), el("span", { className: "sub", textContent: `${r.plan} · ${r.owner}` })),
+        el("td", {}, el("span", { className: `band ${r.band === "At risk" ? "risk" : "watch"}`, textContent: r.band })),
+        el("td", { className: "num", textContent: String(Math.round(r.score)) }),
+        el("td", { className: "num", textContent: money(r.mrr) }),
+        el("td", {}, day(r.renewal_date), el("span", { className: "sub", textContent: `in ${r.renewal_days} days` })),
+        el("td", { textContent: r.reason }))));
+      fill(SHOWN);
+      table.append(body);
+      const parts = [table];
+      if (rows.length > SHOWN) {
+        const more = el("button", { className: "more", type: "button", textContent: `Show all ${rows.length} accounts` });
+        more.addEventListener("click", () => { fill(rows.length); more.remove(); });
+        parts.push(more);
+      }
+      at("watchlist").replaceChildren(...parts);
+    } catch (err) {
+      mdb.render(at("watchlist"), err);
+    }
+  }
+
+  async function draw() {
+    const { manifest } = await mdb.ready();
+    const runs = manifest.runs.length;
+    at("page").textContent = manifest.asOf
+      ? `${runs} run${runs === 1 ? "" : "s"} · as of ${when(manifest.asOf)}`
+      : "never run";
+    prov("accounts-prov", "score.accounts");
+    prov("drivers-prov", "score.drivers");
+    prov("owners-prov", "score.watchlist");
+    await Promise.all([
+      drawSummary(),
+      drawWatchlist(),
+      mdb.chart(at("swarm"), "beeswarm.vl.json"),
+      mdb.chart(at("drivers"), "drivers.vl.json"),
+      mdb.chart(at("owners"), "owners.vl.json"),
+    ]);
+  }
+
+  await draw();
+  mdb.on("change", draw); // under `mdb ui`, redraw when a run finishes
+</script>
+</body>
+</html>
